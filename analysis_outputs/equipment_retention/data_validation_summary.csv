@@ -1,0 +1,11 @@
+metric,value
+Client rows,100000.0
+Record rows,100000.0
+Joined rows,100000.0
+Client duplicate IDs,0.0
+Record duplicate IDs,0.0
+Record IDs missing from Client,0.0
+Client IDs missing from Record,0.0
+Churn null count,0.0
+Churn count,49562.0
+Churn rate,0.49562

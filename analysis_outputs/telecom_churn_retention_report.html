@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telecom Churn Retention Opportunity</title>
+  <style>
+    :root {
+      --surface: #FCFCFD;
+      --panel: #FFFFFF;
+      --ink: #1F2430;
+      --muted: #6F768A;
+      --line: #E6E8F0;
+      --blue: #5477C4;
+      --orange: #CC6F47;
+      --olive: #71B436;
+      --gold: #B8A037;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--surface);
+      color: var(--ink);
+      font-family: "Segoe UI", Aptos, Arial, sans-serif;
+      line-height: 1.55;
+    }
+    main {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 44px 0 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.05;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    h2 {
+      font-size: 23px;
+      line-height: 1.2;
+      margin: 40px 0 10px;
+      letter-spacing: 0;
+    }
+    h3 {
+      font-size: 17px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p, li { font-size: 15px; }
+    .subtle { color: var(--muted); }
+    .summary {
+      display: grid;
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .summary p {
+      margin: 0;
+      padding: 13px 15px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 18px 0 4px;
+    }
+    .metric-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      min-height: 116px;
+    }
+    .metric-label {
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+    }
+    .metric-value {
+      font-size: 29px;
+      font-weight: 700;
+      margin: 8px 0 2px;
+    }
+    .metric-note {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    figure {
+      margin: 18px 0 10px;
+      padding: 0;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      font-size: 14px;
+    }
+    th, td {
+      border-bottom: 1px solid var(--line);
+      padding: 9px 10px;
+      text-align: left;
+    }
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      background: #F4F5F7;
+    }
+    tr:last-child td { border-bottom: 0; }
+    .callout {
+      border-left: 4px solid var(--blue);
+      background: #F8FAFF;
+      padding: 12px 14px;
+      margin: 18px 0;
+    }
+    .footnote {
+      color: var(--muted);
+      font-size: 13px;
+      border-top: 1px solid var(--line);
+      margin-top: 44px;
+      padding-top: 16px;
+    }
+    @media (max-width: 840px) {
+      .metric-grid, .two-col {
+        grid-template-columns: 1fr;
+      }
+      main {
+        width: min(100% - 24px, 1120px);
+        padding-top: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Telecom Churn Retention Opportunity</h1>
+    <p class="subtle">Analysis of Company A customer, usage, billing, service-quality, and equipment data. Target: churn within 31-60 days after observation.</p>
+  </header>
+
+  <section data-contract-section="executive-summary">
+    <h2>Executive Summary</h2>
+    <div class="summary">
+      <p><strong>Company A has a material near-term churn problem, not a pure growth problem.</strong> The joined data covers 100,000 customers with a balanced churn target: 49.6% churned in the 31-60 day window. A majority-class baseline only reaches 50.4% accuracy, so meaningful targeting requires customer-level signal.</p>
+      <p><strong>A risk model can prioritize the customers worth contacting.</strong> The operational XGBoost model, excluding demographic, geography, credit, and enrichment-proxy fields, scored 62.7% accuracy and 0.684 ROC AUC on a stratified holdout set. The top-risk 10% of customers had 77.8% churn, capturing 15.7% of churners while contacting only 10% of the base.</p>
+      <p><strong>The most actionable retention story is an equipment-led rescue motion.</strong> Model importance and EDA both point to current equipment age, tenure, usage/revenue movement, handset price, and customer-care behavior. Customers with the oldest handset bins are the clearest interpretable group: 3-4 years churn 61.6% (n=1,365); 2-3 years churn 57.5% (n=9,258).</p>
+      <p><strong>A narrowly targeted campaign is financially plausible under transparent assumptions.</strong> Targeting the riskiest 10% with a handset/service intervention has an estimated net impact of 163.1k over a six-month retained-revenue horizon at a 15% save rate and 20 cost per contacted customer.</p>
+    </div>
+  </section>
+
+  <section data-contract-section="key-findings">
+    <h2>The Customer Base Is Large Enough For Targeted Retention</h2>
+    <div class="metric-grid">
+      
+      <div class="metric-card">
+        <div class="metric-label">Joined customers</div>
+        <div class="metric-value">100,000</div>
+        <div class="metric-note">1:1 join on Customer_ID</div>
+      </div>
+    
+      
+      <div class="metric-card">
+        <div class="metric-label">Churn rate</div>
+        <div class="metric-value">49.6%</div>
+        <div class="metric-note">31-60 day churn flag</div>
+      </div>
+    
+      
+      <div class="metric-card">
+        <div class="metric-label">Mean monthly revenue</div>
+        <div class="metric-value">59</div>
+        <div class="metric-note">rev_Mean, full base</div>
+      </div>
+    
+      
+      <div class="metric-card">
+        <div class="metric-label">High-risk decile churn</div>
+        <div class="metric-value">77.8%</div>
+        <div class="metric-note">Held-out top 10% by predicted risk</div>
+      </div>
+    
+    </div>
+    <p><strong>The model should be used to rank intervention priority, not to claim churn is perfectly separable.</strong> Churn is balanced and spread across customer types, so the useful business question is where Company A can get a better-than-random hit rate and which intervention can be acted on.</p>
+  </section>
+
+  <section data-contract-section="visual-evidence">
+    <h2>Aging Equipment Is The Cleanest Actionable Signal</h2>
+    <p><strong>Older handsets align with higher churn and a clear business lever.</strong> Current equipment age appears in the model's strongest feature group and gives the client a concrete action: upgrade, renewal, or service outreach. This is more actionable than static demographics or raw tenure alone.</p>
+    <figure><img src="charts/chart_01_churn_by_equipment_age.png" alt="Churn rate by equipment age"></figure>
+
+    <h2>The Model Finds Signal Beyond One Simple Rule</h2>
+    <p><strong>Feature importance is broad but coherent.</strong> The top original features are equipment_age_band, refurb_new, eqpdays, tenure_band, months. Because the operational model excludes demographic/geographic/credit-style variables, the ranking is better aligned with levers Company A can actually act on: equipment renewal, service recovery, and plan tuning.</p>
+    <figure><img src="charts/chart_02_feature_importance.png" alt="Top XGBoost feature importances"></figure>
+
+    <h2>Risk Ranking Concentrates Churn</h2>
+    <p><strong>The top decile is the right first operating cutoff.</strong> Contacting the highest-risk 10% produces a much higher churn rate than random selection while keeping campaign volume operationally manageable. Expanding beyond the top decile should depend on intervention capacity and cost.</p>
+    <figure><img src="charts/chart_03_risk_decile_lift.png" alt="Churn rate and cumulative capture by predicted risk decile"></figure>
+
+    <h2>The Proposal Clears A Basic Financial Sense Check</h2>
+    <p><strong>The business case depends on intervention effectiveness, so sensitivity matters.</strong> At the default six-month horizon, 15% save rate, and 20 contact cost, the campaign is positive. The break-even save rate is 8.3%; below that, Company A should narrow the cutoff or reduce offer cost.</p>
+    <figure><img src="charts/chart_04_campaign_sensitivity.png" alt="Retention campaign sensitivity by save rate"></figure>
+  </section>
+
+  <section data-contract-section="recommended-next-steps">
+    <h2>Recommended Next Steps</h2>
+    <ol>
+      <li><strong>Pilot on the top-risk 10% first.</strong> Treat this as a measured retention experiment, not a full rollout. Randomly hold out a small control group to estimate true incremental saves.</li>
+      <li><strong>Use three playbooks rather than one generic discount.</strong> For old equipment, offer upgrade/renewal; for service-friction customers, trigger care outreach; for overage or revenue-shift customers, offer plan tuning.</li>
+      <li><strong>Track incremental churn reduction and retained revenue.</strong> The success metric should be avoided churn and retained six-month revenue net of incentive and contact cost.</li>
+      <li><strong>Rebuild the model after the pilot.</strong> Add campaign exposure, offer type, accepted offer, and post-campaign churn so the next model learns treatment response, not just churn risk.</li>
+    </ol>
+  </section>
+
+  <section data-contract-section="further-questions">
+    <h2>Further Questions</h2>
+    <ul>
+      <li>What is the real cost of each retention action by channel and offer type?</li>
+      <li>How many months of revenue should Company A count as retained value after a save?</li>
+      <li>Which churn is voluntary versus involuntary? The model can prioritize outreach, but the actionability differs.</li>
+      <li>Can the company supply campaign history so the model can optimize for treatment response rather than risk alone?</li>
+    </ul>
+  </section>
+
+  <section data-contract-section="caveats-assumptions">
+    <h2>Caveats And Assumptions</h2>
+    <ul>
+      <li>The dataset is anonymized and several column definitions are incomplete, so monetary units are treated as the dataset's billing currency.</li>
+      <li>The churn target is unusually balanced for telecom, as the tutorial notes, so reported accuracy should not be generalized to a naturally imbalanced production base without recalibration.</li>
+      <li>The operational model intentionally excludes demographic, geography, credit, and enrichment-proxy fields from targeting. Those fields can be reviewed diagnostically, but should not drive customer treatment without governance review.</li>
+      <li>Campaign impact uses stated assumptions, not observed treatment effects: 6 retained months, 15% save rate, and 20 cost per targeted customer.</li>
+      <li>The model predicts churn risk. A production proposal should test whether each offer causally reduces churn among the targeted customers.</li>
+    </ul>
+  </section>
+
+  <p class="footnote">Source files: Client.csv, Record.csv, tutorial.ipynb, final_assignment_tutorial.pdf, README.docx, and ENG_Company_A_Dataset_Overview.docx. Supporting outputs: tables/model_metrics.csv, tables/risk_decile_performance.csv, tables/xgboost_feature_importance_aggregated.csv, tables/campaign_sensitivity.csv.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,1030 @@
+{
+  "generated_at": "2026-06-14T06:01:12.067248+05:30",
+  "source_scope": "CSV-only scope: the analysis uses only Final Assignment/telecom/Client.csv and Final Assignment/telecom/Record.csv. The exact business definition of the churn window is inferred only from the churn column name.",
+  "source_files": [
+    "C:\\Users\\nayal\\Desktop\\GCI World_202604\\05. Final Assignment (due Jun 19th 11AM UTC)\\Final Assignment\\telecom\\Client.csv",
+    "C:\\Users\\nayal\\Desktop\\GCI World_202604\\05. Final Assignment (due Jun 19th 11AM UTC)\\Final Assignment\\telecom\\Record.csv"
+  ],
+  "data_quality": {
+    "client_rows": 100000,
+    "record_rows": 100000,
+    "joined_rows": 100000,
+    "joined_columns": 105,
+    "client_duplicate_customer_ids": 0,
+    "record_duplicate_customer_ids": 0,
+    "record_ids_missing_from_client": 0,
+    "client_ids_missing_from_record": 0,
+    "negative_eqpdays_rows": 133,
+    "negative_rev_mean_rows": 5,
+    "top_missing_columns": [
+      {
+        "column": "numbcars",
+        "missing_rate": 0.49366
+      },
+      {
+        "column": "dwllsize",
+        "missing_rate": 0.38308
+      },
+      {
+        "column": "HHstatin",
+        "missing_rate": 0.37923
+      },
+      {
+        "column": "ownrent",
+        "missing_rate": 0.33706
+      },
+      {
+        "column": "dwlltype",
+        "missing_rate": 0.31909
+      },
+      {
+        "column": "lor",
+        "missing_rate": 0.3019
+      },
+      {
+        "column": "income",
+        "missing_rate": 0.25436
+      },
+      {
+        "column": "adults",
+        "missing_rate": 0.23019
+      },
+      {
+        "column": "infobase",
+        "missing_rate": 0.22079
+      },
+      {
+        "column": "hnd_webcap",
+        "missing_rate": 0.10189
+      }
+    ]
+  },
+  "segments": {
+    "churn": {
+      "customers": 100000,
+      "churners": 49562,
+      "rate": 0.49562,
+      "mean_rev": 58.7199848459021,
+      "median_rev": 48.195
+    },
+    "equipment": [
+      {
+        "equipment_age_band": "0-1 year",
+        "customers": 54683,
+        "churn_rate": 0.45216977854177715,
+        "mean_monthly_revenue": 65.81266415668496
+      },
+      {
+        "equipment_age_band": "1-2 years",
+        "customers": 34505,
+        "churn_rate": 0.538385741196928,
+        "mean_monthly_revenue": 52.29024654846871
+      },
+      {
+        "equipment_age_band": "2-3 years",
+        "customers": 9258,
+        "churn_rate": 0.5752862389284943,
+        "mean_monthly_revenue": 44.53568231620138
+      },
+      {
+        "equipment_age_band": "3-4 years",
+        "customers": 1365,
+        "churn_rate": 0.6161172161172161,
+        "mean_monthly_revenue": 35.49743599212703
+      },
+      {
+        "equipment_age_band": "4+ years",
+        "customers": 188,
+        "churn_rate": 0.48936170212765956,
+        "mean_monthly_revenue": 29.79886015325862
+      }
+    ],
+    "segment_rates": [
+      {
+        "segment": "equipment_age_band",
+        "segment_value": "0-1 year",
+        "customers": 54683,
+        "churn_rate": 0.45216977854177715,
+        "mean_monthly_revenue": 65.81266415668496
+      },
+      {
+        "segment": "equipment_age_band",
+        "segment_value": "1-2 years",
+        "customers": 34505,
+        "churn_rate": 0.538385741196928,
+        "mean_monthly_revenue": 52.29024654846871
+      },
+      {
+        "segment": "equipment_age_band",
+        "segment_value": "2-3 years",
+        "customers": 9258,
+        "churn_rate": 0.5752862389284943,
+        "mean_monthly_revenue": 44.53568231620138
+      },
+      {
+        "segment": "equipment_age_band",
+        "segment_value": "3-4 years",
+        "customers": 1365,
+        "churn_rate": 0.6161172161172161,
+        "mean_monthly_revenue": 35.49743599212703
+      },
+      {
+        "segment": "equipment_age_band",
+        "segment_value": "4+ years",
+        "customers": 188,
+        "churn_rate": 0.48936170212765956,
+        "mean_monthly_revenue": 29.79886015325862
+      },
+      {
+        "segment": "tenure_band",
+        "segment_value": "0-12",
+        "customers": 32443,
+        "churn_rate": 0.46777425022346886,
+        "mean_monthly_revenue": 59.56989856703713
+      },
+      {
+        "segment": "tenure_band",
+        "segment_value": "13-24",
+        "customers": 42868,
+        "churn_rate": 0.5177988242978445,
+        "mean_monthly_revenue": 58.66641144543512
+      },
+      {
+        "segment": "tenure_band",
+        "segment_value": "25-36",
+        "customers": 19024,
+        "churn_rate": 0.49989486963835156,
+        "mean_monthly_revenue": 56.97106317863562
+      },
+      {
+        "segment": "tenure_band",
+        "segment_value": "37-48",
+        "customers": 4591,
+        "churn_rate": 0.48115878893487257,
+        "mean_monthly_revenue": 58.548237200504694
+      },
+      {
+        "segment": "tenure_band",
+        "segment_value": "49-60",
+        "customers": 1072,
+        "churn_rate": 0.4375,
+        "mean_monthly_revenue": 66.8152940236788
+      },
+      {
+        "segment": "tenure_band",
+        "segment_value": "61+",
+        "customers": 2,
+        "churn_rate": 0.5,
+        "mean_monthly_revenue": 25.98625
+      },
+      {
+        "segment": "hnd_webcap",
+        "segment_value": "UNKW",
+        "customers": 235,
+        "churn_rate": 0.3659574468085106,
+        "mean_monthly_revenue": 71.09909929076596
+      },
+      {
+        "segment": "hnd_webcap",
+        "segment_value": "WC",
+        "customers": 13843,
+        "churn_rate": 0.5630282453225457,
+        "mean_monthly_revenue": 49.06184259731136
+      },
+      {
+        "segment": "hnd_webcap",
+        "segment_value": "WCMB",
+        "customers": 75733,
+        "churn_rate": 0.47079872710707354,
+        "mean_monthly_revenue": 62.36037892021074
+      },
+      {
+        "segment": "refurb_new",
+        "segment_value": "N",
+        "customers": 85593,
+        "churn_rate": 0.48910541749909453,
+        "mean_monthly_revenue": 57.91604654435109
+      },
+      {
+        "segment": "refurb_new",
+        "segment_value": "R",
+        "customers": 14406,
+        "churn_rate": 0.5343606830487297,
+        "mean_monthly_revenue": 63.49824214119997
+      },
+      {
+        "segment": "asl_flag",
+        "segment_value": "N",
+        "customers": 86064,
+        "churn_rate": 0.5095975088306377,
+        "mean_monthly_revenue": 57.32157805801692
+      },
+      {
+        "segment": "asl_flag",
+        "segment_value": "Y",
+        "customers": 13936,
+        "churn_rate": 0.40929965556831227,
+        "mean_monthly_revenue": 67.35914091389087
+      },
+      {
+        "segment": "dualband",
+        "segment_value": "N",
+        "customers": 23196,
+        "churn_rate": 0.5368166925331954,
+        "mean_monthly_revenue": 53.13175026781408
+      },
+      {
+        "segment": "dualband",
+        "segment_value": "T",
+        "customers": 4316,
+        "churn_rate": 0.42191844300278036,
+        "mean_monthly_revenue": 64.69311489988935
+      },
+      {
+        "segment": "dualband",
+        "segment_value": "U",
+        "customers": 222,
+        "churn_rate": 0.34684684684684686,
+        "mean_monthly_revenue": 72.9789114113964
+      },
+      {
+        "segment": "dualband",
+        "segment_value": "Y",
+        "customers": 72265,
+        "churn_rate": 0.4872621601051685,
+        "mean_monthly_revenue": 60.10367842163591
+      }
+    ],
+    "numeric_summary": [
+      {
+        "metric": "rev_Mean",
+        "non_churn_median": 48.87625,
+        "churn_median": 47.49,
+        "absolute_difference": -1.3862499999999969
+      },
+      {
+        "metric": "mou_Mean",
+        "non_churn_median": 380.5,
+        "churn_median": 329.75,
+        "absolute_difference": -50.75
+      },
+      {
+        "metric": "totmrc_Mean",
+        "non_churn_median": 44.99,
+        "churn_median": 43.4175,
+        "absolute_difference": -1.5725000000000051
+      },
+      {
+        "metric": "change_mou",
+        "non_churn_median": -3.0,
+        "churn_median": -10.0,
+        "absolute_difference": -7.0
+      },
+      {
+        "metric": "change_rev",
+        "non_churn_median": -0.2925,
+        "churn_median": -0.315,
+        "absolute_difference": -0.02250000000000002
+      },
+      {
+        "metric": "months",
+        "non_churn_median": 16.0,
+        "churn_median": 17.0,
+        "absolute_difference": 1.0
+      },
+      {
+        "metric": "eqpdays",
+        "non_churn_median": 310.0,
+        "churn_median": 366.0,
+        "absolute_difference": 56.0
+      },
+      {
+        "metric": "call_failure_rate",
+        "non_churn_median": 0.05363424902772915,
+        "churn_median": 0.05654761904464285,
+        "absolute_difference": 0.002913370016913705
+      },
+      {
+        "metric": "completion_rate",
+        "non_churn_median": 0.7702166772590746,
+        "churn_median": 0.764397905852293,
+        "absolute_difference": -0.005818771406781664
+      }
+    ]
+  },
+  "model": {
+    "metrics": [
+      {
+        "model": "Baseline most-frequent",
+        "accuracy": 0.5043666666666666,
+        "roc_auc": 0.5,
+        "average_precision": 0.4956333333333333,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "model": "Operational XGBoost",
+        "accuracy": 0.6253333333333333,
+        "roc_auc": 0.6817536492194411,
+        "average_precision": 0.6690074957852996,
+        "precision": 0.616455939926834,
+        "recall": 0.645974846997108,
+        "f1": 0.6308702791461412
+      }
+    ],
+    "deciles": [
+      {
+        "risk_decile": 1,
+        "customers": 3000,
+        "churners": 2328,
+        "churn_rate": 0.776,
+        "avg_predicted_probability": 0.7323023080825806,
+        "cumulative_churners": 2328,
+        "cumulative_capture_rate": 0.15656735489945525
+      },
+      {
+        "risk_decile": 2,
+        "customers": 3000,
+        "churners": 1976,
+        "churn_rate": 0.6586666666666666,
+        "avg_predicted_probability": 0.6367108821868896,
+        "cumulative_churners": 4304,
+        "cumulative_capture_rate": 0.2894612953123949
+      },
+      {
+        "risk_decile": 3,
+        "customers": 3000,
+        "churners": 1822,
+        "churn_rate": 0.6073333333333333,
+        "avg_predicted_probability": 0.5921749472618103,
+        "cumulative_churners": 6126,
+        "cumulative_capture_rate": 0.411998116887484
+      },
+      {
+        "risk_decile": 4,
+        "customers": 3000,
+        "churners": 1654,
+        "churn_rate": 0.5513333333333333,
+        "avg_predicted_probability": 0.5552874207496643,
+        "cumulative_churners": 7780,
+        "cumulative_capture_rate": 0.5232362633667361
+      },
+      {
+        "risk_decile": 5,
+        "customers": 3000,
+        "churners": 1549,
+        "churn_rate": 0.5163333333333333,
+        "avg_predicted_probability": 0.5223967432975769,
+        "cumulative_churners": 9329,
+        "cumulative_capture_rate": 0.6274127379110902
+      },
+      {
+        "risk_decile": 6,
+        "customers": 3000,
+        "churners": 1470,
+        "churn_rate": 0.49,
+        "avg_predicted_probability": 0.4894508123397827,
+        "cumulative_churners": 10799,
+        "cumulative_capture_rate": 0.7262761449996638
+      },
+      {
+        "risk_decile": 7,
+        "customers": 3000,
+        "churners": 1342,
+        "churn_rate": 0.44733333333333336,
+        "avg_predicted_probability": 0.452504426240921,
+        "cumulative_churners": 12141,
+        "cumulative_capture_rate": 0.8165310377295043
+      },
+      {
+        "risk_decile": 8,
+        "customers": 3000,
+        "churners": 1159,
+        "churn_rate": 0.3863333333333333,
+        "avg_predicted_probability": 0.40490418672561646,
+        "cumulative_churners": 13300,
+        "cumulative_capture_rate": 0.894478445087094
+      },
+      {
+        "risk_decile": 9,
+        "customers": 3000,
+        "churners": 947,
+        "churn_rate": 0.31566666666666665,
+        "avg_predicted_probability": 0.3368842899799347,
+        "cumulative_churners": 14247,
+        "cumulative_capture_rate": 0.9581680005380322
+      },
+      {
+        "risk_decile": 10,
+        "customers": 3000,
+        "churners": 622,
+        "churn_rate": 0.20733333333333334,
+        "avg_predicted_probability": 0.2435760647058487,
+        "cumulative_churners": 14869,
+        "cumulative_capture_rate": 1.0
+      }
+    ],
+    "feature_importance": [
+      {
+        "original_feature": "equipment_age_band",
+        "importance": 0.10562235116958618,
+        "importance_share": 0.10562235116958618
+      },
+      {
+        "original_feature": "refurb_new",
+        "importance": 0.09340538829565048,
+        "importance_share": 0.09340538829565048
+      },
+      {
+        "original_feature": "eqpdays",
+        "importance": 0.061190783977508545,
+        "importance_share": 0.061190783977508545
+      },
+      {
+        "original_feature": "tenure_band",
+        "importance": 0.04836175590753555,
+        "importance_share": 0.04836175590753555
+      },
+      {
+        "original_feature": "months",
+        "importance": 0.03703764081001282,
+        "importance_share": 0.03703764081001282
+      },
+      {
+        "original_feature": "hnd_webcap",
+        "importance": 0.031326014548540115,
+        "importance_share": 0.031326014548540115
+      },
+      {
+        "original_feature": "asl_flag",
+        "importance": 0.02419905550777912,
+        "importance_share": 0.02419905550777912
+      },
+      {
+        "original_feature": "dualband",
+        "importance": 0.02381552755832672,
+        "importance_share": 0.02381552755832672
+      },
+      {
+        "original_feature": "hnd_price",
+        "importance": 0.02329045534133911,
+        "importance_share": 0.02329045534133911
+      },
+      {
+        "original_feature": "mou_Mean",
+        "importance": 0.017517244443297386,
+        "importance_share": 0.017517244443297386
+      },
+      {
+        "original_feature": "overage_revenue_share",
+        "importance": 0.016405008733272552,
+        "importance_share": 0.016405008733272552
+      },
+      {
+        "original_feature": "avgrev",
+        "importance": 0.01475011371076107,
+        "importance_share": 0.01475011371076107
+      },
+      {
+        "original_feature": "totmrc_Mean",
+        "importance": 0.014534673653542995,
+        "importance_share": 0.014534673653542995
+      },
+      {
+        "original_feature": "uniqsubs",
+        "importance": 0.014382468536496162,
+        "importance_share": 0.014382468536496162
+      },
+      {
+        "original_feature": "change_mou",
+        "importance": 0.014376746490597725,
+        "importance_share": 0.014376746490597725
+      },
+      {
+        "original_feature": "avgqty",
+        "importance": 0.012422991916537285,
+        "importance_share": 0.012422991916537285
+      },
+      {
+        "original_feature": "avgmou",
+        "importance": 0.01240961067378521,
+        "importance_share": 0.01240961067378521
+      },
+      {
+        "original_feature": "mou_cvce_Mean",
+        "importance": 0.012096644379198551,
+        "importance_share": 0.012096644379198551
+      },
+      {
+        "original_feature": "vceovr_Mean",
+        "importance": 0.011472801677882671,
+        "importance_share": 0.011472801677882671
+      },
+      {
+        "original_feature": "call_failure_rate",
+        "importance": 0.011445403099060059,
+        "importance_share": 0.011445403099060059
+      },
+      {
+        "original_feature": "phones",
+        "importance": 0.011274158954620361,
+        "importance_share": 0.011274158954620361
+      },
+      {
+        "original_feature": "avg3qty",
+        "importance": 0.011148573830723763,
+        "importance_share": 0.011148573830723763
+      },
+      {
+        "original_feature": "totcalls",
+        "importance": 0.010556493885815144,
+        "importance_share": 0.010556493885815144
+      },
+      {
+        "original_feature": "avg3mou",
+        "importance": 0.009806298650801182,
+        "importance_share": 0.009806298650801182
+      },
+      {
+        "original_feature": "actvsubs",
+        "importance": 0.009753857739269733,
+        "importance_share": 0.009753857739269733
+      },
+      {
+        "original_feature": "ovrmou_Mean",
+        "importance": 0.009612955152988434,
+        "importance_share": 0.009612955152988434
+      },
+      {
+        "original_feature": "iwylis_vce_Mean",
+        "importance": 0.009065564721822739,
+        "importance_share": 0.009065564721822739
+      },
+      {
+        "original_feature": "completion_rate",
+        "importance": 0.009059091098606586,
+        "importance_share": 0.009059091098606586
+      },
+      {
+        "original_feature": "adjrev",
+        "importance": 0.008899995125830173,
+        "importance_share": 0.008899995125830173
+      },
+      {
+        "original_feature": "complete_Mean",
+        "importance": 0.008845812641084194,
+        "importance_share": 0.008845812641084194
+      },
+      {
+        "original_feature": "change_rev",
+        "importance": 0.00867050513625145,
+        "importance_share": 0.00867050513625145
+      },
+      {
+        "original_feature": "avg3rev",
+        "importance": 0.008664480410516262,
+        "importance_share": 0.008664480410516262
+      },
+      {
+        "original_feature": "avg6rev",
+        "importance": 0.008551842533051968,
+        "importance_share": 0.008551842533051968
+      },
+      {
+        "original_feature": "rev_Mean",
+        "importance": 0.008458989672362804,
+        "importance_share": 0.008458989672362804
+      },
+      {
+        "original_feature": "custcare_Mean",
+        "importance": 0.008372276090085506,
+        "importance_share": 0.008372276090085506
+      },
+      {
+        "original_feature": "ovrrev_Mean",
+        "importance": 0.0083463154733181,
+        "importance_share": 0.0083463154733181
+      },
+      {
+        "original_feature": "opk_vce_Mean",
+        "importance": 0.008273225277662277,
+        "importance_share": 0.008273225277662277
+      },
+      {
+        "original_feature": "cc_mou_Mean",
+        "importance": 0.008019985631108284,
+        "importance_share": 0.008019985631108284
+      },
+      {
+        "original_feature": "mou_opkv_Mean",
+        "importance": 0.007955548353493214,
+        "importance_share": 0.007955548353493214
+      },
+      {
+        "original_feature": "adjqty",
+        "importance": 0.007925683632493019,
+        "importance_share": 0.007925683632493019
+      },
+      {
+        "original_feature": "peak_vce_Mean",
+        "importance": 0.007857516407966614,
+        "importance_share": 0.007857516407966614
+      },
+      {
+        "original_feature": "mou_rvce_Mean",
+        "importance": 0.00782043021172285,
+        "importance_share": 0.00782043021172285
+      },
+      {
+        "original_feature": "mou_peav_Mean",
+        "importance": 0.007658614777028561,
+        "importance_share": 0.007658614777028561
+      },
+      {
+        "original_feature": "drop_vce_Mean",
+        "importance": 0.007433503866195679,
+        "importance_share": 0.007433503866195679
+      },
+      {
+        "original_feature": "comp_vce_Mean",
+        "importance": 0.007259078789502382,
+        "importance_share": 0.007259078789502382
+      },
+      {
+        "original_feature": "mouiwylisv_Mean",
+        "importance": 0.007177424151450396,
+        "importance_share": 0.007177424151450396
+      },
+      {
+        "original_feature": "avg6mou",
+        "importance": 0.006895214784890413,
+        "importance_share": 0.006895214784890413
+      },
+      {
+        "original_feature": "plcd_vce_Mean",
+        "importance": 0.006770213134586811,
+        "importance_share": 0.006770213134586811
+      },
+      {
+        "original_feature": "recv_vce_Mean",
+        "importance": 0.006570476572960615,
+        "importance_share": 0.006570476572960615
+      },
+      {
+        "original_feature": "totrev",
+        "importance": 0.006496740039438009,
+        "importance_share": 0.006496740039438009
+      },
+      {
+        "original_feature": "roam_Mean",
+        "importance": 0.0062793223187327385,
+        "importance_share": 0.0062793223187327385
+      },
+      {
+        "original_feature": "mouowylisv_Mean",
+        "importance": 0.006120382808148861,
+        "importance_share": 0.006120382808148861
+      },
+      {
+        "original_feature": "owylis_vce_Mean",
+        "importance": 0.006074896082282066,
+        "importance_share": 0.006074896082282066
+      },
+      {
+        "original_feature": "drop_blk_Mean",
+        "importance": 0.006000920198857784,
+        "importance_share": 0.006000920198857784
+      },
+      {
+        "original_feature": "inonemin_Mean",
+        "importance": 0.005866289604455233,
+        "importance_share": 0.005866289604455233
+      },
+      {
+        "original_feature": "recv_sms_Mean",
+        "importance": 0.005799025762826204,
+        "importance_share": 0.005799025762826204
+      },
+      {
+        "original_feature": "threeway_Mean",
+        "importance": 0.005782253574579954,
+        "importance_share": 0.005782253574579954
+      },
+      {
+        "original_feature": "avg6qty",
+        "importance": 0.005724103190004826,
+        "importance_share": 0.005724103190004826
+      },
+      {
+        "original_feature": "da_Mean",
+        "importance": 0.005711582489311695,
+        "importance_share": 0.005711582489311695
+      },
+      {
+        "original_feature": "mou_pead_Mean",
+        "importance": 0.005674007348716259,
+        "importance_share": 0.005674007348716259
+      },
+      {
+        "original_feature": "totmou",
+        "importance": 0.00567129859700799,
+        "importance_share": 0.00567129859700799
+      },
+      {
+        "original_feature": "ccrndmou_Mean",
+        "importance": 0.0056295027025043964,
+        "importance_share": 0.0056295027025043964
+      },
+      {
+        "original_feature": "adjmou",
+        "importance": 0.005599174182862043,
+        "importance_share": 0.005599174182862043
+      },
+      {
+        "original_feature": "mou_cdat_Mean",
+        "importance": 0.005596890114247799,
+        "importance_share": 0.005596890114247799
+      },
+      {
+        "original_feature": "new_cell",
+        "importance": 0.00555042177438736,
+        "importance_share": 0.00555042177438736
+      },
+      {
+        "original_feature": "mou_opkd_Mean",
+        "importance": 0.00547002675011754,
+        "importance_share": 0.00547002675011754
+      },
+      {
+        "original_feature": "peak_dat_Mean",
+        "importance": 0.005292263813316822,
+        "importance_share": 0.005292263813316822
+      },
+      {
+        "original_feature": "blck_vce_Mean",
+        "importance": 0.005104131530970335,
+        "importance_share": 0.005104131530970335
+      },
+      {
+        "original_feature": "models",
+        "importance": 0.005008861888200045,
+        "importance_share": 0.005008861888200045
+      },
+      {
+        "original_feature": "opk_dat_Mean",
+        "importance": 0.004967654589563608,
+        "importance_share": 0.004967654589563608
+      },
+      {
+        "original_feature": "comp_dat_Mean",
+        "importance": 0.004918805323541164,
+        "importance_share": 0.004918805323541164
+      },
+      {
+        "original_feature": "attempt_Mean",
+        "importance": 0.0049137575551867485,
+        "importance_share": 0.0049137575551867485
+      },
+      {
+        "original_feature": "unan_vce_Mean",
+        "importance": 0.0046839783899486065,
+        "importance_share": 0.0046839783899486065
+      },
+      {
+        "original_feature": "callwait_Mean",
+        "importance": 0.004670017398893833,
+        "importance_share": 0.004670017398893833
+      },
+      {
+        "original_feature": "plcd_dat_Mean",
+        "importance": 0.004177874885499477,
+        "importance_share": 0.004177874885499477
+      },
+      {
+        "original_feature": "unan_dat_Mean",
+        "importance": 0.004135919269174337,
+        "importance_share": 0.004135919269174337
+      },
+      {
+        "original_feature": "datovr_Mean",
+        "importance": 0.0036483106669038534,
+        "importance_share": 0.0036483106669038534
+      },
+      {
+        "original_feature": "drop_dat_Mean",
+        "importance": 0.0026648042257875204,
+        "importance_share": 0.0026648042257875204
+      },
+      {
+        "original_feature": "callfwdv_Mean",
+        "importance": 0.0,
+        "importance_share": 0.0
+      },
+      {
+        "original_feature": "blck_dat_Mean",
+        "importance": 0.0,
+        "importance_share": 0.0
+      }
+    ],
+    "top10": {
+      "risk_decile": 1.0,
+      "customers": 3000.0,
+      "churners": 2328.0,
+      "churn_rate": 0.776,
+      "avg_predicted_probability": 0.7323023080825806,
+      "cumulative_churners": 2328.0,
+      "cumulative_capture_rate": 0.15656735489945525
+    },
+    "top20": {
+      "customers": 6000,
+      "churners": 4304,
+      "churn_rate": 0.7173333333333334,
+      "capture_rate": 0.2894612953123949
+    },
+    "confusion_matrix": [
+      [
+        9155,
+        5976
+      ],
+      [
+        5264,
+        9605
+      ]
+    ],
+    "holdout_size": 30000,
+    "numeric_cols": [
+      "rev_Mean",
+      "mou_Mean",
+      "totmrc_Mean",
+      "da_Mean",
+      "ovrmou_Mean",
+      "ovrrev_Mean",
+      "vceovr_Mean",
+      "datovr_Mean",
+      "roam_Mean",
+      "change_mou",
+      "change_rev",
+      "drop_vce_Mean",
+      "drop_dat_Mean",
+      "blck_vce_Mean",
+      "blck_dat_Mean",
+      "unan_vce_Mean",
+      "unan_dat_Mean",
+      "plcd_vce_Mean",
+      "plcd_dat_Mean",
+      "recv_vce_Mean",
+      "recv_sms_Mean",
+      "comp_vce_Mean",
+      "comp_dat_Mean",
+      "custcare_Mean",
+      "ccrndmou_Mean",
+      "cc_mou_Mean",
+      "inonemin_Mean",
+      "threeway_Mean",
+      "mou_cvce_Mean",
+      "mou_cdat_Mean",
+      "mou_rvce_Mean",
+      "owylis_vce_Mean",
+      "mouowylisv_Mean",
+      "iwylis_vce_Mean",
+      "mouiwylisv_Mean",
+      "peak_vce_Mean",
+      "peak_dat_Mean",
+      "mou_peav_Mean",
+      "mou_pead_Mean",
+      "opk_vce_Mean",
+      "opk_dat_Mean",
+      "mou_opkv_Mean",
+      "mou_opkd_Mean",
+      "drop_blk_Mean",
+      "attempt_Mean",
+      "complete_Mean",
+      "callfwdv_Mean",
+      "callwait_Mean",
+      "months",
+      "uniqsubs",
+      "actvsubs",
+      "totcalls",
+      "totmou",
+      "totrev",
+      "adjrev",
+      "adjmou",
+      "adjqty",
+      "avgrev",
+      "avgmou",
+      "avgqty",
+      "avg3mou",
+      "avg3qty",
+      "avg3rev",
+      "avg6mou",
+      "avg6qty",
+      "avg6rev",
+      "hnd_price",
+      "phones",
+      "models",
+      "eqpdays",
+      "call_failure_rate",
+      "completion_rate",
+      "overage_revenue_share"
+    ],
+    "categorical_cols": [
+      "new_cell",
+      "asl_flag",
+      "dualband",
+      "refurb_new",
+      "hnd_webcap",
+      "equipment_age_band",
+      "tenure_band"
+    ]
+  },
+  "campaign": {
+    "target_customers": 10000,
+    "expected_churners_reached": 7760.0,
+    "avg_monthly_revenue_churners": 58.211073936641824,
+    "months": 6,
+    "cost_per_target": 20,
+    "break_even_save_rate": 0.07379236209803412,
+    "sensitivity": [
+      {
+        "save_rate": 0.05,
+        "target_customers": 10000,
+        "expected_churners_reached": 7760.0,
+        "gross_retained_revenue": 135515.38012450218,
+        "campaign_cost": 200000,
+        "net_impact": -64484.619875497825
+      },
+      {
+        "save_rate": 0.1,
+        "target_customers": 10000,
+        "expected_churners_reached": 7760.0,
+        "gross_retained_revenue": 271030.76024900435,
+        "campaign_cost": 200000,
+        "net_impact": 71030.76024900435
+      },
+      {
+        "save_rate": 0.15,
+        "target_customers": 10000,
+        "expected_churners_reached": 7760.0,
+        "gross_retained_revenue": 406546.1403735065,
+        "campaign_cost": 200000,
+        "net_impact": 206546.14037350653
+      },
+      {
+        "save_rate": 0.2,
+        "target_customers": 10000,
+        "expected_churners_reached": 7760.0,
+        "gross_retained_revenue": 542061.5204980087,
+        "campaign_cost": 200000,
+        "net_impact": 342061.5204980087
+      },
+      {
+        "save_rate": 0.25,
+        "target_customers": 10000,
+        "expected_churners_reached": 7760.0,
+        "gross_retained_revenue": 677576.9006225108,
+        "campaign_cost": 200000,
+        "net_impact": 477576.9006225108
+      }
+    ],
+    "selected_15pct": {
+      "save_rate": 0.15,
+      "target_customers": 10000.0,
+      "expected_churners_reached": 7760.0,
+      "gross_retained_revenue": 406546.1403735065,
+      "campaign_cost": 200000.0,
+      "net_impact": 206546.14037350653
+    }
+  },
+  "excluded_operational_fields": [
+    "ethnic",
+    "marital",
+    "adults",
+    "income",
+    "numbcars",
+    "HHstatin",
+    "dwllsize",
+    "dwlltype",
+    "ownrent",
+    "lor",
+    "kid0_2",
+    "kid3_5",
+    "kid6_10",
+    "kid11_15",
+    "kid16_17",
+    "truck",
+    "rv",
+    "forgntvl",
+    "prizm_social_one",
+    "area",
+    "crclscod",
+    "creditcd",
+    "infobase"
+  ],
+  "charts": {
+    "equipment": "csv_only_charts/csv_chart_01_equipment_churn.png",
+    "features": "csv_only_charts/csv_chart_02_feature_importance.png",
+    "deciles": "csv_only_charts/csv_chart_03_risk_deciles.png",
+    "campaign": "csv_only_charts/csv_chart_04_campaign_sensitivity.png"
+  }
+}

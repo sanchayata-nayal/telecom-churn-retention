@@ -1,0 +1,19 @@
+{
+  "model_name": "XGBoost",
+  "training_date": "2026-06-08",
+  "dataset_version": "Company_A_v1",
+  "random_state": 99,
+  "data_shapes": {
+    "train": 70000,
+    "val": 15000,
+    "test": 15000
+  },
+  "num_features": 82,
+  "cat_features": 21,
+  "test_metrics": {
+    "auc_roc": 0.7079,
+    "f1_score": 0.6514
+  },
+  "null_threshold": 0.4,
+  "split_ratio": "70/15/15 stratified"
+}

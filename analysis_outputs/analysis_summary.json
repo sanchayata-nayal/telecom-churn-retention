@@ -1,0 +1,166 @@
+{
+  "data_quality": {
+    "client_rows": 100000,
+    "record_rows": 100000,
+    "rows": 100000,
+    "columns": 100,
+    "client_duplicate_ids": 0,
+    "record_duplicate_ids": 0,
+    "joined_duplicate_ids": 0,
+    "client_unmatched_ids": 0,
+    "record_unmatched_ids": 0
+  },
+  "missing_top10": [
+    {
+      "column": "numbcars",
+      "missing_count": 49366,
+      "missing_rate": 0.49366
+    },
+    {
+      "column": "dwllsize",
+      "missing_count": 38308,
+      "missing_rate": 0.38308
+    },
+    {
+      "column": "HHstatin",
+      "missing_count": 37923,
+      "missing_rate": 0.37923
+    },
+    {
+      "column": "ownrent",
+      "missing_count": 33706,
+      "missing_rate": 0.33706
+    },
+    {
+      "column": "dwlltype",
+      "missing_count": 31909,
+      "missing_rate": 0.31909
+    },
+    {
+      "column": "lor",
+      "missing_count": 30190,
+      "missing_rate": 0.3019
+    },
+    {
+      "column": "income",
+      "missing_count": 25436,
+      "missing_rate": 0.25436
+    },
+    {
+      "column": "adults",
+      "missing_count": 23019,
+      "missing_rate": 0.23019
+    },
+    {
+      "column": "infobase",
+      "missing_count": 22079,
+      "missing_rate": 0.22079
+    },
+    {
+      "column": "hnd_webcap",
+      "missing_count": 10189,
+      "missing_rate": 0.10189
+    }
+  ],
+  "churn": {
+    "count": 49562,
+    "rate": 0.49562,
+    "mean_rev": 58.7199848459021,
+    "median_rev": 48.195
+  },
+  "model_metrics": {
+    "Baseline": {
+      "accuracy": 0.5043666666666666,
+      "roc_auc": 0.5,
+      "average_precision": 0.4956333333333333,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "Operational XGBoost": {
+      "accuracy": 0.6273333333333333,
+      "roc_auc": 0.6840356566040133,
+      "average_precision": 0.6716129426076691,
+      "precision": 0.6186707842758798,
+      "recall": 0.6467146411998117,
+      "f1": 0.632381954491648
+    }
+  },
+  "confusion_matrix": [
+    [
+      9204,
+      5927
+    ],
+    [
+      5253,
+      9616
+    ]
+  ],
+  "top10": {
+    "customers": 3000,
+    "churners": 2333,
+    "churn_rate": 0.7776666666666666,
+    "capture_rate": 0.15690362499159324,
+    "avg_monthly_revenue_all": 52.8338130464267,
+    "avg_monthly_revenue_churners": 51.87641800205414,
+    "equipment_older_than_2y_share": 0.16133333333333333
+  },
+  "top20": {
+    "customers": 6000,
+    "churners": 4328,
+    "churn_rate": 0.7213333333333334,
+    "capture_rate": 0.29107539175465735
+  },
+  "top_features": [
+    "equipment_age_band",
+    "refurb_new",
+    "eqpdays",
+    "tenure_band",
+    "months",
+    "hnd_webcap",
+    "asl_flag",
+    "hnd_price",
+    "dualband",
+    "mou_Mean"
+  ],
+  "excluded_operational_fields": [
+    "ethnic",
+    "marital",
+    "adults",
+    "income",
+    "numbcars",
+    "HHstatin",
+    "dwllsize",
+    "dwlltype",
+    "ownrent",
+    "lor",
+    "kid0_2",
+    "kid3_5",
+    "kid6_10",
+    "kid11_15",
+    "kid16_17",
+    "truck",
+    "rv",
+    "forgntvl",
+    "prizm_social_one",
+    "area",
+    "crclscod",
+    "creditcd",
+    "infobase"
+  ],
+  "strongest_equipment_bins": "3-4 years churn 61.6% (n=1,365); 2-3 years churn 57.5% (n=9,258)",
+  "campaign": {
+    "targeted_share": 0.1,
+    "retention_horizon_months": 6,
+    "save_rate": 0.15,
+    "intervention_cost_per_targeted_customer": 20.0,
+    "targeted_customers": 10000.0,
+    "estimated_churners_reached": 7776.666666666666,
+    "avg_monthly_revenue_at_risk": 51.87641800205414,
+    "gross_retained_revenue": 363083.0495963769,
+    "campaign_cost": 200000.0,
+    "net_impact": 163083.0495963769,
+    "break_even_save_rate": 0.08262572442682095,
+    "cost_per_customer": 20.0
+  }
+}

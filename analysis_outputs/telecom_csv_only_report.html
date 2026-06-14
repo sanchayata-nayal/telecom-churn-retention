@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telecom CSV Churn Opportunity</title>
+  <style>
+    :root {
+      --ink: #1F2430;
+      --muted: #687084;
+      --line: #DDE2EB;
+      --surface: #FAFAFC;
+      --panel: #FFFFFF;
+      --blue: #4F77C8;
+      --gold: #E3B23C;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--surface);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.45;
+    }
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 36px 22px 56px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 22px;
+      margin-bottom: 24px;
+    }
+    .eyebrow {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: clamp(30px, 4vw, 48px);
+      line-height: 1.04;
+      margin: 8px 0 12px;
+      letter-spacing: 0;
+    }
+    h2 {
+      font-size: 22px;
+      margin: 30px 0 10px;
+      letter-spacing: 0;
+    }
+    h3 {
+      font-size: 17px;
+      margin: 18px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 8px 0 12px; }
+    .lead {
+      max-width: 860px;
+      font-size: 18px;
+    }
+    .source {
+      background: #EFF4FB;
+      border: 1px solid #D2DCE9;
+      padding: 12px 14px;
+      margin-top: 16px;
+      border-radius: 6px;
+      color: #344155;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin: 20px 0 8px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 14px 14px 12px;
+      min-height: 116px;
+    }
+    .label {
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+    .value {
+      font-size: 28px;
+      font-weight: 800;
+      margin-top: 5px;
+    }
+    .note {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 4px;
+    }
+    .finding {
+      background: var(--panel);
+      border-left: 5px solid var(--blue);
+      border-top: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 15px 16px;
+      margin: 14px 0;
+    }
+    .finding strong { display: block; margin-bottom: 4px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 12px;
+    }
+    figure {
+      margin: 0;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 10px;
+    }
+    figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      margin: 10px 0 18px;
+      font-size: 14px;
+    }
+    th, td {
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #F0F3F8;
+      font-size: 12px;
+      text-transform: uppercase;
+      color: #3D4658;
+    }
+    ul {
+      padding-left: 22px;
+    }
+    li {
+      margin: 7px 0;
+    }
+    footer {
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      margin-top: 28px;
+      padding-top: 14px;
+      font-size: 13px;
+    }
+    @media (max-width: 840px) {
+      main { padding: 24px 14px 42px; }
+      .cards, .grid { grid-template-columns: 1fr; }
+      .value { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">CSV-only Data Analytics report</div>
+    <h1>Telecom CSV Churn Opportunity</h1>
+    <p class="lead">The strongest decision-ready opportunity in the two attached CSVs is a ranked retention pilot for the highest-risk customers, with the first business hypothesis centered on equipment lifecycle and handset-related service friction.</p>
+    <div class="source">CSV-only scope: the analysis uses only Final Assignment/telecom/Client.csv and Final Assignment/telecom/Record.csv. The exact business definition of the churn window is inferred only from the churn column name.</div>
+  </header>
+
+  <section class="cards"><section class='card'><div class='label'>Joined customers</div><div class='value'>100,000</div><div class='note'>Validated one-to-one join on Customer_ID</div></section><section class='card'><div class='label'>CSV churn rate</div><div class='value'>49.6%</div><div class='note'>49,562 churners in the target column</div></section><section class='card'><div class='label'>Model AUC</div><div class='value'>0.682</div><div class='note'>Baseline AUC 0.500</div></section><section class='card'><div class='label'>Top 10% churn</div><div class='value'>77.6%</div><div class='note'>Held-out risk decile 1</div></section><section class='card'><div class='label'>Top 20% capture</div><div class='value'>28.9%</div><div class='note'>4,304 of holdout churners captured</div></section><section class='card'><div class='label'>Pilot net impact</div><div class='value'>206,546</div><div class='note'>15% save-rate assumption, CSV revenue units</div></section></section>
+
+  <section>
+    <h2>Recommendation</h2>
+    <div class="finding">
+      <strong>Run a controlled top-risk retention pilot before broad discounts.</strong>
+      Target the highest 10% predicted-risk customers first. In the holdout sample this group shows 77.6% observed churn versus 49.6% overall, so outreach is much more concentrated than a blanket offer.
+    </div>
+    <div class="finding">
+      <strong>Lead with equipment and service-fit offers.</strong>
+      The highest churn equipment band is 3-4 years at 61.6% churn, and the model's top signals include handset/equipment age, refurb/new status, tenure, web capability, and handset price. This supports a pilot around upgrade eligibility, handset refresh, and plan/service-fit messaging.
+    </div>
+    <div class="finding">
+      <strong>Measure incremental save rate, not just model score.</strong>
+      With a 10,000-customer target, the CSV-based sizing estimates about 7,760 likely churners reached. At a 15% save-rate assumption, six-month retained revenue is 406,546 against 200,000 contact cost, or 206,546 net. Break-even is about 7.4%.
+    </div>
+  </section>
+
+  <section>
+    <h2>Model Evidence</h2>
+    <p>The operational model excludes demographic, geography, credit-style, and missing-heavy household fields as direct targeting features. It is useful for ranking risk, but it does not prove an intervention will cause retention.</p>
+    <table><thead><tr><th>model</th><th>accuracy</th><th>roc_auc</th><th>average_precision</th><th>precision</th><th>recall</th><th>f1</th></tr></thead><tbody><tr><td>Baseline most-frequent</td><td>0.504</td><td>0.500</td><td>0.496</td><td>0.000</td><td>0.000</td><td>0.000</td></tr><tr><td>Operational XGBoost</td><td>0.625</td><td>0.682</td><td>0.669</td><td>0.616</td><td>0.646</td><td>0.631</td></tr></tbody></table>
+    <div class="grid">
+      <figure><img src="csv_only_charts/csv_chart_03_risk_deciles.png" alt="Risk decile churn concentration chart"></figure>
+      <figure><img src="csv_only_charts/csv_chart_02_feature_importance.png" alt="Top operational model feature importance chart"></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Customer Signals</h2>
+    <p>Equipment age is the most actionable segment pattern. Very old equipment is sparse, so the more practical operational focus is the broad 2-4 year equipment window where churn is elevated and customer counts are meaningful.</p>
+    <div class="grid">
+      <figure><img src="csv_only_charts/csv_chart_01_equipment_churn.png" alt="Churn by equipment age chart"></figure>
+      <figure><img src="csv_only_charts/csv_chart_04_campaign_sensitivity.png" alt="Campaign sensitivity chart"></figure>
+    </div>
+    <h3>Churn by equipment age</h3>
+    <table><thead><tr><th>equipment_age_band</th><th>customers</th><th>churn_rate</th><th>mean_monthly_revenue</th></tr></thead><tbody><tr><td>0-1 year</td><td>54,683</td><td>45.2%</td><td>66</td></tr><tr><td>1-2 years</td><td>34,505</td><td>53.8%</td><td>52</td></tr><tr><td>2-3 years</td><td>9,258</td><td>57.5%</td><td>45</td></tr><tr><td>3-4 years</td><td>1,365</td><td>61.6%</td><td>35</td></tr><tr><td>4+ years</td><td>188</td><td>48.9%</td><td>30</td></tr></tbody></table>
+    <h3>Risk decile performance</h3>
+    <table><thead><tr><th>risk_decile</th><th>customers</th><th>churners</th><th>churn_rate</th><th>cumulative_capture_rate</th></tr></thead><tbody><tr><td>1.0</td><td>3,000</td><td>2,328</td><td>77.6%</td><td>15.7%</td></tr><tr><td>2.0</td><td>3,000</td><td>1,976</td><td>65.9%</td><td>28.9%</td></tr><tr><td>3.0</td><td>3,000</td><td>1,822</td><td>60.7%</td><td>41.2%</td></tr><tr><td>4.0</td><td>3,000</td><td>1,654</td><td>55.1%</td><td>52.3%</td></tr><tr><td>5.0</td><td>3,000</td><td>1,549</td><td>51.6%</td><td>62.7%</td></tr><tr><td>6.0</td><td>3,000</td><td>1,470</td><td>49.0%</td><td>72.6%</td></tr><tr><td>7.0</td><td>3,000</td><td>1,342</td><td>44.7%</td><td>81.7%</td></tr><tr><td>8.0</td><td>3,000</td><td>1,159</td><td>38.6%</td><td>89.4%</td></tr><tr><td>9.0</td><td>3,000</td><td>947</td><td>31.6%</td><td>95.8%</td></tr><tr><td>10.0</td><td>3,000</td><td>622</td><td>20.7%</td><td>100.0%</td></tr></tbody></table>
+    <h3>Top operational features</h3>
+    <table><thead><tr><th>original_feature</th><th>importance_share</th></tr></thead><tbody><tr><td>equipment_age_band</td><td>10.6%</td></tr><tr><td>refurb_new</td><td>9.3%</td></tr><tr><td>eqpdays</td><td>6.1%</td></tr><tr><td>tenure_band</td><td>4.8%</td></tr><tr><td>months</td><td>3.7%</td></tr><tr><td>hnd_webcap</td><td>3.1%</td></tr><tr><td>asl_flag</td><td>2.4%</td></tr><tr><td>dualband</td><td>2.4%</td></tr><tr><td>hnd_price</td><td>2.3%</td></tr><tr><td>mou_Mean</td><td>1.8%</td></tr><tr><td>overage_revenue_share</td><td>1.6%</td></tr><tr><td>avgrev</td><td>1.5%</td></tr></tbody></table>
+  </section>
+
+  <section>
+    <h2>Data Quality And Caveats</h2>
+    <ul>
+      <li>The joined table has 100,000 rows after a validated one-to-one join. Both source files have 0 or 0 duplicate customer IDs, respectively.</li>
+      <li>The CSVs do not contain a calendar date, so this report avoids trend claims and treats the data as a customer-level snapshot.</li>
+      <li>The exact churn observation window, intervention costs, and save rates are not defined in the CSVs. Campaign economics are assumptions for decision framing, not observed financial results.</li>
+      <li>Some household fields are highly missing, and several revenue/change fields include outliers or negative values. The report uses robust framing and excludes sensitive or governance-sensitive fields from operational targeting.</li>
+    </ul>
+  </section>
+
+  <footer>
+    Generated 2026-06-14T06:01:12.067248+05:30 from Client.csv and Record.csv only. Supporting outputs are in analysis_outputs/tables and analysis_outputs/csv_only_charts.
+  </footer>
+</main>
+</body>
+</html>
