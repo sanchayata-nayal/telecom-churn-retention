@@ -1,0 +1,13 @@
+column,meaning
+Customer_ID,Unique customer ID
+churn,Whether customer churned i.e. left
+eqpdays,Age of current equipment in days
+refurb_new,Whether handset is new or refurbished
+hnd_price,Handset price
+hnd_webcap,Handset web capability
+rev_Mean,Average monthly revenue
+mou_Mean,Average minutes of use
+totmrc_Mean,Average monthly recurring charge
+change_mou,Change in usage
+change_rev,Change in revenue
+months,Customer tenure in months

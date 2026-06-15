@@ -1,8 +1,7 @@
-issue,count_or_rate,planned_treatment
-High-missing demographic or household fields above 30%,6 columns,Document missingness; do not use for final business action unless justified.
-Negative eqpdays values,133 rows,Set to missing in eqpdays_clean during equipment feature engineering.
-Negative revenue or revenue-change values,56178 rows across checked revenue fields,Flag and inspect; do not silently remove.
-Negative usage/revenue change signals,109801 rows across change_mou/change_rev,Keep as possible decline signals after checking outliers; negative values may be valid by definition.
-Missing values in key equipment columns,6 key columns have missing values,Impute or mark Unknown depending on the feature.
-Categorical cardinality,1 categorical columns above 50 unique values,Use controlled encoding later; avoid making final business action depend on high-cardinality categories.
-Customer_ID is an identifier,"100,000 unique IDs",Preserve for outputs but remove from model features and leakage checks.
+issue,what_we_found,what_we_will_do
+High-missing columns,6 columns have more than 30% missing values,Document missingness; do not use high-missing demographic fields for final business action unless justified.
+Negative eqpdays,133 rows,Set to missing later when creating clean equipment age.
+Negative revenue / revenue-change values,56178 rows across checked revenue fields,Flag and inspect; do not silently remove.
+Negative usage/revenue change values,109801 rows across change_mou and change_rev,Keep as possible decline signals after checking outliers.
+Missing equipment fields,6 key equipment columns have missing values,Impute or mark Unknown depending on the feature.
+Customer_ID is an identifier,"100,000 unique IDs","Keep for output, but remove from modelling features."
