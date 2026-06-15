@@ -1,0 +1,51 @@
+{
+  "churn_rate": 0.49562,
+  "key_equipment_findings": [
+    "Highest equipment age-band churn rate is 3+ years at 60.08%.",
+    "Highest equipment risk-band churn rate is High at 59.60%.",
+    "Largest equipment revenue-at-risk group is risk band: Low with 15,028,067 estimated 6-month revenue units at risk.",
+    "Equipment age and condition look useful enough to test in the final proposal."
+  ],
+  "key_other_findings": [
+    "Highest tenure-band churn rate is 13-24 at 51.78%.",
+    "Usage signal checked: Usage declined has churn rate 51.20%.",
+    "Revenue signal checked: No revenue decline has churn rate 49.79%.",
+    "Highest overage-pressure churn rate is Unknown at 67.65%.",
+    "Highest customer-care churn rate is None at 51.76%."
+  ],
+  "generated_chart_files": [
+    "05_churn_by_equipment_age_band.png",
+    "06_customer_count_by_equipment_age_band.png",
+    "07_revenue_by_equipment_age_band.png",
+    "08_churn_by_refurb_new.png",
+    "09_churn_by_hnd_webcap.png",
+    "10_churn_by_hnd_price_band.png",
+    "11_churn_by_equipment_risk_score.png",
+    "12_churn_by_equipment_risk_band.png",
+    "13_equipment_revenue_at_risk.png",
+    "14_churn_by_tenure_band.png",
+    "15_churn_by_usage_decline.png",
+    "16_churn_by_revenue_decline.png",
+    "17_churn_by_overage_pressure.png",
+    "18_churn_by_customer_care_band.png"
+  ],
+  "generated_table_files": [
+    "practical_data_dictionary.csv",
+    "equipment_feature_dictionary.csv",
+    "equipment_feature_engineering_summary.csv",
+    "churn_by_equipment_age_band.csv",
+    "churn_by_refurb_new.csv",
+    "churn_by_hnd_webcap.csv",
+    "churn_by_hnd_price_band.csv",
+    "churn_by_equipment_risk_score.csv",
+    "churn_by_equipment_risk_band.csv",
+    "equipment_revenue_at_risk.csv",
+    "churn_by_tenure_band.csv",
+    "churn_by_usage_decline.csv",
+    "churn_by_revenue_decline.csv",
+    "churn_by_overage_pressure.csv",
+    "churn_by_customer_care_band.csv",
+    "hypothesis_comparison_table.csv"
+  ],
+  "next_step": "Build ML models that combine equipment, revenue, usage, service, and customer attributes for churn risk ranking."
+}

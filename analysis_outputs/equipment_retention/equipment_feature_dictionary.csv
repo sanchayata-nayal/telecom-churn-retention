@@ -1,0 +1,8 @@
+feature,simple_meaning,why_it_may_matter,caution
+eqpdays,age of current equipment in days,Older equipment may be linked with churn risk.,"Association, not causation."
+refurb_new,whether handset is new or refurbished,Refurbished equipment may have a different customer experience.,May also reflect device type or customer value.
+hnd_price,handset price,Can help compare device value groups.,May also reflect customer value or device type.
+hnd_webcap,handset web capability,Device capability may affect customer experience.,Keep separate from the equipment risk score.
+phones,number of phones issued,May show device replacement history.,Could be linked with tenure.
+models,number of handset models used,May show device switching history.,Could be linked with tenure.
+months,customer tenure in months,Helps separate equipment age from account age.,May be linked with equipment age.

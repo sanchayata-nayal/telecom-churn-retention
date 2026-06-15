@@ -1,0 +1,17 @@
+summary_type,value,customers
+negative_eqpdays_set_missing,count,133
+equipment_age_band,0-1 year,54550
+equipment_age_band,1-2 years,34505
+equipment_age_band,2-3 years,9258
+equipment_age_band,3+ years,1553
+equipment_age_band,Unknown,134
+equipment_risk_score,0,44738
+equipment_risk_score,1,40519
+equipment_risk_score,2,12691
+equipment_risk_score,3,2023
+equipment_risk_score,4,29
+equipment_risk_band,Low,85257
+equipment_risk_band,Medium,12691
+equipment_risk_band,High,2052
+refurb_flag,0,85594
+refurb_flag,1,14406

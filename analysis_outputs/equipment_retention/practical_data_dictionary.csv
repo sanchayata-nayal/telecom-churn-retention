@@ -1,0 +1,17 @@
+group,feature,meaning,why_it_matters
+Revenue / billing,rev_Mean,average monthly revenue,Shows customer value in revenue units.
+Revenue / billing,totmrc_Mean,average monthly recurring charge,Shows normal monthly plan charge.
+Revenue / billing,change_rev,change in revenue,Shows whether recent revenue moved up or down.
+Revenue / billing,avg3rev,average revenue in last 3 months,Shows recent revenue level.
+Revenue / billing,avg6rev,average revenue in last 6 months,Shows medium-term revenue level.
+Usage,mou_Mean,average minutes of use,Shows customer usage level.
+Usage,change_mou,change in usage,Shows whether recent usage moved up or down.
+Usage,avg3mou,average usage in last 3 months,Shows recent usage level.
+Usage,avg6mou,average usage in last 6 months,Shows medium-term usage level.
+Overage / plan fit,ovrrev_Mean,average overage revenue,May show plan fit or extra charges.
+Overage / plan fit,ovrmou_Mean,average overage minutes,May show plan fit or extra usage.
+Service / customer care,custcare_Mean,average customer care calls,May show customer support needs.
+Service / customer care,drop_blk_Mean,dropped or blocked call measure,May show service quality issues.
+Service / customer care,attempt_Mean,attempted calls,Shows calling activity level.
+Service / customer care,complete_Mean,completed calls,Shows successful calling activity.
+Tenure,months,customer tenure in months,Shows how long the customer has been active.

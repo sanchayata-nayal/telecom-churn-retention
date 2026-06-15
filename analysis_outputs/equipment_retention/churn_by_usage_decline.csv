@@ -1,0 +1,3 @@
+usage_decline_flag,customers,churners,churn_rate,avg_monthly_revenue
+No usage decline,46349,22091,0.47662301236272625,59.42375366006164
+Usage declined,53651,27471,0.5120314626008835,58.11668322429529
