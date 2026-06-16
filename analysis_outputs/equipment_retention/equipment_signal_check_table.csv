@@ -1,0 +1,8 @@
+check,value,short_note
+equipment features in candidate model features,13,"refurb_new, hnd_price, phones, models, hnd_webcap, eqpdays, eqpdays_clean, equipment_age_years"
+equipment features in top 25 LightGBM importance,2,"eqpdays, hnd_price"
+equipment features in top 20 permutation importance,2,"eqpdays, hnd_price"
+equipment group share of total model importance,7.7%,Share of LightGBM split importance
+EDA equipment risk high-band churn rate,59.60%,High or Elevated equipment risk band
+EDA 3+ years equipment churn rate,60.08%,Oldest equipment age band
+final interpretation,Useful action layer,Use model risk plus equipment and revenue signals

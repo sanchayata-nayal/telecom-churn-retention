@@ -1,0 +1,46 @@
+{
+  "final_model_name": "LightGBM tuned",
+  "final_validation_roc_auc": 0.7027641098375834,
+  "final_test_roc_auc": 0.693749101708214,
+  "final_test_average_precision": 0.6771370715644227,
+  "final_test_top_decile_lift": 1.5671240247511433,
+  "baseline_test_top_decile_lift": 1.5940274414850688,
+  "tuned_test_top_decile_lift_change": -0.02690341673392549,
+  "top_feature_groups": [
+    {
+      "feature_group": "usage",
+      "total_importance": 7194,
+      "number_of_features": 28,
+      "group_share_of_total_importance": 0.3454
+    },
+    {
+      "feature_group": "other",
+      "total_importance": 6436,
+      "number_of_features": 128,
+      "group_share_of_total_importance": 0.309
+    },
+    {
+      "feature_group": "revenue",
+      "total_importance": 3018,
+      "number_of_features": 11,
+      "group_share_of_total_importance": 0.1449
+    },
+    {
+      "feature_group": "equipment",
+      "total_importance": 1594,
+      "number_of_features": 18,
+      "group_share_of_total_importance": 0.0765
+    },
+    {
+      "feature_group": "tenure",
+      "total_importance": 1193,
+      "number_of_features": 4,
+      "group_share_of_total_importance": 0.0573
+    }
+  ],
+  "equipment_features_in_top25_count": 2,
+  "equipment_features_in_top20_permutation_count": 2,
+  "roc_curve_chart_path": "C:\\Users\\nayal\\Desktop\\GCI FA\\analysis_outputs\\equipment_retention\\32_validation_roc_all_models.png",
+  "feature_importance_chart_path": "C:\\Users\\nayal\\Desktop\\GCI FA\\analysis_outputs\\equipment_retention\\33_final_model_top25_feature_importance.png",
+  "next_step": "Create the retention target list by combining final model churn probability, equipment risk, and revenue value."
+}

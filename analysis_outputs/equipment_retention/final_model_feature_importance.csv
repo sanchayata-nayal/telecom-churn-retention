@@ -1,0 +1,245 @@
+feature,importance,clean_feature_name,feature_group
+numeric__change_mou,1217,change_mou,usage
+numeric__mou_Mean,923,mou_Mean,usage
+numeric__totmrc_Mean,862,totmrc_Mean,other
+numeric__months,801,months,tenure
+numeric__change_rev,677,change_rev,revenue
+numeric__eqpdays,567,eqpdays,equipment
+numeric__avgqty,543,avgqty,other
+numeric__avgrev,422,avgrev,revenue
+numeric__avgmou,418,avgmou,usage
+numeric__mou_cvce_Mean,407,mou_cvce_Mean,usage
+numeric__drop_vce_Mean,384,drop_vce_Mean,usage
+numeric__hnd_price,381,hnd_price,equipment
+numeric__overage_revenue_share,371,overage_revenue_share,revenue
+numeric__rev_Mean,362,rev_Mean,revenue
+numeric__drop_blk_Mean,354,drop_blk_Mean,usage
+numeric__mouowylisv_Mean,340,mouowylisv_Mean,usage
+numeric__totrev,327,totrev,revenue
+numeric__mou_opkv_Mean,326,mou_opkv_Mean,usage
+numeric__mouiwylisv_Mean,314,mouiwylisv_Mean,usage
+numeric__lor,308,lor,tenure
+numeric__mou_peav_Mean,298,mou_peav_Mean,usage
+numeric__inonemin_Mean,290,inonemin_Mean,other
+numeric__peak_vce_Mean,280,peak_vce_Mean,other
+numeric__avg3mou,277,avg3mou,usage
+numeric__totcalls,270,totcalls,usage
+numeric__eqpdays_clean,269,eqpdays_clean,equipment
+numeric__iwylis_vce_Mean,267,iwylis_vce_Mean,other
+numeric__roam_Mean,264,roam_Mean,service/care
+numeric__opk_vce_Mean,257,opk_vce_Mean,other
+numeric__ovrmou_Mean,246,ovrmou_Mean,usage
+numeric__uniqsubs,243,uniqsubs,other
+numeric__adjrev,240,adjrev,revenue
+numeric__unan_vce_Mean,239,unan_vce_Mean,other
+numeric__avg6rev,232,avg6rev,revenue
+numeric__avg3rev,221,avg3rev,revenue
+numeric__avg3qty,217,avg3qty,other
+numeric__mou_rvce_Mean,214,mou_rvce_Mean,usage
+numeric__blck_vce_Mean,214,blck_vce_Mean,other
+numeric__owylis_vce_Mean,212,owylis_vce_Mean,other
+numeric__avg6mou,209,avg6mou,usage
+numeric__recv_vce_Mean,200,recv_vce_Mean,other
+numeric__da_Mean,199,da_Mean,other
+numeric__cc_mou_Mean,187,cc_mou_Mean,usage
+numeric__income,182,income,demographic/customer
+numeric__custcare_Mean,178,custcare_Mean,service/care
+numeric__totmou,174,totmou,usage
+numeric__adjqty,172,adjqty,other
+numeric__avg6qty,167,avg6qty,other
+categorical__asl_flag_N,156,asl_flag_N,other
+numeric__ovrrev_Mean,141,ovrrev_Mean,revenue
+numeric__phones,128,phones,equipment
+numeric__ccrndmou_Mean,128,ccrndmou_Mean,usage
+categorical__crclscod_EA,124,crclscod_EA,other
+numeric__threeway_Mean,121,threeway_Mean,service/care
+numeric__vceovr_Mean,117,vceovr_Mean,other
+numeric__complete_Mean,112,complete_Mean,usage
+numeric__adjmou,107,adjmou,usage
+categorical__ethnic_O,98,ethnic_O,other
+numeric__callwait_Mean,96,callwait_Mean,service/care
+numeric__actvsubs,90,actvsubs,other
+numeric__comp_vce_Mean,89,comp_vce_Mean,other
+categorical__prizm_social_one_U,78,prizm_social_one_U,other
+numeric__adults,78,adults,demographic/customer
+categorical__ethnic_Z,78,ethnic_Z,other
+categorical__HHstatin_Unknown,69,HHstatin_Unknown,other
+numeric__datovr_Mean,66,datovr_Mean,other
+categorical__area_NORTHWEST/ROCKY MOUNTAIN AREA,62,area_NORTHWEST/ROCKY MOUNTAIN AREA,usage
+numeric__mou_cdat_Mean,59,mou_cdat_Mean,usage
+categorical__area_DC/MARYLAND/VIRGINIA AREA,58,area_DC/MARYLAND/VIRGINIA AREA,demographic/customer
+numeric__plcd_vce_Mean,54,plcd_vce_Mean,other
+numeric__attempt_Mean,51,attempt_Mean,usage
+numeric__mou_opkd_Mean,51,mou_opkd_Mean,usage
+categorical__hnd_webcap_WCMB,51,hnd_webcap_WCMB,equipment
+numeric__refurb_flag,50,refurb_flag,equipment
+categorical__ethnic_B,49,ethnic_B,other
+categorical__crclscod_DA,48,crclscod_DA,other
+categorical__crclscod_A2,47,crclscod_A2,other
+categorical__area_SOUTH FLORIDA AREA,47,area_SOUTH FLORIDA AREA,tenure
+categorical__ethnic_H,46,ethnic_H,other
+categorical__prizm_social_one_S,45,prizm_social_one_S,other
+categorical__prizm_social_one_R,44,prizm_social_one_R,other
+numeric__models,43,models,equipment
+categorical__ethnic_N,43,ethnic_N,other
+categorical__marital_U,43,marital_U,demographic/customer
+categorical__kid16_17_Y,42,kid16_17_Y,other
+numeric__mou_pead_Mean,41,mou_pead_Mean,usage
+categorical__crclscod_E4,39,crclscod_E4,other
+numeric__equipment_age_years,39,equipment_age_years,equipment
+categorical__HHstatin_I,37,HHstatin_I,other
+categorical__area_NORTH FLORIDA AREA,37,area_NORTH FLORIDA AREA,tenure
+categorical__crclscod_AA,36,crclscod_AA,other
+categorical__dwlltype_S,36,dwlltype_S,demographic/customer
+categorical__dwllsize_Unknown,35,dwllsize_Unknown,demographic/customer
+categorical__dualband_Y,35,dualband_Y,other
+categorical__HHstatin_B,35,HHstatin_B,other
+categorical__marital_S,34,marital_S,demographic/customer
+numeric__truck,31,truck,other
+categorical__area_SOUTHWEST AREA,31,area_SOUTHWEST AREA,demographic/customer
+categorical__dualband_N,31,dualband_N,other
+categorical__prizm_social_one_T,30,prizm_social_one_T,other
+categorical__area_OHIO AREA,30,area_OHIO AREA,demographic/customer
+numeric__plcd_dat_Mean,30,plcd_dat_Mean,other
+categorical__hnd_webcap_Unknown,29,hnd_webcap_Unknown,equipment
+categorical__ownrent_O,29,ownrent_O,demographic/customer
+categorical__crclscod_CA,27,crclscod_CA,other
+categorical__dwlltype_M,25,dwlltype_M,demographic/customer
+numeric__equipment_risk_score,25,equipment_risk_score,equipment
+categorical__asl_flag_Y,24,asl_flag_Y,other
+categorical__usage_decline_flag_No usage decline,24,usage_decline_flag_No usage decline,usage
+categorical__infobase_Unknown,23,infobase_Unknown,other
+categorical__new_cell_U,20,new_cell_U,other
+categorical__kid16_17_U,20,kid16_17_U,other
+categorical__marital_M,19,marital_M,demographic/customer
+categorical__crclscod_BA,19,crclscod_BA,other
+categorical__revenue_decline_flag_No revenue decline,19,revenue_decline_flag_No revenue decline,revenue
+categorical__kid3_5_Y,18,kid3_5_Y,other
+categorical__area_MIDWEST AREA,18,area_MIDWEST AREA,demographic/customer
+categorical__marital_Unknown,17,marital_Unknown,demographic/customer
+categorical__kid11_15_U,15,kid11_15_U,other
+categorical__area_HOUSTON AREA,15,area_HOUSTON AREA,demographic/customer
+numeric__numbcars,15,numbcars,other
+categorical__infobase_M,15,infobase_M,other
+numeric__comp_dat_Mean,14,comp_dat_Mean,other
+categorical__new_cell_N,13,new_cell_N,other
+numeric__rv,13,rv,other
+categorical__ownrent_Unknown,13,ownrent_Unknown,demographic/customer
+numeric__opk_dat_Mean,12,opk_dat_Mean,other
+categorical__ethnic_U,12,ethnic_U,other
+categorical__new_cell_Y,11,new_cell_Y,other
+categorical__area_LOS ANGELES AREA,11,area_LOS ANGELES AREA,demographic/customer
+categorical__crclscod_E,10,crclscod_E,other
+categorical__creditcd_N,10,creditcd_N,demographic/customer
+categorical__ethnic_J,10,ethnic_J,other
+categorical__prizm_social_one_Unknown,10,prizm_social_one_Unknown,other
+categorical__dwllsize_A,10,dwllsize_A,demographic/customer
+categorical__ownrent_R,10,ownrent_R,demographic/customer
+numeric__peak_dat_Mean,9,peak_dat_Mean,other
+categorical__ethnic_S,9,ethnic_S,other
+numeric__recv_sms_Mean,9,recv_sms_Mean,other
+categorical__HHstatin_C,8,HHstatin_C,other
+categorical__dwllsize_E,8,dwllsize_E,demographic/customer
+categorical__kid6_10_Y,8,kid6_10_Y,other
+categorical__kid6_10_U,8,kid6_10_U,other
+categorical__ethnic_R,8,ethnic_R,other
+categorical__hnd_webcap_WC,7,hnd_webcap_WC,equipment
+categorical__dwlltype_Unknown,7,dwlltype_Unknown,demographic/customer
+categorical__kid0_2_Y,7,kid0_2_Y,other
+categorical__revenue_decline_flag_Revenue declined,6,revenue_decline_flag_Revenue declined,revenue
+categorical__area_NEW YORK CITY AREA,6,area_NEW YORK CITY AREA,demographic/customer
+categorical__HHstatin_A,5,HHstatin_A,other
+categorical__prizm_social_one_C,5,prizm_social_one_C,other
+categorical__area_PHILADELPHIA AREA,4,area_PHILADELPHIA AREA,demographic/customer
+numeric__blck_dat_Mean,4,blck_dat_Mean,other
+categorical__crclscod_A,4,crclscod_A,other
+categorical__refurb_new_N,3,refurb_new_N,equipment
+numeric__age_points,2,age_points,equipment
+categorical__creditcd_Y,2,creditcd_Y,demographic/customer
+categorical__area_CHICAGO AREA,2,area_CHICAGO AREA,demographic/customer
+categorical__area_ATLANTIC SOUTH AREA,2,area_ATLANTIC SOUTH AREA,demographic/customer
+categorical__kid0_2_U,1,kid0_2_U,other
+categorical__marital_A,1,marital_A,demographic/customer
+categorical__crclscod_B,1,crclscod_B,other
+categorical__usage_decline_flag_Usage declined,1,usage_decline_flag_Usage declined,usage
+categorical__area_TENNESSEE AREA,1,area_TENNESSEE AREA,demographic/customer
+categorical__crclscod_D5,0,crclscod_D5,other
+categorical__ethnic_P,0,ethnic_P,other
+categorical__crclscod_CY,0,crclscod_CY,other
+categorical__crclscod_D,0,crclscod_D,other
+categorical__ethnic_M,0,ethnic_M,other
+categorical__crclscod_D4,0,crclscod_D4,other
+categorical__ethnic_I,0,ethnic_I,other
+categorical__ethnic_G,0,ethnic_G,other
+categorical__crclscod_C2,0,crclscod_C2,other
+categorical__ethnic_F,0,ethnic_F,other
+categorical__ethnic_D,0,ethnic_D,other
+categorical__ethnic_C,0,ethnic_C,other
+categorical__crclscod_EC,0,crclscod_EC,other
+numeric__drop_dat_Mean,0,drop_dat_Mean,usage
+categorical__crclscod_EM,0,crclscod_EM,other
+categorical__dwllsize_O,0,dwllsize_O,demographic/customer
+categorical__crclscod_C5,0,crclscod_C5,other
+categorical__kid11_15_Y,0,kid11_15_Y,other
+categorical__kid11_15_Unknown,0,kid11_15_Unknown,other
+categorical__crclscod_C,0,crclscod_C,other
+numeric__forgntvl,0,forgntvl,other
+categorical__kid16_17_Unknown,0,kid16_17_Unknown,other
+numeric__callfwdv_Mean,0,callfwdv_Mean,service/care
+numeric__old_equipment_2y,0,old_equipment_2y,equipment
+categorical__kid6_10_Unknown,0,kid6_10_Unknown,other
+numeric__old_equipment_3y,0,old_equipment_3y,equipment
+numeric__unan_dat_Mean,0,unan_dat_Mean,other
+categorical__kid3_5_Unknown,0,kid3_5_Unknown,other
+categorical__creditcd_Unknown,0,creditcd_Unknown,demographic/customer
+categorical__kid3_5_U,0,kid3_5_U,other
+categorical__dwllsize_M,0,dwllsize_M,demographic/customer
+categorical__kid0_2_Unknown,0,kid0_2_Unknown,other
+categorical__crclscod_B2,0,crclscod_B2,other
+categorical__ethnic_X,0,ethnic_X,other
+categorical__ethnic_Unknown,0,ethnic_Unknown,other
+categorical__dwllsize_N,0,dwllsize_N,demographic/customer
+categorical__dwllsize_I,0,dwllsize_I,demographic/customer
+categorical__dwllsize_L,0,dwllsize_L,demographic/customer
+categorical__hnd_webcap_UNKW,0,hnd_webcap_UNKW,equipment
+categorical__marital_B,0,marital_B,demographic/customer
+categorical__crclscod_Z,0,crclscod_Z,other
+categorical__crclscod_Z4,0,crclscod_Z4,other
+categorical__crclscod_ZA,0,crclscod_ZA,other
+categorical__crclscod_ZY,0,crclscod_ZY,other
+categorical__crclscod_infrequent_sklearn,0,crclscod_infrequent_sklearn,other
+categorical__area_CALIFORNIA NORTH AREA,0,area_CALIFORNIA NORTH AREA,demographic/customer
+categorical__area_CENTRAL/SOUTH TEXAS AREA,0,area_CENTRAL/SOUTH TEXAS AREA,demographic/customer
+categorical__refurb_new_infrequent_sklearn,0,refurb_new_infrequent_sklearn,equipment
+categorical__crclscod_W,0,crclscod_W,other
+categorical__refurb_new_R,0,refurb_new_R,equipment
+categorical__dualband_infrequent_sklearn,0,dualband_infrequent_sklearn,other
+categorical__dualband_U,0,dualband_U,other
+categorical__dualband_T,0,dualband_T,other
+categorical__area_DALLAS AREA,0,area_DALLAS AREA,demographic/customer
+categorical__area_Unknown,0,area_Unknown,demographic/customer
+categorical__area_GREAT LAKES AREA,0,area_GREAT LAKES AREA,demographic/customer
+categorical__area_NEW ENGLAND AREA,0,area_NEW ENGLAND AREA,demographic/customer
+categorical__crclscod_Y,0,crclscod_Y,other
+categorical__crclscod_V1,0,crclscod_V1,other
+categorical__dwllsize_K,0,dwllsize_K,demographic/customer
+categorical__crclscod_GA,0,crclscod_GA,other
+categorical__dwllsize_J,0,dwllsize_J,demographic/customer
+categorical__dwllsize_H,0,dwllsize_H,demographic/customer
+categorical__dwllsize_G,0,dwllsize_G,demographic/customer
+categorical__dwllsize_F,0,dwllsize_F,demographic/customer
+categorical__crclscod_G,0,crclscod_G,other
+categorical__dwllsize_D,0,dwllsize_D,demographic/customer
+categorical__dwllsize_C,0,dwllsize_C,demographic/customer
+categorical__dwllsize_B,0,dwllsize_B,demographic/customer
+categorical__crclscod_I,0,crclscod_I,other
+categorical__crclscod_U1,0,crclscod_U1,other
+categorical__crclscod_J,0,crclscod_J,other
+categorical__HHstatin_H,0,HHstatin_H,other
+categorical__HHstatin_G,0,HHstatin_G,other
+categorical__crclscod_JF,0,crclscod_JF,other
+categorical__crclscod_K,0,crclscod_K,other
+categorical__crclscod_M,0,crclscod_M,other
+categorical__infobase_N,0,infobase_N,other
+categorical__crclscod_U,0,crclscod_U,other
+categorical__crclscod_Z5,0,crclscod_Z5,other

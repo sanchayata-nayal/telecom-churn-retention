@@ -1,0 +1,11 @@
+model_name,result_type,validation_roc_auc,status,notes
+LightGBM tuned,tuned,0.7027641098375834,success,
+XGBoost tuned,tuned,0.7020640928140824,success,
+CatBoost tuned,tuned,0.700904112353328,success,
+LightGBM,baseline,0.6979042070271055,success,
+XGBoost,baseline,0.6949919971766768,success,
+CatBoost,baseline,0.6914442018089358,success,
+Random Forest,baseline,0.6757949908237553,success,
+MLPClassifier,baseline,0.6607200985318453,success,
+Extra Trees,baseline,0.6375302144916662,success,
+Logistic Regression,baseline,0.6320262810851126,success,
