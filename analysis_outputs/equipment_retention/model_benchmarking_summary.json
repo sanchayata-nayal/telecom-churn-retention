@@ -4,10 +4,9 @@
     "XGBoost",
     "CatBoost",
     "Random Forest",
-    "MLP Neural Network",
+    "MLPClassifier",
     "Extra Trees",
-    "Logistic Regression",
-    "Dummy prior"
+    "Logistic Regression"
   ],
   "skipped_models": [],
   "best_validation_model": "LightGBM",

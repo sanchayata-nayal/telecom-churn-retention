@@ -1,0 +1,16 @@
+{
+  "run_tuning": false,
+  "lightgbm_optuna_ready": true,
+  "catboost_optuna_ready": true,
+  "xgboost_optuna_ready": true,
+  "randomized_search_ready": true,
+  "grid_search_ready": false,
+  "default_trials": {
+    "lightgbm": 25,
+    "catboost": 20,
+    "xgboost": 20,
+    "randomized_search_n_iter": 15
+  },
+  "objective": "Validation ROC AUC",
+  "next_step": "Manually enable one tuning flag at a time if more model improvement is needed."
+}

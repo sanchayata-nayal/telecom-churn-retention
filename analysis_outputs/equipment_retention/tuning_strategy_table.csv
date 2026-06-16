@@ -1,0 +1,9 @@
+model,baseline_done,tuning_method,run_flag,objective,expected_runtime,overfitting_control
+LightGBM baseline,Yes,Already benchmarked,MODEL_BENCHMARK_RUN,Validation ROC AUC,Already complete,Validation set check
+LightGBM tuned,Yes,Optuna,RUN_LIGHTGBM_OPTUNA,Validation ROC AUC,Up to 30 minutes,Small trial count and validation selection
+CatBoost baseline,Yes,Already benchmarked,MODEL_BENCHMARK_RUN,Validation ROC AUC,Already complete,Validation set check
+CatBoost tuned,Yes,Optuna,RUN_CATBOOST_OPTUNA,Validation ROC AUC,Up to 30 minutes,Small trial count and validation selection
+XGBoost baseline,Yes,Already benchmarked,MODEL_BENCHMARK_RUN,Validation ROC AUC,Already complete,Validation set check
+XGBoost tuned,Yes,Optional Optuna,RUN_XGBOOST_OPTUNA,Validation ROC AUC,Up to 30 minutes,Small trial count and validation selection
+Random Forest / Extra Trees,Yes,Optional RandomizedSearchCV,RUN_RANDOMIZED_SEARCH,CV ROC AUC on training set,Medium,3-fold CV and small n_iter
+Logistic Regression / MLP,Yes,Optional small RandomizedSearchCV,RUN_RANDOMIZED_SEARCH,CV ROC AUC on training set,Medium,3-fold CV and small n_iter
