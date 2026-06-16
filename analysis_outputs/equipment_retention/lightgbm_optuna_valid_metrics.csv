@@ -1,0 +1,2 @@
+model_name,roc_auc,average_precision,top_decile_lift
+LightGBM tuned,0.7027641098375834,0.6912190322255355,1.601882985877606

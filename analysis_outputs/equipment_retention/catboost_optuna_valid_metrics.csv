@@ -1,0 +1,2 @@
+model_name,roc_auc,average_precision,top_decile_lift
+CatBoost tuned,0.700904112353328,0.6903643198510686,1.6193678547410895

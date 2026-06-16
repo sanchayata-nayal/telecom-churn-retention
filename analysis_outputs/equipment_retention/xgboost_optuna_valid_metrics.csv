@@ -1,0 +1,2 @@
+model_name,roc_auc,average_precision,top_decile_lift
+XGBoost tuned,0.7020640928140824,0.693198740276868,1.6086079354404843

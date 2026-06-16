@@ -1,0 +1,5 @@
+model_name,best_cv_roc_auc
+Logistic Regression tuned,0.6317178343538594
+Random Forest tuned,0.6705996630655867
+Extra Trees tuned,0.6392356523530319
+MLP tuned,0.6554052211963086

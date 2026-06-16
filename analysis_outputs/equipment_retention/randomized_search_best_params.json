@@ -1,0 +1,29 @@
+{
+  "Logistic Regression tuned": {
+    "model__C": 0.07523742884534858,
+    "model__max_iter": 2000,
+    "model__penalty": "l2",
+    "model__solver": "lbfgs"
+  },
+  "Random Forest tuned": {
+    "model__n_estimators": 200,
+    "model__min_samples_leaf": 10,
+    "model__max_features": "sqrt",
+    "model__max_depth": 16
+  },
+  "Extra Trees tuned": {
+    "model__n_estimators": 200,
+    "model__min_samples_leaf": 20,
+    "model__max_features": "sqrt",
+    "model__max_depth": null
+  },
+  "MLP tuned": {
+    "model__max_iter": 100,
+    "model__learning_rate_init": 0.003,
+    "model__hidden_layer_sizes": [
+      128,
+      64
+    ],
+    "model__alpha": 0.01
+  }
+}
