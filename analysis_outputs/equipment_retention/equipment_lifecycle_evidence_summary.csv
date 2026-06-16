@@ -1,6 +1,6 @@
 evidence_area,lower_risk_group,higher_risk_group,lower_group_churn,higher_group_churn,difference_points,business_meaning,caution
-Equipment age,0-1 year,3+ years,45.24%,60.08%,14.84,Older equipment groups show higher churn in this simple comparison.,"Association, not causation."
-Equipment risk band,Low,High,48.14%,59.60%,11.46,The combined age/refurbished score separates churn risk.,Risk score is simple and should be tested in modelling.
-Refurbished status,N,R,48.91%,53.44%,4.53,Refurbished handset status adds equipment-condition context.,May also reflect customer value or device type.
-Handset price band,High price,Low price,44.89%,56.09%,11.2,Lower handset price groups can be checked as a device-value signal.,"Price may reflect customer value, promotions, or device type."
-Handset web capability,UNKW,Unknown,36.60%,59.15%,22.56,Device capability groups show different churn rates.,Missing/unknown capability categories need care.
+Equipment age,0-1 year,3+ years,45.24%,60.08%,14.84,Higher churn,No causation proof
+Equipment risk band,Low,High,48.14%,59.60%,11.46,Useful signal,Needs model test
+Refurbished status,N,R,48.91%,53.44%,4.53,Moderate signal,Needs caution
+Handset price band,High price,Low price,44.89%,56.09%,11.2,Useful signal,Needs caution
+Handset web capability,UNKW,Unknown,36.60%,59.15%,22.56,Useful signal,Unknown needs care

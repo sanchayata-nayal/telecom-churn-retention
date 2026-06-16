@@ -1,7 +1,7 @@
 hypothesis_area,main_signal_checked,evidence_from_eda,actionability,selected_for_main_proposal
-Equipment lifecycle,equipment_age_band and equipment_risk_band,Risk-band churn range is 11.46%; top risk band is High at 59.60%.,High: equipment renewal can be tested as a clear action.,Yes
-Tenure/account maturity,tenure_band,Tenure churn range is 5.00%.,Medium: tenure helps targeting but is not an action by itself.,"No, use as model context"
-Usage decline,usage_decline_flag,Usage-decline churn range is 3.54%.,"Medium: can trigger outreach, but action is less specific.","No, use as model context"
-Revenue decline,revenue_decline_flag,Revenue-decline churn range is 0.40%.,"Medium: useful warning signal, but not the main pilot action.","No, use as model context"
-Overage pressure,overage_pressure_band,Overage-pressure churn range is 19.49%.,Medium: may support plan-fit offers.,"No, possible secondary playbook"
-Customer-care/service friction,customer_care_band,Customer-care churn range is 7.62%.,"Medium: may support service recovery, but needs more detail.","No, use as model context"
+Equipment lifecycle,equipment age/risk,Range 11.46%,Useful for targeting,Yes
+Tenure/account maturity,tenure band,Range 5.00%,Model context,No
+Usage decline,usage decline flag,Range 3.54%,Warning signal,No
+Revenue decline,revenue decline flag,Range 0.40%,Weak simple signal,No
+Overage pressure,overage band,Range 19.49%,Possible playbook,No
+Customer-care/service friction,customer care band,Range 7.62%,Needs caution,No

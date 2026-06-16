@@ -47,5 +47,24 @@
     "churn_by_customer_care_band.csv",
     "hypothesis_comparison_table.csv"
   ],
-  "next_step": "Build ML models that combine equipment, revenue, usage, service, and customer attributes for churn risk ranking."
+  "next_step": "Build ML models that combine equipment, revenue, usage, service, and customer attributes for churn risk ranking.",
+  "lift_tables_created": [
+    "churn_by_equipment_age_band_with_lift.csv",
+    "churn_by_equipment_risk_band_with_lift.csv",
+    "churn_by_refurb_new_with_lift.csv",
+    "churn_by_hnd_price_band_with_lift.csv",
+    "churn_by_hnd_webcap_with_lift.csv",
+    "churn_by_tenure_band_with_lift.csv",
+    "churn_by_usage_decline_with_lift.csv",
+    "churn_by_overage_pressure_with_lift.csv"
+  ],
+  "tenure_x_equipment_check_created": {
+    "table": "churn_by_tenure_and_equipment_age.csv",
+    "chart": "19_churn_heatmap_tenure_vs_equipment_age.png"
+  },
+  "equipment_risk_x_revenue_tier_created": {
+    "table": "equipment_risk_by_revenue_tier.csv",
+    "chart": "20_equipment_risk_by_revenue_tier.png"
+  },
+  "equipment_lifecycle_evidence_summary_created": "equipment_lifecycle_evidence_summary.csv"
 }
