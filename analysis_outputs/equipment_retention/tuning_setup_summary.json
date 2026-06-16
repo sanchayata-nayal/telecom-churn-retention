@@ -1,5 +1,5 @@
 {
-  "run_tuning": true,
+  "run_tuning": false,
   "lightgbm_optuna_ready": true,
   "catboost_optuna_ready": true,
   "xgboost_optuna_ready": true,

@@ -1,0 +1,13 @@
+{
+  "final_model_name": "LightGBM tuned",
+  "selection_metric": "validation ROC AUC",
+  "validation_roc_auc": 0.7027641098375834,
+  "validation_average_precision": 0.6912190322255355,
+  "validation_top_decile_lift": 1.601882985877606,
+  "final_test_roc_auc": 0.693749101708214,
+  "final_test_average_precision": 0.6771370715644227,
+  "final_test_top_decile_lift": 1.5671240247511433,
+  "final_selected_threshold": 0.33999999999999997,
+  "challenger_model_by_top_decile_lift": "CatBoost tuned",
+  "next_step": "Create a retention target list using final model churn probability, equipment risk, and revenue value."
+}

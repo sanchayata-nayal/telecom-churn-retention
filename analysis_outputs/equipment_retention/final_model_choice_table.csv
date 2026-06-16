@@ -1,0 +1,6 @@
+decision_item,selected_value,reason
+Final selected model,LightGBM tuned,Best validation ROC AUC
+Primary selection metric,validation ROC AUC,Main ranking quality metric
+Secondary check,Average Precision and top-decile lift,Checks ranking and target-list usefulness
+Business challenger,CatBoost tuned,Highest validation top-decile lift
+Test-set use,Evaluate final selected model only,Keeps test set as the final check

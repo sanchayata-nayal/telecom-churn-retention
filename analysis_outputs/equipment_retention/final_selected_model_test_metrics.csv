@@ -1,0 +1,2 @@
+model_name,threshold_from_validation,validation_f1_at_threshold,accuracy,precision,recall,f1,roc_auc,average_precision,top_decile_churn_rate,top_decile_lift
+LightGBM tuned,0.33999999999999997,0.6909684995149844,0.5942,0.5555372309722107,0.9062415926822707,0.6888195900005112,0.693749101708214,0.6771370715644227,0.7766666666666666,1.5671240247511433
