@@ -1,0 +1,8 @@
+item,value
+Total rows,100000
+Target column,churn
+ID column kept separately,Customer_ID
+Candidate model features,108
+Numeric features,85
+Categorical features,23
+Excluded columns,9

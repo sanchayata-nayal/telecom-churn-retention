@@ -1,0 +1,10 @@
+column,reason
+Customer_ID,"Identifier kept for reporting, not modelling."
+churn,Target column.
+customer_care_band,Readable EDA band; raw customer-care field is used instead.
+equipment_age_band,Readable EDA band; raw/clean equipment age is used instead.
+equipment_risk_band,"Business targeting band, not a model input."
+hnd_price_band,EDA price band; raw handset price is used instead.
+overage_pressure_band,Readable EDA band; raw overage fields are used instead.
+revenue_tier,EDA tier made with full-dataset quantiles.
+tenure_band,Readable EDA band; raw tenure is used instead.

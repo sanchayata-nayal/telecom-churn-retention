@@ -1,0 +1,5 @@
+preprocessor,feature_type,feature_count,steps
+preprocess_linear,numeric,85,median impute + standard scale
+preprocess_linear,categorical,23,Unknown impute + one-hot encode
+preprocess_tree,numeric,85,median impute
+preprocess_tree,categorical,23,Unknown impute + one-hot encode

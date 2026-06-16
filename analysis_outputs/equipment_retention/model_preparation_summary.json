@@ -1,0 +1,25 @@
+{
+  "total_rows": 100000,
+  "train_rows": 70000,
+  "validation_rows": 15000,
+  "test_rows": 15000,
+  "train_churn_rate": 0.49561428571428573,
+  "validation_churn_rate": 0.49566666666666664,
+  "test_churn_rate": 0.4956,
+  "numeric_feature_count": 85,
+  "categorical_feature_count": 23,
+  "candidate_feature_count": 108,
+  "excluded_columns": [
+    "Customer_ID",
+    "churn",
+    "revenue_tier",
+    "equipment_risk_band",
+    "equipment_age_band",
+    "hnd_price_band",
+    "tenure_band",
+    "overage_pressure_band",
+    "customer_care_band"
+  ],
+  "suspicious_feature_names": [],
+  "next_step": "Run baseline model benchmarking on the validation set."
+}

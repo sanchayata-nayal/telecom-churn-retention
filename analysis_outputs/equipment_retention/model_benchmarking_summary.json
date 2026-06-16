@@ -1,0 +1,21 @@
+{
+  "successful_models": [
+    "LightGBM",
+    "XGBoost",
+    "CatBoost",
+    "Random Forest",
+    "MLP Neural Network",
+    "Extra Trees",
+    "Logistic Regression",
+    "Dummy prior"
+  ],
+  "skipped_models": [],
+  "best_validation_model": "LightGBM",
+  "best_validation_roc_auc": 0.6979042070271055,
+  "best_validation_top_decile_lift": 1.6032279757901815,
+  "selected_test_roc_auc": 0.691617185501512,
+  "selected_test_average_precision": 0.6775503984172402,
+  "selected_test_top_decile_lift": 1.5940274414850688,
+  "selected_threshold": 0.35999999999999993,
+  "next_step": "Combine model churn risk with equipment risk and revenue value for a pilot target list."
+}
