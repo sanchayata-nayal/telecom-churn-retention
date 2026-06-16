@@ -3,5 +3,5 @@ Equipment lifecycle,equipment age/risk,Range 11.46%,Useful for targeting,Yes
 Tenure/account maturity,tenure band,Range 5.00%,Model context,No
 Usage decline,usage decline flag,Range 3.54%,Warning signal,No
 Revenue decline,revenue decline flag,Range 0.40%,Weak simple signal,No
-Overage pressure,overage band,Range 19.49%,Possible playbook,No
+Overage pressure,overage band,Clean range 3.95%,Model context,No
 Customer-care/service friction,customer care band,Range 7.62%,Needs caution,No

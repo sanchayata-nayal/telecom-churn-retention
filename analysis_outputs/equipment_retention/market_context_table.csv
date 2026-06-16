@@ -5,4 +5,5 @@ AI in service,Deloitte / WSJ - How Generative AI in the Contact Center Can Impro
 Telecom AI example,Axios - T-Mobile partners with OpenAI for customer service revamp,2024,Telecom operators are exploring AI-powered service systems.,Shows a real telecom AI example.,Not Company A evidence.
 Churn ML research,arXiv - Enhancing Customer Churn Prediction in Telecommunications,2024,ML churn prediction is a current telecom research topic.,Supports churn risk modelling later.,Use as reference only.
 Value-aware targeting,arXiv - A predict-and-optimize approach to profit-driven churn prevention,2023,Churn prevention should consider customer value and targeting.,Supports risk plus revenue targeting.,Method source only.
+Retention cost support,arXiv - Causal Analysis of Customer Churn Using Deep Learning,2023,Acquiring a new customer can cost five to six times more than retention.,Supports testing targeted retention.,Company A still needs cost assumptions.
 Profit-sensitive metrics,arXiv - e-Profits,2025,AUC/F1 may not fully reflect financial outcomes.,Supports business-aware evaluation.,Use simpler revenue-at-risk here.
