@@ -7,11 +7,11 @@
     "Equipment age and condition look useful enough to test in the final proposal."
   ],
   "key_other_findings": [
-    "Highest tenure-band churn rate is 13-24 at 51.78%.",
-    "Usage signal checked: Usage declined has churn rate 51.20%.",
-    "Revenue signal checked: No revenue decline has churn rate 49.79%.",
-    "Highest overage-pressure churn rate is Unknown at 67.65%.",
-    "Highest customer-care churn rate is None at 51.76%."
+    "Tenure signal: 13-24 has the highest tenure-band churn at 51.78%.",
+    "Usage decline signal: Usage declined has churn rate 51.20%.",
+    "Revenue decline is weaker in simple EDA: No revenue decline has churn rate 49.79%.",
+    "Overage-pressure signal: Unknown has churn rate 67.65%.",
+    "Customer-care patterns are not straightforward: None has the highest customer-care churn rate at 51.76%."
   ],
   "generated_chart_files": [
     "05_churn_by_equipment_age_band.png",
