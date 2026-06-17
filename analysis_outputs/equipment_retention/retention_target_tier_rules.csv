@@ -1,4 +1,4 @@
 tier,model_risk_rule,equipment_rule,revenue_rule,action
-Tier 1: Equipment renewal pilot,Decile 1-2,Medium/High/Elevated equipment risk,Medium or High revenue tier,Equipment renewal or upgrade offer
-Tier 2: Low-cost retention nudge,Decile 1-3,Medium/High/Elevated equipment risk,"Any positive revenue tier, excluding Tier 1",Lower-cost nudge or device support
+Tier 1: Broad device support pilot,Decile 1-2,Medium/High/Elevated equipment risk,Medium or High revenue tier,"Device health check, support, or low-cost nudge"
+Tier 2: Low-cost retention nudge,Decile 1-3,Medium/High/Elevated equipment risk,"Any positive revenue tier, excluding Tier 1",Lower-cost nudge or monitoring
 Monitor only,Not matched to Tier 1 or Tier 2,Not enough equipment-action fit,Lower fit for paid intervention,Monitor or handle through normal retention workflow

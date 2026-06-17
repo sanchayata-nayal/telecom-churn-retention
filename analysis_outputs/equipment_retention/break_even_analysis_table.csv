@@ -1,0 +1,3 @@
+tier,customers,estimated_6m_revenue_at_risk,cost_per_customer,total_intervention_cost,break_even_save_rate_6m,break_even_save_rate_12m,break_even_cost_per_customer_at_5pct_6m,break_even_cost_per_customer_at_10pct_6m
+Tier 1: Broad device support pilot,2252,650952.4355662565,75,168900,0.25946596213758033,0.12973298106879017,14.452762779002143,28.905525558004285
+Tier 2: Low-cost retention nudge,4294,654581.1913110741,15,64410,0.09839879430539684,0.04919939715269842,7.622044612378599,15.244089224757198
