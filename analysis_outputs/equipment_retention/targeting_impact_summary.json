@@ -1,0 +1,16 @@
+{
+  "final_model_name": "LightGBM tuned",
+  "final_test_roc_auc": 0.693749101708214,
+  "final_test_top_decile_lift": 1.5671240247511433,
+  "tier1_customers": 2252,
+  "tier1_observed_churn_rate": 0.7757548845470693,
+  "tier1_avg_monthly_revenue": 62.10193050622558,
+  "tier1_estimated_6m_revenue_at_risk": 650952.4355662565,
+  "tier1_mid_case_save_rate": 0.05,
+  "tier1_mid_case_6m_net_impact": -136352.37822168716,
+  "tier2_customers": 4294,
+  "tier2_observed_churn_rate": 0.720540288775035,
+  "tier2_mid_case_6m_net_impact": -31680.940434446296,
+  "recommended_primary_group": "Tier 1: Equipment renewal pilot",
+  "next_step": "Convert the target list and scenario results into the final business proposal narrative."
+}

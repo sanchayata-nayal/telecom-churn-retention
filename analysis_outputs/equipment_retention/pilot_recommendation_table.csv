@@ -1,0 +1,11 @@
+item,recommendation
+Recommended primary group,Tier 1: Equipment renewal pilot
+Targeting rule,"Model decile 1-2, Medium/High/Elevated equipment risk, Medium/High revenue tier"
+Suggested action,"Equipment renewal, upgrade offer, or device support intervention"
+Why this group,"High churn risk, equipment-action fit, and meaningful revenue value"
+Main success metric,Churn reduction versus control group
+Secondary success metrics,"Retained revenue, acceptance rate, support contacts, customer complaints"
+Control group,Randomized holdout within eligible Tier 1 customers
+Test duration,3-6 months
+Key risk,Offer cost may exceed saved revenue if save rate is low
+Governance note,Do not use protected or sensitive demographics as action criteria
