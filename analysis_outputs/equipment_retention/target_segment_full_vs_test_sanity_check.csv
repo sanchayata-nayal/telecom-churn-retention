@@ -1,0 +1,4 @@
+segment,full_population_customers,full_population_churn_rate,test_customers,test_churn_rate,note
+Tier 1: Broad device support pilot,2252,0.7757548845470693,341,0.7331378299120235,Test-only rate is a held-out sanity check and may be noisy.
+Tier 1A: Selective equipment renewal candidate,388,0.8273195876288659,66,0.803030303030303,Test-only rate is a held-out sanity check and may be noisy.
+Tier 2: Low-cost retention nudge,4294,0.720540288775035,661,0.6611195158850227,Test-only rate is a held-out sanity check and may be noisy.

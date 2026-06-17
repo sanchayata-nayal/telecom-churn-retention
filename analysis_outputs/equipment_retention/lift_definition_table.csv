@@ -1,0 +1,3 @@
+lift_metric,value,dataset_used,interpretation,should_use_for
+Test-set top-decile lift,1.5671240247511433,Held-out test set,Validated model-performance estimate,Final model reporting
+Full-population descriptive top-decile lift,1.7174448165933578,All scored customers,Operational targeting description,Target-list planning

@@ -2,6 +2,8 @@
   "final_model_name": "LightGBM tuned",
   "final_test_roc_auc": 0.693749101708214,
   "final_test_top_decile_lift": 1.5671240247511433,
+  "test_top_decile_lift": 1.5671240247511433,
+  "full_population_descriptive_lift": 1.7174448165933578,
   "tier1_customers": 2252,
   "tier1_6m_rar": 650952.4355662565,
   "tier1_6m_5pct_net_impact": -136352.37822168716,
@@ -10,9 +12,12 @@
   "tier1a_6m_rar": 166841.04475523732,
   "tier1a_6m_5pct_net_impact": -20757.94776223813,
   "tier1a_6m_10pct_net_impact": -12415.895524476266,
+  "tier1a_break_even_save_rate_6m": 0.17441751244539913,
   "tier2_customers": 4294,
   "tier2_6m_5pct_net_impact": -31680.940434446296,
   "recommended_primary_action": "AI-prioritized low-cost device support for broad Tier 1, with selective equipment renewal for Tier 1A.",
   "recommendation_reason": "Blanket equipment renewal is not profitable under the conservative 6-month 5% save-rate scenario.",
+  "cost_assumption_note": "Cost per customer values are placeholder planning assumptions in revenue units; Company A should replace them with actual procurement, support, and campaign costs before rollout.",
+  "horizon_interpretation_note": "The 3/6/12-month revenue-at-risk table uses the same observed segment churn rate and changes only the number of months of revenue exposure.",
   "next_step": "Convert the target list and scenario results into the final business proposal narrative."
 }
