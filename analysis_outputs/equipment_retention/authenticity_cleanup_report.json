@@ -1,0 +1,40 @@
+{
+  "cleanup_timestamp": "2026-06-17T22:37:48",
+  "notebook": "equipment_retention_proposal.ipynb",
+  "full_notebook_rerun": false,
+  "model_or_calculation_cells_changed": false,
+  "boilerplate_comment_blocks_before": {
+    "eda": 25,
+    "benchmark": 13,
+    "quality": 11,
+    "model_prep": 9,
+    "tuning": 7
+  },
+  "boilerplate_comment_blocks_after": {
+    "eda": 0,
+    "benchmark": 0,
+    "quality": 0,
+    "model_prep": 0,
+    "tuning": 0
+  },
+  "boilerplate_comment_blocks_removed_or_rewritten": 79,
+  "code_cells_with_source_changes": 81,
+  "table_of_contents_added": true,
+  "table_of_contents_present": true,
+  "assign_feature_group_comment_added": true,
+  "markdown_phrases_softened": 7,
+  "softened_phrases_still_found": [],
+  "forbidden_headings_found": [],
+  "notes": [
+    "Edited notebook text/source only; no modelling, tuning, or calculations were rerun.",
+    "Repeated boilerplate comments were removed or replaced with cell-specific comments.",
+    "Saved analysis outputs were not regenerated; only this cleanup report was created/updated.",
+    "A secondary duplicate-header scan cleaned setup/load/market/final-selection comments as well."
+  ],
+  "warnings": [],
+  "additional_wording_cleanup": [
+    "Removed remaining financially honest phrasing from comments/markdown.",
+    "Replaced it with simpler cost-aware wording."
+  ],
+  "additional_duplicate_comment_headers_cleaned": 14
+}
