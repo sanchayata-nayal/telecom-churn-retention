@@ -1,0 +1,16 @@
+slide_topic,key_message,suggested_visual_or_output_file
+Title / proposal,AI-prioritized staged device-retention pilot,final_business_proposal_summary.json
+Company A problem,High near-term churn needs targeted retention action,business_problem_table.csv
+Market context,"Churn, AI service workflows, and value-aware targeting are relevant",market_context_table.csv
+Dataset and churn target,Joined customer-level data with a yes/no churn target,data_validation_summary.csv
+EDA churn overview,Dataset churn is near-balanced and useful for modelling,02_churn_class_balance.png
+Equipment lifecycle evidence,Older and higher-risk equipment groups show higher churn,05_churn_by_equipment_age_band.png
+Broader churn signals,"Tenure, usage, revenue, and service signals also matter",hypothesis_comparison_table.csv
+Model benchmarking,Compare model performance before final selection,model_results_valid.csv
+Final model performance,LightGBM tuned is the final model by validation ROC AUC,32_validation_roc_all_models_slide_ready.png
+Model interpretation / feature importance,"Model uses usage, revenue, equipment, and tenure signals",33_final_model_top20_feature_importance.png
+Targeting logic,"Combine model risk, equipment risk, and revenue value",retention_target_tier_rules.csv
+Tier 1 and Tier 1A target groups,Tier 1 is broad device support; Tier 1A is selective renewal,43_selective_equipment_subgroup_comparison.png
+Revenue-at-risk and break-even,Blanket renewal is not positive under conservative assumptions,42_tier1_action_sensitivity_net_impact.png
+Pilot design and safeguards,"Use treatment groups, control group, and rollout safeguards",pilot_design_table.csv
+Final recommendation and next steps,Run a controlled staged pilot before scaling,final_business_proposal_summary.json

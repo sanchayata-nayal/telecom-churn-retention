@@ -1,0 +1,8 @@
+limitation,impact_on_interpretation,mitigation
+Churn rate is dataset-window specific,The 49.56% churn rate should not be projected to the full production base.,Use segment rates for targeting and validate in production.
+Revenue units are anonymized,"Revenue-at-risk is directional, not confirmed currency.",Replace revenue units with finance-approved values before rollout.
+Cost assumptions are placeholders,Net impact can change when real costs are known.,"Validate procurement, support, and campaign costs."
+"Model predicts risk, not cause",High risk does not prove why a customer will churn.,Use pilot/control testing for business impact.
+Feature importance is not causal proof,Important features show prediction usefulness only.,Avoid causal claims from model explanations.
+Pilot/control group is required,Saved revenue cannot be claimed before testing.,Use randomized holdout groups inside eligible segments.
+Operational capacity and eligibility need business input,Support teams may not be able to act on all targets.,Start with a limited pilot and human review for high-cost offers.

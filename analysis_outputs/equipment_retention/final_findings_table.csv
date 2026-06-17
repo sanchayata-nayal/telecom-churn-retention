@@ -1,0 +1,11 @@
+area,key_result,business_meaning
+Overall churn,49.56% in the dataset target window,"High churn risk needs prioritization, but this is not a production churn-rate claim."
+Equipment age signal,3+ years equipment churn is 60.08%,Older equipment is associated with higher churn in EDA.
+Equipment risk signal,High equipment risk churn is 59.60%,Equipment risk is useful as an action layer.
+Final model,"LightGBM tuned, test ROC AUC 0.6937",The model can rank customers by churn risk.
+Model lift,Test lift 1.5671x; full-population descriptive lift 1.7174x,Test lift is the safer performance number; full-population lift helps targeting.
+Feature importance,Equipment feature group share is 7.7%,"Equipment is visible in the model, but not the only churn driver."
+Tier 1 target group,"2,252 customers; 77.58% churn; 650,952 6m revenue-at-risk",Tier 1 is high-risk and financially meaningful.
+Tier 1 financial caveat,"6m 5% net impact is -136,352 revenue units",Blanket equipment renewal is not financially positive under conservative assumptions.
+Tier 1A selective renewal group,388 customers; break-even save rate 17.44%,Tier 1A is better for a selective renewal test than broad Tier 1.
+Recommended action,AI-prioritized staged device-retention pilot,"Start low-cost, test selective renewal, and keep a control group."
