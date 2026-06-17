@@ -1,0 +1,16 @@
+slide_number,slide_title,primary_asset,asset_type,exists,backup_asset,backup_exists,design_notes
+1,AI-Prioritized Staged Device-Retention Pilot,final_business_proposal_summary.json,table/json,True,,,"Needs manual slide design because the source is a table or summary, not a finished chart."
+2,Executive Summary,final_findings_table.csv,table/json,True,,,"Needs manual slide design because the source is a table or summary, not a finished chart."
+3,Business Problem,business_problem_table.csv,table/json,True,,,"Needs manual slide design because the source is a table or summary, not a finished chart."
+4,Market Context,market_context_table.csv,table/json,True,,,"Needs manual slide design because the source is a table or summary, not a finished chart."
+5,Dataset and Churn Target,data_validation_summary.csv,table/json,True,,,"Needs manual slide design because the source is a table or summary, not a finished chart."
+6,EDA: Churn and Equipment Lifecycle Evidence,05_churn_by_equipment_age_band.png,chart,True,,,
+7,EDA: Broader Churn Signals,hypothesis_comparison_table.csv,table/json,True,,,"Needs manual slide design because the source is a table or summary, not a finished chart."
+8,Model Benchmarking,baseline_vs_tuned_model_results_sorted.csv,table/json,True,,,"Needs manual slide design because the source is a table or summary, not a finished chart."
+9,Final Model Performance,32_validation_roc_all_models_slide_ready.png,chart,True,,,
+10,Model Interpretation / Feature Importance,33_final_model_top25_feature_importance.png,chart,True,34_final_model_feature_group_importance.png,True,Use top feature chart as primary; add group importance as a small side callout if space allows.
+11,Targeting Logic,36_model_risk_decile_churn_rate.png,chart,True,,,
+12,Tier 1 and Tier 1A Target Groups,43_selective_equipment_subgroup_comparison.png,chart,True,37_retention_target_tier_summary.png,True,Use subgroup chart as primary; target-tier summary can support the size and revenue-at-risk comparison.
+13,Revenue-at-Risk and Break-Even,42_tier1_action_sensitivity_net_impact.png,chart,True,40_impact_scenario_net_impact.png,True,Needs clear callouts for negative mid-case and break-even rates.
+14,Pilot Design and Safeguards,pilot_design_table.csv,table/json,True,,,"Needs manual slide design because the source is a table or summary, not a finished chart."
+15,Final Recommendation and Next Steps,final_business_proposal_summary.json,table/json,True,,,"Needs manual slide design because the source is a table or summary, not a finished chart."

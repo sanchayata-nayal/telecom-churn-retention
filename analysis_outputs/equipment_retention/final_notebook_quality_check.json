@@ -1,0 +1,111 @@
+{
+  "sections_present": [
+    "## 0. Project goal",
+    "## 1. Setup",
+    "## 2. Load and check data",
+    "## 3. Data quality checks",
+    "## 4. Market analysis",
+    "## 5. Exploratory Data Analysis (EDA)",
+    "## 6. Model preparation",
+    "## 7. Model benchmarking",
+    "## 8. Model tuning setup",
+    "## 9. Final model selection",
+    "## 10. Model interpretation and final checks",
+    "## 11. Retention target list and impact simulation",
+    "## 12. Final business proposal",
+    "## 13. Final notebook conclusion"
+  ],
+  "section_order_ok": true,
+  "duplicate_sections": [],
+  "missing_sections": [],
+  "placeholder_text_found": [],
+  "allowed_placeholder_context_note": "Cost-assumption placeholder language is intentional and not treated as unfinished placeholder text.",
+  "forbidden_headings_found": [],
+  "internal_planning_text_found": [],
+  "tuning_flags_status": {
+    "RUN_TUNING": "False",
+    "RUN_LIGHTGBM_OPTUNA": "False",
+    "RUN_CATBOOST_OPTUNA": "False",
+    "RUN_XGBOOST_OPTUNA": "False",
+    "RUN_RANDOMIZED_SEARCH": "False",
+    "RUN_GRID_SEARCH": "False"
+  },
+  "tuning_flags_ok": true,
+  "key_numbers_consistent": true,
+  "key_number_checks": {
+    "overall_churn_rate": true,
+    "final_test_roc_auc": true,
+    "final_test_top_decile_lift": true,
+    "full_population_descriptive_lift": true,
+    "tier1_customers": true,
+    "tier1_observed_churn_rate": true,
+    "tier1_6m_rar": true,
+    "tier1_6m_5pct_net_impact": true,
+    "tier1_break_even_save_rate_6m": true,
+    "tier1a_customers": true,
+    "tier1a_6m_5pct_net_impact": true,
+    "tier1a_6m_10pct_net_impact": true,
+    "tier1a_break_even_save_rate_6m": true,
+    "final_model": true
+  },
+  "key_numbers_actual": {
+    "overall_churn_rate": 0.49562,
+    "final_model": "LightGBM tuned",
+    "final_test_roc_auc": 0.693749101708214,
+    "final_test_top_decile_lift": 1.5671240247511433,
+    "full_population_descriptive_lift": 1.7174448165933578,
+    "tier1_customers": 2252,
+    "tier1_observed_churn_rate": 0.7757548845470693,
+    "tier1_6m_rar": 650952.4355662565,
+    "tier1_6m_5pct_net_impact": -136352.37822168716,
+    "tier1_break_even_save_rate_6m": 0.25946596213758033,
+    "tier1a_customers": 388,
+    "tier1a_6m_5pct_net_impact": -20757.94776223813,
+    "tier1a_6m_10pct_net_impact": -12415.895524476266,
+    "tier1a_break_even_save_rate_6m": 0.17441751244539913,
+    "equipment_3plus_churn": 0.6007726980038635,
+    "high_equipment_risk_churn": 0.5960038986354775,
+    "equipment_feature_group_share": 0.076520570303874
+  },
+  "missing_required_outputs": [],
+  "story_consistency_passed": true,
+  "required_story_present": {
+    "AI-prioritized staged device-retention pilot": true,
+    "low-cost device support": true,
+    "selective equipment renewal": true,
+    "randomized control group": true,
+    "full-population descriptive lift": true,
+    "test-set top-decile lift": true
+  },
+  "bad_story_hits": {
+    "blanket_equipment_recommended": false,
+    "equipment_causes_churn": false,
+    "guaranteed_savings": false,
+    "model_proves_causality": false,
+    "full_population_lift_validated": false
+  },
+  "final_recommendation_consistent": true,
+  "recent_sections_observation_inference": {
+    "## 11. Retention target list and impact simulation": {
+      "Observation": true,
+      "Inference": true
+    },
+    "## 12. Final business proposal": {
+      "Observation": true,
+      "Inference": true
+    },
+    "## 13. Final notebook conclusion": {
+      "Observation": true,
+      "Inference": true
+    }
+  },
+  "error_outputs_found": [],
+  "warning_like_outputs_found": [],
+  "huge_text_outputs_found": [],
+  "nontrivial_code_cells": 105,
+  "nontrivial_code_cells_without_comments": [],
+  "warnings_or_concerns": [
+    "No blocking concerns found. Cost assumptions remain placeholders by design and should be replaced before real rollout."
+  ],
+  "qa_status": "submission-ready"
+}
