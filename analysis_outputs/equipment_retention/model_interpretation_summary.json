@@ -38,9 +38,8 @@
       "group_share_of_total_importance": 0.0573
     }
   ],
-  "equipment_features_in_top25_count": 2,
-  "equipment_features_in_top20_permutation_count": 2,
-  "roc_curve_chart_path": "C:\\Users\\nayal\\Desktop\\GCI FA\\analysis_outputs\\equipment_retention\\32_validation_roc_all_models.png",
-  "feature_importance_chart_path": "C:\\Users\\nayal\\Desktop\\GCI FA\\analysis_outputs\\equipment_retention\\33_final_model_top25_feature_importance.png",
+  "equipment_features_in_top20_count": 2,
+  "roc_curve_chart_path": "C:\\Users\\nayal\\Desktop\\GCI FA\\analysis_outputs\\equipment_retention\\32_validation_roc_all_models_slide_ready.png",
+  "feature_importance_chart_path": "C:\\Users\\nayal\\Desktop\\GCI FA\\analysis_outputs\\equipment_retention\\33_final_model_top20_feature_importance.png",
   "next_step": "Create the retention target list by combining final model churn probability, equipment risk, and revenue value."
 }
