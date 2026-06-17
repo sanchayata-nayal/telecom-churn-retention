@@ -1,0 +1,10 @@
+design_item,proposal
+Eligible population,Tier 1 and Tier 1A customers
+Treatment A,Low-cost device support for broad Tier 1
+Treatment B,Selective equipment renewal for Tier 1A
+Control group,Randomized holdout inside eligible groups
+Duration,3-6 months
+Primary success metric,Churn reduction vs control
+Secondary success metrics,"Retained revenue, ROI, complaints, support contacts, offer acceptance"
+Decision rule,Continue only if net impact is positive and churn reduction is meaningful
+Rollout condition,Replace placeholder cost/save-rate assumptions with real pilot results

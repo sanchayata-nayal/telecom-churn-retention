@@ -1,0 +1,4 @@
+target_group,customers,observed_churn_rate,6m_revenue_at_risk,mid_case_6m_net_impact,break_even_save_rate,recommended_action
+Tier 1 low-cost device support,2252,77.58%,"650,952","-136,352 under 75/customer blanket-renewal cost",25.95%,"Start with lower-cost device support, not blanket renewal."
+Tier 1A selective equipment renewal,388,82.73%,"166,841","-20,758 at 5%; -12,416 at 10%",17.44%,Use as a selective renewal test group.
+Tier 2 optional monitoring/nudge,4294,72.05%,"654,581","-31,681",9.84%,Optional low-cost nudge or monitoring.

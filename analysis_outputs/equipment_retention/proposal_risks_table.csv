@@ -1,0 +1,7 @@
+risk,why_it_matters,safeguard
+Save rate may be lower than break-even,The pilot may not offset intervention cost.,Use pilot/control results before rollout.
+Equipment renewal cost may be underestimated,Net impact can turn negative quickly.,"Validate procurement, support, and campaign costs first."
+Model score may drift,Customer behavior and churn patterns can change.,Monitor lift and refresh the model periodically.
+Customer response may differ from historical data,High predicted churn does not guarantee response to an offer.,"Track acceptance, complaints, and churn vs control."
+Using sensitive demographics,This can create governance and fairness problems.,Avoid protected/sensitive demographics as action rules.
+Operational capacity constraints,Support teams may not handle too many interventions.,Start small and keep human review for high-cost offers.

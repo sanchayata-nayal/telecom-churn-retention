@@ -1,0 +1,8 @@
+evidence_area,key_value,proposal_meaning
+EDA equipment age pattern,3+ years equipment churn is 60.08%,Older equipment groups look riskier.
+Equipment risk band pattern,High equipment risk churn is 59.60%,The equipment-risk band separates churn groups.
+Final model ranking performance,Test ROC AUC 0.6937; top-decile lift 1.5671x,The model is useful for ranking customers.
+Feature importance equipment signal,"Equipment group share is 7.7%; examples: eqpdays, hnd_price, eqpdays_clean","Equipment appears in the model, but it is not the only driver."
+Tier 1 churn concentration,Tier 1 churn rate is 77.58%,The target group is much riskier than average.
+Break-even warning,Tier 1 break-even save rate is 25.95%,Blanket costly renewal is not financially safe.
+Tier 1A selective test logic,Tier 1A break-even save rate is 17.44%,Tier 1A is better for a selective renewal test.

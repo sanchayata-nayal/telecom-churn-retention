@@ -1,0 +1,6 @@
+business_issue,evidence,proposal_meaning
+High near-term churn risk,"Overall churn rate is 49.56%, based on the dataset target window.",Company A needs a way to prioritize retention before customers leave.
+Equipment lifecycle signal,Equipment age and condition showed useful churn differences in EDA.,Device-related support is a practical action layer to test.
+Revenue-at-risk concentration,"Tier 1 estimated 6-month revenue-at-risk is 650,952 revenue units.","The target group is financially meaningful, but cost assumptions matter."
+Need for targeted action,Final model test ROC AUC is 0.6937; test top-decile lift is 1.5671x.,The model can rank customers better than random targeting.
+Need for pilot/control validation,Tier 1 observed churn rate is 77.58%.,High risk does not prove the action will work; a control group is needed.

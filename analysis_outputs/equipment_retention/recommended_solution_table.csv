@@ -1,0 +1,7 @@
+solution_component,role_in_solution,reason
+AI churn-risk scoring,Rank customers by churn probability,The final model performs better than random ranking.
+Equipment-risk layer,Identify where device support is relevant,Equipment lifecycle signals are visible in EDA and model importance.
+Revenue-value layer,Prioritize business value,Retention actions should focus where revenue-at-risk is meaningful.
+Tier 1 low-cost device support,Broad first treatment for high-risk equipment-relevant customers,Lower cost gives a better chance of positive impact.
+Tier 1A selective equipment renewal,Test costly renewal on the strongest subgroup,Tier 1A is more focused than broad Tier 1.
+Randomized control group,Measure true lift,"The model shows risk, but only a pilot/control group can show impact."

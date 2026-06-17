@@ -1,0 +1,16 @@
+{
+  "proposal_name": "AI-prioritized staged device-retention pilot",
+  "final_model": "LightGBM tuned",
+  "test_roc_auc": 0.693749101708214,
+  "test_top_decile_lift": 1.5671240247511433,
+  "tier1_customers": 2252,
+  "tier1_churn_rate": 0.7757548845470693,
+  "tier1_6m_rar": 650952.4355662565,
+  "tier1_break_even_save_rate": 0.25946596213758033,
+  "tier1a_customers": 388,
+  "tier1a_break_even_save_rate": 0.17441751244539913,
+  "recommended_primary_action": "Low-cost device support for broad Tier 1.",
+  "recommended_secondary_action": "Selective equipment renewal for Tier 1A or qualified/responding customers.",
+  "control_group_required": true,
+  "final_message": "Use AI to prioritize retention, start with low-cost support, test selective equipment renewal with a control group, and do not claim savings until pilot results prove impact."
+}
