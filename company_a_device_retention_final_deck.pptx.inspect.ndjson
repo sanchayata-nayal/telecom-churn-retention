@@ -1,0 +1,797 @@
+{"kind":"deck","id":"pr/avhqf0","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"","type":"master"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"DEFAULT"}
+{"kind":"slide","id":"sl/2x4nap4r","slide":1,"title":"COMPANY A  /  PROOF OF CONCEPT","textShapes":19}
+{"kind":"shape","id":"sh/nap4r65w","slide":1,"bbox":[0,0,1280,7]}
+{"kind":"textbox","id":"sh/cvixczed","slide":1,"text":"COMPANY A  /  PROOF OF CONCEPT","textPreview":"COMPANY A  /  PROOF OF CONCEPT","textChars":30,"textLines":1,"bbox":[56,42,520,24]}
+{"kind":"textbox","id":"sh/5gbq1ory","slide":1,"text":"AI-Prioritized\nDevice Retention Pilot","textPreview":"AI-Prioritized | Device Retention Pilot","textChars":37,"textLines":2,"bbox":[56,114,630,130]}
+{"kind":"textbox","id":"sh/udg7adsj","slide":1,"text":"Reduce avoidable churn by combining risk ranking, equipment signals and customer value—then prove impact through a controlled pilot.","textPreview":"Reduce avoidable churn by combining risk ranking, equipment signals and customer value—then prove impact through a controlled pilot.","textChars":132,"textLines":1,"bbox":[56,264,610,80]}
+{"kind":"textbox","id":"sh/nyd0z610","slide":1,"text":"Recommended path","textPreview":"Recommended path","textChars":16,"textLines":1,"bbox":[56,382,170,24]}
+{"kind":"shape","id":"sh/cj6tovah","slide":1,"bbox":[56,413,520,2]}
+{"kind":"textbox","id":"sh/54zidony","slide":1,"text":"Support first. Test renewal selectively. Scale only after measured uplift.","textPreview":"Support first. Test renewal selectively. Scale only after measured uplift.","textChars":74,"textLines":1,"bbox":[56,428,610,72]}
+{"kind":"shape","id":"sh/u9knih4b","slide":1,"bbox":[770,96,300,300]}
+{"kind":"shape","id":"sh/judg7ads","slide":1,"bbox":[912,164,250,250]}
+{"kind":"shape","id":"sh/nyd0z610","slide":1,"bbox":[804,270,230,230]}
+{"kind":"shape","id":"sh/udg7adsj","slide":1,"bbox":[864,222,190,190]}
+{"kind":"textbox","id":"sh/54zidony","slide":1,"text":"RISK","textPreview":"RISK","textChars":4,"textLines":1,"bbox":[808,134,100,24]}
+{"kind":"textbox","id":"sh/cj6tovah","slide":1,"text":"DEVICE","textPreview":"DEVICE","textChars":6,"textLines":1,"bbox":[1030,205,110,24]}
+{"kind":"textbox","id":"sh/nap4r65w","slide":1,"text":"VALUE","textPreview":"VALUE","textChars":5,"textLines":1,"bbox":[800,414,110,24]}
+{"kind":"textbox","id":"sh/upwb2hwf","slide":1,"text":"STAGED\nPILOT","textPreview":"STAGED | PILOT","textChars":12,"textLines":2,"bbox":[884,270,150,86]}
+{"kind":"shape","id":"sh/5gbq1ory","slide":1,"bbox":[56,554,1168,1]}
+{"kind":"textbox","id":"sh/cvixczed","slide":1,"text":"100,000","textPreview":"100,000","textChars":7,"textLines":1,"bbox":[56,566,240,42]}
+{"kind":"textbox","id":"sh/jm1cfa9w","slide":1,"text":"customers","textPreview":"customers","textChars":9,"textLines":1,"bbox":[56,608,240,40]}
+{"kind":"shape","id":"sh/u18jqh0f","slide":1,"bbox":[324,574,1,68]}
+{"kind":"textbox","id":"sh/25kb6xkf","slide":1,"text":"49.56%","textPreview":"49.56%","textChars":6,"textLines":1,"bbox":[348,566,240,42]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":1,"text":"observed churn","textPreview":"observed churn","textChars":14,"textLines":1,"bbox":[348,608,240,40]}
+{"kind":"shape","id":"sh/kb6xkf6d","slide":1,"bbox":[616,574,1,68]}
+{"kind":"textbox","id":"sh/9w3m94fu","slide":1,"text":"0.6937","textPreview":"0.6937","textChars":6,"textLines":1,"bbox":[640,566,240,42]}
+{"kind":"textbox","id":"sh/2t83itgf","slide":1,"text":"test ROC AUC","textPreview":"test ROC AUC","textChars":12,"textLines":1,"bbox":[640,608,240,40]}
+{"kind":"shape","id":"sh/re1w7mp0","slide":1,"bbox":[908,574,1,68]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":1,"text":"2,252","textPreview":"2,252","textChars":5,"textLines":1,"bbox":[932,566,240,42]}
+{"kind":"textbox","id":"sh/9knih4by","slide":1,"text":"first support group","textPreview":"first support group","textChars":19,"textLines":1,"bbox":[932,608,240,40]}
+{"kind":"shape","id":"sh/2p8nqxs7","slide":1,"bbox":[52,678,1176,1]}
+{"kind":"textbox","id":"sh/ra5gbq1o","slide":1,"text":"Source: Company A customer and record datasets; Equipment Retention Proposal notebook (June 2026).","textPreview":"Source: Company A customer and record datasets; Equipment Retention Proposal notebook (June 2026).","textChars":98,"textLines":1,"bbox":[54,681,1090,22]}
+{"kind":"textbox","id":"sh/xs72x4na","slide":1,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[1174,681,52,22]}
+{"kind":"notes","id":"nt/2x4nap4r","slide":1,"text":""}
+{"kind":"slide","id":"sl/pg3ex0nu","slide":2,"title":"WHY NOW","textShapes":23}
+{"kind":"shape","id":"sh/yxobm58z","slide":2,"bbox":[52,24,132,24]}
+{"kind":"textbox","id":"sh/5o7qpg3e","slide":2,"text":"WHY NOW","textPreview":"WHY NOW","textChars":7,"textLines":1,"bbox":[64,25,110,21]}
+{"kind":"textbox","id":"sh/g3ex0nux","slide":2,"text":"Nearly half the observed base is already marked as churned","textPreview":"Nearly half the observed base is already marked as churned","textChars":58,"textLines":1,"bbox":[52,58,1176,48]}
+{"kind":"textbox","id":"sh/r65wjudg","slide":2,"text":"The 31–60 day outcome window creates a near-term retention problem, not a distant forecasting exercise.","textPreview":"The 31–60 day outcome window creates a near-term retention problem, not a distant forecasting exercise.","textChars":103,"textLines":1,"bbox":[52,108,1176,30]}
+{"kind":"shape","id":"sh/ylc7u54z","slide":2,"bbox":[52,154,276,126]}
+{"kind":"textbox","id":"sh/9cvixcze","slide":2,"text":"31–60 days","textPreview":"31–60 days","textChars":10,"textLines":1,"bbox":[70,168,240,40]}
+{"kind":"textbox","id":"sh/gr2p8nqx","slide":2,"text":"Measured churn window","textPreview":"Measured churn window","textChars":21,"textLines":1,"bbox":[70,208,240,34]}
+{"kind":"shape","id":"sh/rytsvu9k","slide":2,"bbox":[346,154,276,126]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":2,"text":"100,000","textPreview":"100,000","textChars":7,"textLines":1,"bbox":[364,168,240,40]}
+{"kind":"textbox","id":"sh/wb2hwfyx","slide":2,"text":"Customer records","textPreview":"Customer records","textChars":16,"textLines":1,"bbox":[364,208,240,34]}
+{"kind":"shape","id":"sh/lwval87e","slide":2,"bbox":[640,154,276,126]}
+{"kind":"textbox","id":"sh/e9cvixcz","slide":2,"text":"49.56%","textPreview":"49.56%","textChars":6,"textLines":1,"bbox":[658,168,240,40]}
+{"kind":"textbox","id":"sh/3q5o7qpg","slide":2,"text":"Observed churn rate","textPreview":"Observed churn rate","textChars":19,"textLines":1,"bbox":[658,208,240,34]}
+{"kind":"shape","id":"sh/w3m94fu1","slide":2,"bbox":[934,154,276,126]}
+{"kind":"textbox","id":"sh/loj2t83i","slide":2,"text":"$34.80M","textPreview":"$34.80M","textChars":7,"textLines":1,"bbox":[952,168,240,40]}
+{"kind":"textbox","id":"sh/ex0nuxc3","slide":2,"text":"Annual revenue-at-risk","textPreview":"Annual revenue-at-risk","textChars":22,"textLines":1,"bbox":[952,208,240,34]}
+{"kind":"textbox","id":"sh/3itgfmlk","slide":2,"text":"Churn-adjusted; descriptive exposure","textPreview":"Churn-adjusted; descriptive exposure","textChars":36,"textLines":1,"bbox":[952,242,240,26]}
+{"kind":"shape","id":"sh/szqtcj6t","slide":2,"bbox":[52,308,1176,316]}
+{"kind":"shape","id":"sh/lkjm1cfa","slide":2,"bbox":[76,330,190,24]}
+{"kind":"textbox","id":"sh/lc7u54zi","slide":2,"text":"WHAT THE DATA SAYS","textPreview":"WHAT THE DATA SAYS","textChars":18,"textLines":1,"bbox":[86,331,170,21]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":2,"text":"49,562 customers","textPreview":"49,562 customers","textChars":16,"textLines":1,"bbox":[76,366,350,38]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":2,"text":"are labelled as churned in the measured outcome window.","textPreview":"are labelled as churned in the measured outcome window.","textChars":55,"textLines":1,"bbox":[76,402,430,45]}
+{"kind":"shape","id":"sh/eloj2t83","slide":2,"bbox":[76,476,9,9]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":2,"text":"Churned customers still represent a large monthly revenue pool.","textPreview":"Churned customers still represent a large monthly revenue pool.","textChars":63,"textLines":1,"bbox":[98,468,448,34]}
+{"kind":"shape","id":"sh/wfyxobm5","slide":2,"bbox":[76,528,9,9]}
+{"kind":"textbox","id":"sh/7u54zido","slide":2,"text":"A blanket campaign would spend on customers with very different risk and value.","textPreview":"A blanket campaign would spend on customers with very different risk and value.","textChars":79,"textLines":1,"bbox":[98,520,448,34]}
+{"kind":"shape","id":"sh/ed8bat47","slide":2,"bbox":[590,334,610,250]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":2,"text":"The business decision","textPreview":"The business decision","textChars":21,"textLines":1,"bbox":[618,354,540,30]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":2,"text":"Who should receive device support first—and when is renewal financially justified?","textPreview":"Who should receive device support first—and when is renewal financially justified?","textChars":82,"textLines":1,"bbox":[618,392,540,72]}
+{"kind":"textbox","id":"sh/65wjudg7","slide":2,"text":"The proposal needs a ranked queue, an equipment-relevance check and a value filter before any paid action.","textPreview":"The proposal needs a ranked queue, an equipment-relevance check and a value filter before any paid action.","textChars":106,"textLines":1,"bbox":[618,486,540,62]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":2,"text":"Targeted identification → focused action → controlled proof","textPreview":"Targeted identification → focused action → controlled proof","textChars":59,"textLines":1,"bbox":[618,552,540,28]}
+{"kind":"textbox","id":"sh/obm58z25","slide":2,"text":"Source: Company A customer and record datasets; Equipment Retention Proposal notebook, customer overview and revenue-at-risk analysis.","textPreview":"Source: Company A customer and record datasets; Equipment Retention Proposal notebook, customer overview and revenue-at-risk analysis.","textChars":134,"textLines":1,"bbox":[54,685,1080,18]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":2,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[1178,685,45,18]}
+{"kind":"notes","id":"nt/pg3ex0nu","slide":2,"text":""}
+{"kind":"slide","id":"sl/s72x4nap","slide":3,"title":"MARKET PROOF","textShapes":37}
+{"kind":"shape","id":"sh/vmtwra5g","slide":3,"bbox":[52,24,132,24]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":3,"text":"MARKET PROOF","textPreview":"MARKET PROOF","textChars":12,"textLines":1,"bbox":[64,25,110,21]}
+{"kind":"textbox","id":"sh/dsji5sne","slide":3,"text":"Retention is valuable—and AI is useful when it improves prioritization","textPreview":"Retention is valuable—and AI is useful when it improves prioritization","textChars":70,"textLines":1,"bbox":[52,58,1176,48]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":3,"text":"External evidence supports a value-aware, controlled retention approach rather than broad automation.","textPreview":"External evidence supports a value-aware, controlled retention approach rather than broad automation.","textChars":101,"textLines":1,"bbox":[52,108,1176,30]}
+{"kind":"shape","id":"sh/vy90je9c","slide":3,"bbox":[52,150,368,176]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":3,"text":"6.4% of global GDP","textPreview":"6.4% of global GDP","textChars":18,"textLines":1,"bbox":[70,164,332,34]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":3,"text":"Mobile industry contribution reported for 2025.","textPreview":"Mobile industry contribution reported for 2025.","textChars":47,"textLines":1,"bbox":[70,200,332,42]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":3,"text":"Proposal relevance","textPreview":"Proposal relevance","textChars":18,"textLines":1,"bbox":[70,249,150,20]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":3,"text":"Retention protects recurring revenue in a commercially large sector.","textPreview":"Retention protects recurring revenue in a commercially large sector.","textChars":68,"textLines":1,"bbox":[70,269,332,35]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":3,"text":"[4] El País / GSMA (2026)","textPreview":"[4] El País / GSMA (2026)","textChars":25,"textLines":1,"bbox":[70,304,332,16]}
+{"kind":"shape","id":"sh/6dcbulwv","slide":3,"bbox":[448,150,368,176]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":3,"text":"5–6× cheaper","textPreview":"5–6× cheaper","textChars":12,"textLines":1,"bbox":[466,164,332,34]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":3,"text":"Retention can cost far less than customer acquisition.","textPreview":"Retention can cost far less than customer acquisition.","textChars":54,"textLines":1,"bbox":[466,200,332,42]}
+{"kind":"textbox","id":"sh/vmtwra5g","slide":3,"text":"Proposal relevance","textPreview":"Proposal relevance","textChars":18,"textLines":1,"bbox":[466,249,150,20]}
+{"kind":"textbox","id":"sh/61032lsz","slide":3,"text":"Protect the existing base before funding replacement growth.","textPreview":"Protect the existing base before funding replacement growth.","textChars":60,"textLines":1,"bbox":[466,269,332,35]}
+{"kind":"textbox","id":"sh/dsji5sne","slide":3,"text":"[9] Rudd, Huo & Xu (2023)","textPreview":"[9] Rudd, Huo & Xu (2023)","textChars":25,"textLines":1,"bbox":[466,304,332,16]}
+{"kind":"shape","id":"sh/o7qpg3ex","slide":3,"bbox":[844,150,368,176]}
+{"kind":"textbox","id":"sh/vahoza1g","slide":3,"text":"3 minutes saved per call","textPreview":"3 minutes saved per call","textChars":24,"textLines":1,"bbox":[862,164,332,34]}
+{"kind":"textbox","id":"sh/6tovahoz","slide":3,"text":"GenAI summarization reduced contact-centre call duration.","textPreview":"GenAI summarization reduced contact-centre call duration.","textChars":57,"textLines":1,"bbox":[862,200,332,42]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":3,"text":"Proposal relevance","textPreview":"Proposal relevance","textChars":18,"textLines":1,"bbox":[862,249,150,20]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":3,"text":"AI can improve service efficiency when embedded in support.","textPreview":"AI can improve service efficiency when embedded in support.","textChars":59,"textLines":1,"bbox":[862,269,332,35]}
+{"kind":"textbox","id":"sh/wval87ed","slide":3,"text":"[5] Deloitte / WSJ (2024)","textPreview":"[5] Deloitte / WSJ (2024)","textChars":25,"textLines":1,"bbox":[862,304,332,16]}
+{"kind":"shape","id":"sh/pg3ex0nu","slide":3,"bbox":[52,348,368,176]}
+{"kind":"textbox","id":"sh/e1w7mp0b","slide":3,"text":"T-Mobile + OpenAI","textPreview":"T-Mobile + OpenAI","textChars":17,"textLines":1,"bbox":[70,362,332,34]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":3,"text":"IntentCX signals investment in AI-assisted telecom service.","textPreview":"IntentCX signals investment in AI-assisted telecom service.","textChars":59,"textLines":1,"bbox":[70,398,332,42]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":3,"text":"Proposal relevance","textPreview":"Proposal relevance","textChars":18,"textLines":1,"bbox":[70,447,150,20]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":3,"text":"AI-supported care is moving into telecom operations.","textPreview":"AI-supported care is moving into telecom operations.","textChars":52,"textLines":1,"bbox":[70,467,332,35]}
+{"kind":"textbox","id":"sh/ed8bat47","slide":3,"text":"[6] Axios (2024)","textPreview":"[6] Axios (2024)","textChars":16,"textLines":1,"bbox":[70,502,332,16]}
+{"kind":"shape","id":"sh/7u54zido","slide":3,"bbox":[448,348,368,176]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":3,"text":"Profit-driven targeting","textPreview":"Profit-driven targeting","textChars":23,"textLines":1,"bbox":[466,362,332,34]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":3,"text":"Churn research combines risk with customer value.","textPreview":"Churn research combines risk with customer value.","textChars":49,"textLines":1,"bbox":[466,398,332,42]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":3,"text":"Proposal relevance","textPreview":"Proposal relevance","textChars":18,"textLines":1,"bbox":[466,447,150,20]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":3,"text":"Risk alone is not enough; revenue exposure matters.","textPreview":"Risk alone is not enough; revenue exposure matters.","textChars":51,"textLines":1,"bbox":[466,467,332,35]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":3,"text":"[7] Gómez-Vargas et al. (2023)","textPreview":"[7] Gómez-Vargas et al. (2023)","textChars":30,"textLines":1,"bbox":[466,502,332,16]}
+{"kind":"shape","id":"sh/4nap4r65","slide":3,"bbox":[844,348,368,176]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":3,"text":"Accuracy is not enough","textPreview":"Accuracy is not enough","textChars":22,"textLines":1,"bbox":[862,362,332,34]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":3,"text":"Business-aligned evaluation includes value, response and cost.","textPreview":"Business-aligned evaluation includes value, response and cost.","textChars":62,"textLines":1,"bbox":[862,398,332,42]}
+{"kind":"textbox","id":"sh/tgfmlkjm","slide":3,"text":"Proposal relevance","textPreview":"Proposal relevance","textChars":18,"textLines":1,"bbox":[862,447,150,20]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":3,"text":"A pilot must prove net impact—not only prediction quality.","textPreview":"A pilot must prove net impact—not only prediction quality.","textChars":58,"textLines":1,"bbox":[862,467,332,35]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":3,"text":"[8] Manzoor et al. (2025)","textPreview":"[8] Manzoor et al. (2025)","textChars":25,"textLines":1,"bbox":[862,502,332,16]}
+{"kind":"shape","id":"sh/1kre1w7m","slide":3,"bbox":[52,558,1176,99]}
+{"kind":"textbox","id":"sh/uxc3ylc7","slide":3,"text":"Implication for Company A","textPreview":"Implication for Company A","textChars":25,"textLines":1,"bbox":[74,572,220,24]}
+{"kind":"textbox","id":"sh/ji5snelo","slide":3,"text":"Retain before replacing  •  Use AI to prioritize—not simply automate  •  Combine risk, value and cost  •  Prove impact with a control group","textPreview":"Retain before replacing  •  Use AI to prioritize—not simply automate  •  Combine risk, value and cost  •  Prove impact with a control group","textChars":139,"textLines":1,"bbox":[302,568,900,55]}
+{"kind":"textbox","id":"sh/crmhk3q5","slide":3,"text":"Sources: [4] El País / GSMA (2026); [5] Deloitte / WSJ (2024); [6] Axios (2024); [7] Gómez-Vargas et al. (2023); [8] Manzoor et al. (2025); [9] Rudd et al. (2023).","textPreview":"Sources: [4] El País / GSMA (2026); [5] Deloitte / WSJ (2024); [6] Axios (2024); [7] Gómez-Vargas et al. (2023); [8] Manzoor et al. (2025...","textChars":163,"textLines":1,"bbox":[54,685,1080,18]}
+{"kind":"textbox","id":"sh/1cfa9w3m","slide":3,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[1178,685,45,18]}
+{"kind":"notes","id":"nt/s72x4nap","slide":3,"text":""}
+{"kind":"slide","id":"sl/val87ed8","slide":4,"title":"PROPOSAL","textShapes":30}
+{"kind":"shape","id":"sh/1gvy90je","slide":4,"bbox":[52,24,132,24]}
+{"kind":"textbox","id":"sh/qtcj6tov","slide":4,"text":"PROPOSAL","textPreview":"PROPOSAL","textChars":8,"textLines":1,"bbox":[64,25,110,21]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":4,"text":"The proposal connects evidence to a measured retention action","textPreview":"The proposal connects evidence to a measured retention action","textChars":61,"textLines":1,"bbox":[52,58,1176,48]}
+{"kind":"textbox","id":"sh/87ed8bat","slide":4,"text":"Each step answers a different question: what is happening, who is at risk, what action fits and whether it pays back.","textPreview":"Each step answers a different question: what is happening, who is at risk, what action fits and whether it pays back.","textChars":117,"textLines":1,"bbox":[52,108,1176,30]}
+{"kind":"shape","id":"sh/xs72x4na","slide":4,"bbox":[52,160,258,178]}
+{"kind":"shape","id":"sh/q1orytsv","slide":4,"bbox":[70,178,34,24]}
+{"kind":"textbox","id":"sh/fmlkjm1c","slide":4,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[80,179,14,21]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":4,"text":"Understand churn","textPreview":"Understand churn","textChars":16,"textLines":1,"bbox":[70,218,222,35]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":4,"text":"Validate the target, data quality and early patterns.","textPreview":"Validate the target, data quality and early patterns.","textChars":53,"textLines":1,"bbox":[70,258,222,60]}
+{"kind":"shape","id":"sh/1w7mp0bi","slide":4,"bbox":[316,237,24,14]}
+{"kind":"shape","id":"sh/8bat47y1","slide":4,"bbox":[346,160,258,178]}
+{"kind":"shape","id":"sh/jqh0fepk","slide":4,"bbox":[364,178,34,24]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":4,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[374,179,14,21]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":4,"text":"Find device evidence","textPreview":"Find device evidence","textChars":20,"textLines":1,"bbox":[364,218,222,35]}
+{"kind":"textbox","id":"sh/8nqxs72x","slide":4,"text":"Test age, risk, condition, price and value interactions.","textPreview":"Test age, risk, condition, price and value interactions.","textChars":56,"textLines":1,"bbox":[364,258,222,60]}
+{"kind":"shape","id":"sh/j2t83itg","slide":4,"bbox":[610,237,24,14]}
+{"kind":"shape","id":"sh/qh0fepkz","slide":4,"bbox":[640,160,258,178]}
+{"kind":"shape","id":"sh/1cfa9w3m","slide":4,"bbox":[658,178,34,24]}
+{"kind":"textbox","id":"sh/crmhk3q5","slide":4,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[668,179,14,21]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":4,"text":"Rank customers","textPreview":"Rank customers","textChars":14,"textLines":1,"bbox":[658,218,222,35]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":4,"text":"Compare models and assign a churn probability.","textPreview":"Compare models and assign a churn probability.","textChars":46,"textLines":1,"bbox":[658,258,222,60]}
+{"kind":"shape","id":"sh/a9w3m94f","slide":4,"bbox":[904,237,24,14]}
+{"kind":"shape","id":"sh/zupwb2hw","slide":4,"bbox":[934,160,258,178]}
+{"kind":"shape","id":"sh/orytsvu9","slide":4,"bbox":[952,178,34,24]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":4,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[962,179,14,21]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":4,"text":"Design the pilot","textPreview":"Design the pilot","textChars":16,"textLines":1,"bbox":[952,218,222,35]}
+{"kind":"textbox","id":"sh/z61032ls","slide":4,"text":"Match support or renewal to risk, relevance and value.","textPreview":"Match support or renewal to risk, relevance and value.","textChars":54,"textLines":1,"bbox":[952,258,222,60]}
+{"kind":"textbox","id":"sh/oza1gvy9","slide":4,"text":"What this approach unlocks","textPreview":"What this approach unlocks","textChars":26,"textLines":1,"bbox":[52,374,520,32]}
+{"kind":"shape","id":"sh/hk3q5o7q","slide":4,"bbox":[56,428,9,9]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":4,"text":"A ranked focus group defined by churn probability, equipment relevance and customer value.","textPreview":"A ranked focus group defined by churn probability, equipment relevance and customer value.","textChars":90,"textLines":1,"bbox":[78,420,628,34]}
+{"kind":"shape","id":"sh/e1w7mp0b","slide":4,"bbox":[56,480,9,9]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":4,"text":"A low-cost first action: device health checks, diagnostics and proactive support.","textPreview":"A low-cost first action: device health checks, diagnostics and proactive support.","textChars":81,"textLines":1,"bbox":[78,472,628,34]}
+{"kind":"shape","id":"sh/w7mp0bi9","slide":4,"bbox":[56,532,9,9]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":4,"text":"A smaller renewal test whose payback is measured against a randomized holdout.","textPreview":"A smaller renewal test whose payback is measured against a randomized holdout.","textChars":78,"textLines":1,"bbox":[78,524,628,34]}
+{"kind":"shape","id":"sh/epkzupwb","slide":4,"bbox":[760,382,468,214]}
+{"kind":"shape","id":"sh/pg3ex0nu","slide":4,"bbox":[782,400,154,24]}
+{"kind":"textbox","id":"sh/wval87ed","slide":4,"text":"WORKED EXAMPLE","textPreview":"WORKED EXAMPLE","textChars":14,"textLines":1,"bbox":[792,401,134,21]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":4,"text":"$650.95K","textPreview":"$650.95K","textChars":8,"textLines":1,"bbox":[782,438,210,44]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":4,"text":"Tier 1 six-month revenue-at-risk","textPreview":"Tier 1 six-month revenue-at-risk","textChars":32,"textLines":1,"bbox":[782,482,380,26]}
+{"kind":"textbox","id":"sh/yhgn29gr","slide":4,"text":"At $10/customer, retaining about 61 expected churners (~3.5%) covers the support campaign.","textPreview":"At $10/customer, retaining about 61 expected churners (~3.5%) covers the support campaign.","textChars":90,"textLines":1,"bbox":[782,520,400,58]}
+{"kind":"shape","id":"sh/n29gr2p8","slide":4,"bbox":[52,616,1176,42]}
+{"kind":"textbox","id":"sh/gn29gr2p","slide":4,"text":"Broad churn becomes a focused test: support first, measure payback, then renew only where justified.","textPreview":"Broad churn becomes a focused test: support first, measure payback, then renew only where justified.","textChars":100,"textLines":1,"bbox":[70,622,1140,29]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":4,"text":"Source: Equipment Retention Proposal notebook, Sections 5, 7–9 and 11; Tier 1 revenue-at-risk and break-even calculations.","textPreview":"Source: Equipment Retention Proposal notebook, Sections 5, 7–9 and 11; Tier 1 revenue-at-risk and break-even calculations.","textChars":122,"textLines":1,"bbox":[54,685,1080,18]}
+{"kind":"textbox","id":"sh/y90je9cv","slide":4,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[1178,685,45,18]}
+{"kind":"textbox","id":"sh/nuxc3ylc","slide":4,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[70,178,34,24]}
+{"kind":"textbox","id":"sh/gbq1oryt","slide":4,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[364,178,34,24]}
+{"kind":"textbox","id":"sh/5wjudg7a","slide":4,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[658,178,34,24]}
+{"kind":"textbox","id":"sh/u54zidon","slide":4,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[952,178,34,24]}
+{"kind":"notes","id":"nt/val87ed8","slide":4,"text":""}
+{"kind":"slide","id":"sl/mlkjm1cf","slide":5,"title":"DATA FOUNDATION","textShapes":45}
+{"kind":"shape","id":"sh/vahoza1g","slide":5,"bbox":[52,24,132,24]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":5,"text":"DATA FOUNDATION","textPreview":"DATA FOUNDATION","textChars":15,"textLines":1,"bbox":[64,25,110,21]}
+{"kind":"textbox","id":"sh/dg7adsji","slide":5,"text":"A validated customer base supports both prediction and device action","textPreview":"A validated customer base supports both prediction and device action","textChars":68,"textLines":1,"bbox":[52,58,1176,48]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":5,"text":"Two source tables were joined at customer level, checked for integrity and transformed into a model-ready dataset.","textPreview":"Two source tables were joined at customer level, checked for integrity and transformed into a model-ready dataset.","textChars":114,"textLines":1,"bbox":[52,108,1176,30]}
+{"kind":"shape","id":"sh/z25kb6xk","slide":5,"bbox":[52,150,360,122]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":5,"text":"CUSTOMER TABLE","textPreview":"CUSTOMER TABLE","textChars":14,"textLines":1,"bbox":[70,164,324,20]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":5,"text":"100,000 rows","textPreview":"100,000 rows","textChars":12,"textLines":1,"bbox":[70,190,324,32]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":5,"text":"Customer profile, billing, revenue and churn label","textPreview":"Customer profile, billing, revenue and churn label","textChars":50,"textLines":1,"bbox":[70,226,324,36]}
+{"kind":"shape","id":"sh/vy90je9c","slide":5,"bbox":[418,204,24,14]}
+{"kind":"shape","id":"sh/nuxc3ylc","slide":5,"bbox":[448,150,360,122]}
+{"kind":"textbox","id":"sh/y90je9cv","slide":5,"text":"RECORD TABLE","textPreview":"RECORD TABLE","textChars":12,"textLines":1,"bbox":[466,164,324,20]}
+{"kind":"textbox","id":"sh/5wjudg7a","slide":5,"text":"100,000 rows","textPreview":"100,000 rows","textChars":12,"textLines":1,"bbox":[466,190,324,32]}
+{"kind":"textbox","id":"sh/gbq1oryt","slide":5,"text":"Usage, equipment, service and account behaviour","textPreview":"Usage, equipment, service and account behaviour","textChars":47,"textLines":1,"bbox":[466,226,324,36]}
+{"kind":"shape","id":"sh/n29gr2p8","slide":5,"bbox":[814,204,24,14]}
+{"kind":"shape","id":"sh/yhgn29gr","slide":5,"bbox":[844,150,360,122]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":5,"text":"JOINED BASE","textPreview":"JOINED BASE","textChars":11,"textLines":1,"bbox":[862,164,324,20]}
+{"kind":"textbox","id":"sh/gn29gr2p","slide":5,"text":"100,000 customers","textPreview":"100,000 customers","textChars":17,"textLines":1,"bbox":[862,190,324,32]}
+{"kind":"textbox","id":"sh/neloj2t8","slide":5,"text":"0 duplicate IDs • 0 unmatched IDs • 0 missing churn labels","textPreview":"0 duplicate IDs • 0 unmatched IDs • 0 missing churn labels","textChars":58,"textLines":1,"bbox":[862,226,324,36]}
+{"kind":"textbox","id":"sh/ytsvu9kn","slide":5,"text":"Model-ready structure","textPreview":"Model-ready structure","textChars":21,"textLines":1,"bbox":[52,302,550,30]}
+{"kind":"shape","id":"sh/2x4nap4r","slide":5,"bbox":[52,338,210,34]}
+{"kind":"textbox","id":"sh/vixczed8","slide":5,"text":"CHECK","textPreview":"CHECK","textChars":5,"textLines":1,"bbox":[62,341,190,28]}
+{"kind":"shape","id":"sh/k3q5o7qp","slide":5,"bbox":[262,338,150,34]}
+{"kind":"textbox","id":"sh/donyd0z6","slide":5,"text":"RESULT","textPreview":"RESULT","textChars":6,"textLines":1,"bbox":[272,341,130,28]}
+{"kind":"shape","id":"sh/6psfil0r","slide":5,"bbox":[412,338,410,34]}
+{"kind":"textbox","id":"sh/val87ed8","slide":5,"text":"WHY IT MATTERS","textPreview":"WHY IT MATTERS","textChars":14,"textLines":1,"bbox":[422,341,390,28]}
+{"kind":"shape","id":"sh/kre1w7mp","slide":5,"bbox":[52,372,210,42]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":5,"text":"Analysis fields","textPreview":"Analysis fields","textChars":15,"textLines":1,"bbox":[62,375,190,36]}
+{"kind":"shape","id":"sh/2lszqtcj","slide":5,"bbox":[262,372,150,42]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":5,"text":"100","textPreview":"100","textChars":3,"textLines":1,"bbox":[272,375,130,36]}
+{"kind":"shape","id":"sh/h4byhgn2","slide":5,"bbox":[412,372,410,42]}
+{"kind":"textbox","id":"sh/sji5snel","slide":5,"text":"Original joined analytical columns","textPreview":"Original joined analytical columns","textChars":34,"textLines":1,"bbox":[422,375,390,36]}
+{"kind":"shape","id":"sh/3ylc7u54","slide":5,"bbox":[52,414,210,42]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":5,"text":"Candidate features","textPreview":"Candidate features","textChars":18,"textLines":1,"bbox":[62,417,190,36]}
+{"kind":"shape","id":"sh/lszqtcj6","slide":5,"bbox":[262,414,150,42]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":5,"text":"108","textPreview":"108","textChars":3,"textLines":1,"bbox":[272,417,130,36]}
+{"kind":"shape","id":"sh/3m94fu18","slide":5,"bbox":[412,414,410,42]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":5,"text":"85 numeric + 23 categorical after preparation","textPreview":"85 numeric + 23 categorical after preparation","textChars":45,"textLines":1,"bbox":[422,417,390,36]}
+{"kind":"shape","id":"sh/hoza1gvy","slide":5,"bbox":[52,456,210,42]}
+{"kind":"textbox","id":"sh/s36hcrmh","slide":5,"text":"Target","textPreview":"Target","textChars":6,"textLines":1,"bbox":[62,459,190,36]}
+{"kind":"shape","id":"sh/wval87ed","slide":5,"bbox":[262,456,150,42]}
+{"kind":"textbox","id":"sh/pg3ex0nu","slide":5,"text":"49,562 churners","textPreview":"49,562 churners","textChars":15,"textLines":1,"bbox":[272,459,130,36]}
+{"kind":"shape","id":"sh/epkzupwb","slide":5,"bbox":[412,456,410,42]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":5,"text":"31–60 day churn outcome; 49.56% rate","textPreview":"31–60 day churn outcome; 49.56% rate","textChars":36,"textLines":1,"bbox":[422,459,390,36]}
+{"kind":"shape","id":"sh/w7mp0bi9","slide":5,"bbox":[52,498,210,42]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":5,"text":"Data split","textPreview":"Data split","textChars":10,"textLines":1,"bbox":[62,501,190,36]}
+{"kind":"shape","id":"sh/e1w7mp0b","slide":5,"bbox":[262,498,150,42]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":5,"text":"70K / 15K / 15K","textPreview":"70K / 15K / 15K","textChars":15,"textLines":1,"bbox":[272,501,130,36]}
+{"kind":"shape","id":"sh/wfyxobm5","slide":5,"bbox":[412,498,410,42]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":5,"text":"Train / validation / untouched test","textPreview":"Train / validation / untouched test","textChars":35,"textLines":1,"bbox":[422,501,390,36]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":5,"text":"Feature families used by the model","textPreview":"Feature families used by the model","textChars":34,"textLines":1,"bbox":[856,302,372,30]}
+{"kind":"shape","id":"sh/mhk3q5o7","slide":5,"bbox":[856,338,174,58]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":5,"text":"Customer profile","textPreview":"Customer profile","textChars":16,"textLines":1,"bbox":[866,345,154,20]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":5,"text":"age, region, account","textPreview":"age, region, account","textChars":20,"textLines":1,"bbox":[866,367,154,20]}
+{"kind":"shape","id":"sh/bq1oryts","slide":5,"bbox":[1042,338,174,58]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":5,"text":"Revenue + billing","textPreview":"Revenue + billing","textChars":17,"textLines":1,"bbox":[1052,345,154,20]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":5,"text":"monthly revenue, charges","textPreview":"monthly revenue, charges","textChars":24,"textLines":1,"bbox":[1052,367,154,20]}
+{"kind":"shape","id":"sh/4byhgn29","slide":5,"bbox":[856,406,174,58]}
+{"kind":"textbox","id":"sh/bm58z25k","slide":5,"text":"Usage change","textPreview":"Usage change","textChars":12,"textLines":1,"bbox":[866,413,154,20]}
+{"kind":"textbox","id":"sh/m1cfa9w3","slide":5,"text":"calls, data, trends","textPreview":"calls, data, trends","textChars":19,"textLines":1,"bbox":[866,435,154,20]}
+{"kind":"shape","id":"sh/q5o7qpg3","slide":5,"bbox":[1042,406,174,58]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":5,"text":"Equipment","textPreview":"Equipment","textChars":9,"textLines":1,"bbox":[1052,413,154,20]}
+{"kind":"textbox","id":"sh/8bat47y1","slide":5,"text":"age, price, condition","textPreview":"age, price, condition","textChars":21,"textLines":1,"bbox":[1052,435,154,20]}
+{"kind":"shape","id":"sh/1w7mp0bi","slide":5,"bbox":[856,474,174,58]}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":5,"text":"Service + care","textPreview":"Service + care","textChars":14,"textLines":1,"bbox":[866,481,154,20]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":5,"text":"contacts, service signals","textPreview":"contacts, service signals","textChars":25,"textLines":1,"bbox":[866,503,154,20]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":5,"bbox":[1042,474,174,58]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":5,"text":"Tenure","textPreview":"Tenure","textChars":6,"textLines":1,"bbox":[1052,481,154,20]}
+{"kind":"textbox","id":"sh/ulwval87","slide":5,"text":"account maturity","textPreview":"account maturity","textChars":16,"textLines":1,"bbox":[1052,503,154,20]}
+{"kind":"shape","id":"sh/j6tovaho","slide":5,"bbox":[856,554,372,68]}
+{"kind":"textbox","id":"sh/pwb2hwfy","slide":5,"text":"Why this matters","textPreview":"Why this matters","textChars":16,"textLines":1,"bbox":[872,562,150,20]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":5,"text":"One base can rank churn and identify where device action is relevant.","textPreview":"One base can rank churn and identify where device action is relevant.","textChars":69,"textLines":1,"bbox":[872,583,334,30]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":5,"text":"Source: Company A customer and record datasets; Equipment Retention Proposal notebook, Sections 2–6; data_validation_summary.csv and model_feature_setup_summary.csv.","textPreview":"Source: Company A customer and record datasets; Equipment Retention Proposal notebook, Sections 2–6; data_validation_summary.csv and mode...","textChars":165,"textLines":1,"bbox":[54,685,1080,18]}
+{"kind":"textbox","id":"sh/i5sneloj","slide":5,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[1178,685,45,18]}
+{"kind":"notes","id":"nt/mlkjm1cf","slide":5,"text":""}
+{"kind":"slide","id":"sl/58z25kb6","slide":6,"title":"EDA • AGE","textShapes":28}
+{"kind":"shape","id":"sh/5o7qpg3e","slide":6,"bbox":[52,24,132,24]}
+{"kind":"textbox","id":"sh/yxobm58z","slide":6,"text":"EDA • AGE","textPreview":"EDA • AGE","textChars":9,"textLines":1,"bbox":[64,25,110,21]}
+{"kind":"textbox","id":"sh/nih4byhg","slide":6,"text":"Churn rises as equipment ages","textPreview":"Churn rises as equipment ages","textChars":29,"textLines":1,"bbox":[52,58,1176,48]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":6,"text":"The pattern is monotonic across the known age bands and is large enough to justify testing device-related support.","textPreview":"The pattern is monotonic across the known age bands and is large enough to justify testing device-related support.","textChars":114,"textLines":1,"bbox":[52,108,1176,30]}
+{"kind":"shape","id":"sh/9s36hcrm","slide":6,"bbox":[52,150,760,474]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":6,"text":"Observed churn rate by equipment age","textPreview":"Observed churn rate by equipment age","textChars":36,"textLines":1,"bbox":[76,168,520,28]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":6,"text":"Customer count shown under each bar","textPreview":"Customer count shown under each bar","textChars":35,"textLines":1,"bbox":[76,197,360,22]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":6,"text":"0–1 year","textPreview":"0–1 year","textChars":8,"textLines":1,"bbox":[76,246,194.3,24]}
+{"kind":"shape","id":"sh/6hcrmhk3","slide":6,"bbox":[277,250,355.1,16]}
+{"kind":"shape","id":"sh/dg7adsji","slide":6,"bbox":[277,250,247.16,16]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":6,"text":"45.24%","textPreview":"45.24%","textChars":6,"textLines":1,"bbox":[645.5,245,100.5,26]}
+{"kind":"textbox","id":"sh/vahoza1g","slide":6,"text":"54,550 customers","textPreview":"54,550 customers","textChars":16,"textLines":1,"bbox":[277,269,469,18]}
+{"kind":"textbox","id":"sh/6tovahoz","slide":6,"text":"1–2 years","textPreview":"1–2 years","textChars":9,"textLines":1,"bbox":[76,322,194.3,24]}
+{"kind":"shape","id":"sh/dsji5sne","slide":6,"bbox":[277,326,355.1,16]}
+{"kind":"shape","id":"sh/o7qpg3ex","slide":6,"bbox":[277,326,294.12,16]}
+{"kind":"textbox","id":"sh/kjm1cfa9","slide":6,"text":"53.84%","textPreview":"53.84%","textChars":6,"textLines":1,"bbox":[645.5,321,100.5,26]}
+{"kind":"textbox","id":"sh/94fu18jq","slide":6,"text":"34,505 customers","textPreview":"34,505 customers","textChars":16,"textLines":1,"bbox":[277,345,469,18]}
+{"kind":"textbox","id":"sh/2hwfyxob","slide":6,"text":"2–3 years","textPreview":"2–3 years","textChars":9,"textLines":1,"bbox":[76,398,194.3,24]}
+{"kind":"shape","id":"sh/r2p8nqxs","slide":6,"bbox":[277,402,355.1,16]}
+{"kind":"shape","id":"sh/gvy90je9","slide":6,"bbox":[277,402,314.28,16]}
+{"kind":"textbox","id":"sh/9gr2p8nq","slide":6,"text":"57.53%","textPreview":"57.53%","textChars":6,"textLines":1,"bbox":[645.5,397,100.5,26]}
+{"kind":"textbox","id":"sh/2p8nqxs7","slide":6,"text":"9,258 customers","textPreview":"9,258 customers","textChars":15,"textLines":1,"bbox":[277,421,469,18]}
+{"kind":"textbox","id":"sh/ra5gbq1o","slide":6,"text":"3+ years","textPreview":"3+ years","textChars":8,"textLines":1,"bbox":[76,474,194.3,24]}
+{"kind":"shape","id":"sh/kzupwb2h","slide":6,"bbox":[277,478,355.1,16]}
+{"kind":"shape","id":"sh/9knih4by","slide":6,"bbox":[277,478,328.21,16]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":6,"text":"60.08%","textPreview":"60.08%","textChars":6,"textLines":1,"bbox":[645.5,473,100.5,26]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":6,"text":"1,553 customers","textPreview":"1,553 customers","textChars":15,"textLines":1,"bbox":[277,497,469,18]}
+{"kind":"shape","id":"sh/xczed8v6","slide":6,"bbox":[76,554,710,48]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":6,"text":"Known-age groups only; 134 records have unknown equipment age.","textPreview":"Known-age groups only; 134 records have unknown equipment age.","textChars":62,"textLines":1,"bbox":[92,561,678,32]}
+{"kind":"shape","id":"sh/fyxobm58","slide":6,"bbox":[842,150,386,474]}
+{"kind":"shape","id":"sh/qd4vmtwr","slide":6,"bbox":[866,172,138,24]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":6,"text":"KEY FINDING","textPreview":"KEY FINDING","textChars":11,"textLines":1,"bbox":[876,173,118,21]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":6,"text":"+14.84 pp","textPreview":"+14.84 pp","textChars":9,"textLines":1,"bbox":[866,216,320,48]}
+{"kind":"textbox","id":"sh/fmlkjm1c","slide":6,"text":"higher churn for 3+ year equipment versus 0–1 year equipment","textPreview":"higher churn for 3+ year equipment versus 0–1 year equipment","textChars":60,"textLines":1,"bbox":[866,266,318,64]}
+{"kind":"textbox","id":"sh/q1orytsv","slide":6,"text":"Why it supports the proposal","textPreview":"Why it supports the proposal","textChars":28,"textLines":1,"bbox":[866,356,318,26]}
+{"kind":"shape","id":"sh/65wjudg7","slide":6,"bbox":[868,400,9,9]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":6,"text":"Age is observable before outreach.","textPreview":"Age is observable before outreach.","textChars":34,"textLines":1,"bbox":[890,392,288,34]}
+{"kind":"shape","id":"sh/obm58z25","slide":6,"bbox":[868,446,9,9]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":6,"text":"Device health and support are controllable actions.","textPreview":"Device health and support are controllable actions.","textChars":51,"textLines":1,"bbox":[890,438,288,34]}
+{"kind":"shape","id":"sh/6xkf6dcb","slide":6,"bbox":[868,492,9,9]}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":6,"text":"Renewal still requires a payback test.","textPreview":"Renewal still requires a payback test.","textChars":38,"textLines":1,"bbox":[890,484,288,34]}
+{"kind":"shape","id":"sh/oza1gvy9","slide":6,"bbox":[866,548,318,54]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":6,"text":"Association, not proof of causation.","textPreview":"Association, not proof of causation.","textChars":36,"textLines":1,"bbox":[880,558,290,30]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":6,"text":"Source: Equipment Retention Proposal notebook, EDA Section 5.5; churn_by_equipment_age_band.csv.","textPreview":"Source: Equipment Retention Proposal notebook, EDA Section 5.5; churn_by_equipment_age_band.csv.","textChars":96,"textLines":1,"bbox":[54,685,1080,18]}
+{"kind":"textbox","id":"sh/z61032ls","slide":6,"text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[1178,685,45,18]}
+{"kind":"notes","id":"nt/58z25kb6","slide":6,"text":""}
+{"kind":"slide","id":"sl/0z61032l","slide":7,"title":"EDA • VALUE","textShapes":43}
+{"kind":"shape","id":"sh/qpg3ex0n","slide":7,"bbox":[52,24,132,24]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":7,"text":"EDA • VALUE","textPreview":"EDA • VALUE","textChars":11,"textLines":1,"bbox":[64,25,110,21]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":7,"text":"The opportunity sharpens where device risk and revenue overlap","textPreview":"The opportunity sharpens where device risk and revenue overlap","textChars":62,"textLines":1,"bbox":[52,58,1176,48]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":7,"text":"Equipment risk identifies action fit; revenue exposure determines where that action can matter financially.","textPreview":"Equipment risk identifies action fit; revenue exposure determines where that action can matter financially.","textChars":107,"textLines":1,"bbox":[52,108,1176,30]}
+{"kind":"textbox","id":"sh/qtcj6tov","slide":7,"text":"Medium/high equipment-risk customers by revenue tier","textPreview":"Medium/high equipment-risk customers by revenue tier","textChars":52,"textLines":1,"bbox":[52,150,780,28]}
+{"kind":"shape","id":"sh/svu9knih","slide":7,"bbox":[52,188,218,24]}
+{"kind":"textbox","id":"sh/hgn29gr2","slide":7,"text":"LOW REVENUE","textPreview":"LOW REVENUE","textChars":11,"textLines":1,"bbox":[62,189,198,21]}
+{"kind":"shape","id":"sh/ap4r65wj","slide":7,"bbox":[288,188,218,24]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":7,"text":"MEDIUM REVENUE","textPreview":"MEDIUM REVENUE","textChars":14,"textLines":1,"bbox":[298,189,198,21]}
+{"kind":"shape","id":"sh/s36hcrmh","slide":7,"bbox":[524,188,218,24]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":7,"text":"HIGH REVENUE","textPreview":"HIGH REVENUE","textChars":12,"textLines":1,"bbox":[534,189,198,21]}
+{"kind":"shape","id":"sh/a1gvy90j","slide":7,"bbox":[52,222,218,136]}
+{"kind":"textbox","id":"sh/zidonyd0","slide":7,"text":"Medium risk","textPreview":"Medium risk","textChars":11,"textLines":1,"bbox":[66,232,190,20]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":7,"text":"6,000 customers","textPreview":"6,000 customers","textChars":15,"textLines":1,"bbox":[66,256,190,28]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":7,"text":"57.75% churn","textPreview":"57.75% churn","textChars":12,"textLines":1,"bbox":[66,287,190,24]}
+{"kind":"textbox","id":"sh/pg3ex0nu","slide":7,"text":"$559.01K 6m RAR","textPreview":"$559.01K 6m RAR","textChars":15,"textLines":1,"bbox":[66,318,190,26]}
+{"kind":"shape","id":"sh/wval87ed","slide":7,"bbox":[288,222,218,136]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":7,"text":"Medium risk","textPreview":"Medium risk","textChars":11,"textLines":1,"bbox":[302,232,190,20]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":7,"text":"4,021 customers","textPreview":"4,021 customers","textChars":15,"textLines":1,"bbox":[302,256,190,28]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":7,"text":"57.13% churn","textPreview":"57.13% churn","textChars":12,"textLines":1,"bbox":[302,287,190,24]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":7,"text":"$650.74K 6m RAR","textPreview":"$650.74K 6m RAR","textChars":15,"textLines":1,"bbox":[302,318,190,26]}
+{"kind":"shape","id":"sh/7mp0bi9s","slide":7,"bbox":[524,222,218,136]}
+{"kind":"textbox","id":"sh/e1w7mp0b","slide":7,"text":"Medium risk","textPreview":"Medium risk","textChars":11,"textLines":1,"bbox":[538,232,190,20]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":7,"text":"2,529 customers","textPreview":"2,529 customers","textChars":15,"textLines":1,"bbox":[538,256,190,28]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":7,"text":"56.58% churn","textPreview":"56.58% churn","textChars":12,"textLines":1,"bbox":[538,287,190,24]}
+{"kind":"textbox","id":"sh/a9w3m94f","slide":7,"text":"$797.71K 6m RAR","textPreview":"$797.71K 6m RAR","textChars":15,"textLines":1,"bbox":[538,318,190,26]}
+{"kind":"shape","id":"sh/zupwb2hw","slide":7,"bbox":[52,374,218,136]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":7,"text":"High risk","textPreview":"High risk","textChars":9,"textLines":1,"bbox":[66,384,190,20]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":7,"text":"1,299 customers","textPreview":"1,299 customers","textChars":15,"textLines":1,"bbox":[66,408,190,28]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":7,"text":"58.74% churn","textPreview":"58.74% churn","textChars":12,"textLines":1,"bbox":[66,439,190,24]}
+{"kind":"textbox","id":"sh/z61032ls","slide":7,"text":"$109.18K 6m RAR","textPreview":"$109.18K 6m RAR","textChars":15,"textLines":1,"bbox":[66,470,190,26]}
+{"kind":"shape","id":"sh/orytsvu9","slide":7,"bbox":[288,374,218,136]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":7,"text":"High risk","textPreview":"High risk","textChars":9,"textLines":1,"bbox":[302,384,190,20]}
+{"kind":"textbox","id":"sh/6xkf6dcb","slide":7,"text":"492 customers","textPreview":"492 customers","textChars":13,"textLines":1,"bbox":[302,408,190,28]}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":7,"text":"62.20% churn","textPreview":"62.20% churn","textChars":12,"textLines":1,"bbox":[302,439,190,24]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":7,"text":"$86.31K 6m RAR","textPreview":"$86.31K 6m RAR","textChars":14,"textLines":1,"bbox":[302,470,190,26]}
+{"kind":"shape","id":"sh/q5o7qpg3","slide":7,"bbox":[524,374,218,136]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":7,"text":"High risk","textPreview":"High risk","textChars":9,"textLines":1,"bbox":[538,384,190,20]}
+{"kind":"textbox","id":"sh/8bat47y1","slide":7,"text":"222 customers","textPreview":"222 customers","textChars":13,"textLines":1,"bbox":[538,408,190,28]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":7,"text":"59.46% churn","textPreview":"59.46% churn","textChars":12,"textLines":1,"bbox":[538,439,190,24]}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":7,"text":"$68.28K 6m RAR","textPreview":"$68.28K 6m RAR","textChars":14,"textLines":1,"bbox":[538,470,190,26]}
+{"kind":"shape","id":"sh/18jqh0fe","slide":7,"bbox":[786,150,442,432]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":7,"bbox":[810,170,250,24]}
+{"kind":"textbox","id":"sh/j6tovaho","slide":7,"text":"HOW THE MATRIX NARROWS ACTION","textPreview":"HOW THE MATRIX NARROWS ACTION","textChars":29,"textLines":1,"bbox":[820,171,230,21]}
+{"kind":"textbox","id":"sh/ulwval87","slide":7,"text":"1  Device relevance","textPreview":"1  Device relevance","textChars":19,"textLines":1,"bbox":[810,214,370,28]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":7,"text":"Keep medium/high equipment risk; do not target every device.","textPreview":"Keep medium/high equipment risk; do not target every device.","textChars":60,"textLines":1,"bbox":[836,244,344,42]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":7,"text":"2  Revenue relevance","textPreview":"2  Revenue relevance","textChars":20,"textLines":1,"bbox":[810,300,370,28]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":7,"text":"Medium/high revenue intersection = 7,264 customers and $1.60M six-month exposure.","textPreview":"Medium/high revenue intersection = 7,264 customers and $1.60M six-month exposure.","textChars":81,"textLines":1,"bbox":[836,330,344,50]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":7,"text":"3  Model-risk relevance","textPreview":"3  Model-risk relevance","textChars":23,"textLines":1,"bbox":[810,398,370,28]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":7,"text":"Apply top model deciles to reduce the first paid-action audience to 2,252 customers.","textPreview":"Apply top model deciles to reduce the first paid-action audience to 2,252 customers.","textChars":84,"textLines":1,"bbox":[836,428,344,50]}
+{"kind":"shape","id":"sh/twra5gbq","slide":7,"bbox":[810,500,394,62]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":7,"text":"Largest action-relevant cell","textPreview":"Largest action-relevant cell","textChars":28,"textLines":1,"bbox":[826,508,200,18]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":7,"text":"2,529 customers • $797.71K at risk","textPreview":"2,529 customers • $797.71K at risk","textChars":34,"textLines":1,"bbox":[826,527,354,25]}
+{"kind":"shape","id":"sh/47y1kre1","slide":7,"bbox":[52,602,1176,54]}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":7,"text":"The proposal targets the intersection—not all old devices and not all high-revenue customers.","textPreview":"The proposal targets the intersection—not all old devices and not all high-revenue customers.","textChars":93,"textLines":1,"bbox":[70,610,1140,34]}
+{"kind":"textbox","id":"sh/xkf6dcbu","slide":7,"text":"Source: Equipment Retention Proposal notebook, EDA targeting analysis; equipment_risk_by_revenue_tier.csv. Six-month revenue-at-risk is descriptive.","textPreview":"Source: Equipment Retention Proposal notebook, EDA targeting analysis; equipment_risk_by_revenue_tier.csv. Six-month revenue-at-risk is d...","textChars":148,"textLines":1,"bbox":[54,685,1080,18]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":7,"text":"7","textPreview":"7","textChars":1,"textLines":1,"bbox":[1178,685,45,18]}
+{"kind":"notes","id":"nt/0z61032l","slide":7,"text":""}
+{"kind":"slide","id":"sl/fu18jqh0","slide":8,"title":"EDA • EQUIPMENT","textShapes":35}
+{"kind":"shape","id":"sh/18jqh0fe","slide":8,"bbox":[52,24,132,24]}
+{"kind":"textbox","id":"sh/8nqxs72x","slide":8,"text":"EDA • EQUIPMENT","textPreview":"EDA • EQUIPMENT","textChars":15,"textLines":1,"bbox":[64,25,110,21]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":8,"text":"Equipment is a credible action layer—not the whole churn model","textPreview":"Equipment is a credible action layer—not the whole churn model","textChars":62,"textLines":1,"bbox":[52,58,1176,48]}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":8,"text":"Four independent equipment views point in the same direction, and equipment remains visible after multivariate modelling.","textPreview":"Four independent equipment views point in the same direction, and equipment remains visible after multivariate modelling.","textChars":121,"textLines":1,"bbox":[52,108,1176,30]}
+{"kind":"shape","id":"sh/1w7mp0bi","slide":8,"bbox":[52,154,210,34]}
+{"kind":"textbox","id":"sh/8bat47y1","slide":8,"text":"SIGNAL","textPreview":"SIGNAL","textChars":6,"textLines":1,"bbox":[62,157,190,28]}
+{"kind":"shape","id":"sh/jqh0fepk","slide":8,"bbox":[262,154,410,34]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":8,"text":"OBSERVED COMPARISON","textPreview":"OBSERVED COMPARISON","textChars":19,"textLines":1,"bbox":[272,157,390,28]}
+{"kind":"shape","id":"sh/1kre1w7m","slide":8,"bbox":[672,154,170,34]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":8,"text":"CHURN GAP","textPreview":"CHURN GAP","textChars":9,"textLines":1,"bbox":[682,157,150,28]}
+{"kind":"shape","id":"sh/orytsvu9","slide":8,"bbox":[842,154,330,34]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":8,"text":"PROPOSAL USE","textPreview":"PROPOSAL USE","textChars":12,"textLines":1,"bbox":[852,157,310,28]}
+{"kind":"shape","id":"sh/al87ed8b","slide":8,"bbox":[52,188,210,58]}
+{"kind":"textbox","id":"sh/z61032ls","slide":8,"text":"Equipment age","textPreview":"Equipment age","textChars":13,"textLines":1,"bbox":[62,191,190,52]}
+{"kind":"shape","id":"sh/sfil0rqd","slide":8,"bbox":[262,188,410,58]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":8,"text":"3+ years 60.08% vs 0–1 year 45.24%","textPreview":"3+ years 60.08% vs 0–1 year 45.24%","textChars":34,"textLines":1,"bbox":[272,191,390,52]}
+{"kind":"shape","id":"sh/a9w3m94f","slide":8,"bbox":[672,188,170,58]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":8,"text":"+14.84 pp","textPreview":"+14.84 pp","textChars":9,"textLines":1,"bbox":[682,191,150,52]}
+{"kind":"shape","id":"sh/obm58z25","slide":8,"bbox":[842,188,330,58]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":8,"text":"Prioritize diagnostics for older devices","textPreview":"Prioritize diagnostics for older devices","textChars":40,"textLines":1,"bbox":[852,191,310,52]}
+{"kind":"shape","id":"sh/7u54zido","slide":8,"bbox":[52,246,210,58]}
+{"kind":"textbox","id":"sh/ed8bat47","slide":8,"text":"Risk band","textPreview":"Risk band","textChars":9,"textLines":1,"bbox":[62,249,190,52]}
+{"kind":"shape","id":"sh/l0rqd4vm","slide":8,"bbox":[262,246,410,58]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":8,"text":"High risk 59.60% vs low risk 48.14%","textPreview":"High risk 59.60% vs low risk 48.14%","textChars":35,"textLines":1,"bbox":[272,249,390,52]}
+{"kind":"shape","id":"sh/36hcrmhk","slide":8,"bbox":[672,246,170,58]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":8,"text":"+11.46 pp","textPreview":"+11.46 pp","textChars":9,"textLines":1,"bbox":[682,249,150,52]}
+{"kind":"shape","id":"sh/lc7u54zi","slide":8,"bbox":[842,246,330,58]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":8,"text":"Screen for device-action relevance","textPreview":"Screen for device-action relevance","textChars":34,"textLines":1,"bbox":[852,249,310,52]}
+{"kind":"shape","id":"sh/7adsji5s","slide":8,"bbox":[52,304,210,58]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":8,"text":"Handset price","textPreview":"Handset price","textChars":13,"textLines":1,"bbox":[62,307,190,52]}
+{"kind":"shape","id":"sh/ex0nuxc3","slide":8,"bbox":[262,304,410,58]}
+{"kind":"textbox","id":"sh/3itgfmlk","slide":8,"text":"Low price 56.09% vs high price 44.89%","textPreview":"Low price 56.09% vs high price 44.89%","textChars":37,"textLines":1,"bbox":[272,307,390,52]}
+{"kind":"shape","id":"sh/w3m94fu1","slide":8,"bbox":[672,304,170,58]}
+{"kind":"textbox","id":"sh/loj2t83i","slide":8,"text":"+11.20 pp","textPreview":"+11.20 pp","textChars":9,"textLines":1,"bbox":[682,307,150,52]}
+{"kind":"shape","id":"sh/e9cvixcz","slide":8,"bbox":[842,304,330,58]}
+{"kind":"textbox","id":"sh/3q5o7qpg","slide":8,"text":"Use value/condition in qualification","textPreview":"Use value/condition in qualification","textChars":36,"textLines":1,"bbox":[852,307,310,52]}
+{"kind":"shape","id":"sh/wb2hwfyx","slide":8,"bbox":[52,362,210,58]}
+{"kind":"textbox","id":"sh/lwval87e","slide":8,"text":"Refurbished status","textPreview":"Refurbished status","textChars":18,"textLines":1,"bbox":[62,365,190,52]}
+{"kind":"shape","id":"sh/ahoza1gv","slide":8,"bbox":[262,362,410,58]}
+{"kind":"textbox","id":"sh/32lszqtc","slide":8,"text":"Refurbished 53.44% vs new 48.91%","textPreview":"Refurbished 53.44% vs new 48.91%","textChars":32,"textLines":1,"bbox":[272,365,390,52]}
+{"kind":"shape","id":"sh/t47y1kre","slide":8,"bbox":[672,362,170,58]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":8,"text":"+4.53 pp","textPreview":"+4.53 pp","textChars":8,"textLines":1,"bbox":[682,365,150,52]}
+{"kind":"shape","id":"sh/byhgn29g","slide":8,"bbox":[842,362,330,58]}
+{"kind":"textbox","id":"sh/idonyd0z","slide":8,"text":"Treat as a supporting—not sole—signal","textPreview":"Treat as a supporting—not sole—signal","textChars":37,"textLines":1,"bbox":[852,365,310,52]}
+{"kind":"shape","id":"sh/tcj6tova","slide":8,"bbox":[52,444,1176,178]}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":8,"text":"Does the final model still see equipment?","textPreview":"Does the final model still see equipment?","textChars":41,"textLines":1,"bbox":[76,462,560,30]}
+{"kind":"shape","id":"sh/b6xkf6dc","slide":8,"bbox":[76,506,214,94]}
+{"kind":"shape","id":"sh/032lszqt","slide":8,"bbox":[306,506,214,94]}
+{"kind":"shape","id":"sh/neloj2t8","slide":8,"bbox":[536,506,214,94]}
+{"kind":"shape","id":"sh/nqxs72x4","slide":8,"bbox":[782,480,420,120]}
+{"kind":"textbox","id":"sh/gbq1oryt","slide":8,"text":"Interpretation","textPreview":"Interpretation","textChars":14,"textLines":1,"bbox":[802,492,160,22]}
+{"kind":"textbox","id":"sh/5wjudg7a","slide":8,"text":"The model needs usage, revenue, tenure and service signals to rank churn. Equipment supplies the practical action layer for the pilot.","textPreview":"The model needs usage, revenue, tenure and service signals to rank churn. Equipment supplies the practical action layer for the pilot.","textChars":134,"textLines":1,"bbox":[802,518,376,68]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":8,"text":"Source: Equipment Retention Proposal notebook, EDA Sections 5.5–5.9 and model interpretation; equipment_lifecycle_evidence_summary.csv and equipment_signal_check_table.csv.","textPreview":"Source: Equipment Retention Proposal notebook, EDA Sections 5.5–5.9 and model interpretation; equipment_lifecycle_evidence_summary.csv an...","textChars":172,"textLines":1,"bbox":[54,685,1080,18]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":8,"text":"8","textPreview":"8","textChars":1,"textLines":1,"bbox":[1178,685,45,18]}
+{"kind":"textbox","id":"sh/d8bat47y","slide":8,"text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[94,520,180,36]}
+{"kind":"textbox","id":"sh/knih4byh","slide":8,"text":"equipment features","textPreview":"equipment features","textChars":18,"textLines":1,"bbox":[94,558,180,25]}
+{"kind":"textbox","id":"sh/vu9knih4","slide":8,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[324,520,180,36]}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":8,"text":"features in top importance","textPreview":"features in top importance","textChars":26,"textLines":1,"bbox":[324,554,180,24]}
+{"kind":"textbox","id":"sh/d0z61032","slide":8,"text":"eqpdays • hnd_price","textPreview":"eqpdays • hnd_price","textChars":19,"textLines":1,"bbox":[324,578,180,18]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":8,"text":"7.7%","textPreview":"7.7%","textChars":4,"textLines":1,"bbox":[554,520,180,36]}
+{"kind":"textbox","id":"sh/vixczed8","slide":8,"text":"equipment importance share","textPreview":"equipment importance share","textChars":26,"textLines":1,"bbox":[554,558,180,25]}
+{"kind":"notes","id":"nt/fu18jqh0","slide":8,"text":""}
+{"kind":"slide","id":"sl/qh0fepkz","slide":9,"title":"ML EXPERIMENT","textShapes":39}
+{"kind":"shape","id":"sh/vahoza1g","slide":9,"bbox":[52,24,132,24]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":9,"text":"ML EXPERIMENT","textPreview":"ML EXPERIMENT","textChars":13,"textLines":1,"bbox":[64,25,110,21]}
+{"kind":"textbox","id":"sh/dg7adsji","slide":9,"text":"The experiment asks one question: can churn risk be ranked better than random?","textPreview":"The experiment asks one question: can churn risk be ranked better than random?","textChars":78,"textLines":1,"bbox":[52,58,1176,48]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":9,"text":"The model does not choose an offer; it produces a probability that helps Company A order the retention queue.","textPreview":"The model does not choose an offer; it produces a probability that helps Company A order the retention queue.","textChars":109,"textLines":1,"bbox":[52,108,1176,30]}
+{"kind":"shape","id":"sh/z25kb6xk","slide":9,"bbox":[52,150,330,474]}
+{"kind":"shape","id":"sh/onyd0z61","slide":9,"bbox":[74,170,142,24]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":9,"text":"BUSINESS TASK","textPreview":"BUSINESS TASK","textChars":13,"textLines":1,"bbox":[84,171,122,21]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":9,"text":"Predict churn: yes / no","textPreview":"Predict churn: yes / no","textChars":23,"textLines":1,"bbox":[74,214,286,35]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":9,"text":"Outcome window","textPreview":"Outcome window","textChars":14,"textLines":1,"bbox":[74,266,140,20]}
+{"kind":"textbox","id":"sh/nuxc3ylc","slide":9,"text":"31–60 days","textPreview":"31–60 days","textChars":10,"textLines":1,"bbox":[74,288,260,30]}
+{"kind":"textbox","id":"sh/y90je9cv","slide":9,"text":"Input","textPreview":"Input","textChars":5,"textLines":1,"bbox":[74,336,140,20]}
+{"kind":"textbox","id":"sh/5wjudg7a","slide":9,"text":"108 prepared customer features","textPreview":"108 prepared customer features","textChars":30,"textLines":1,"bbox":[74,358,270,38]}
+{"kind":"textbox","id":"sh/gbq1oryt","slide":9,"text":"Output","textPreview":"Output","textChars":6,"textLines":1,"bbox":[74,416,140,20]}
+{"kind":"textbox","id":"sh/n29gr2p8","slide":9,"text":"One churn probability per customer","textPreview":"One churn probability per customer","textChars":34,"textLines":1,"bbox":[74,438,270,42]}
+{"kind":"shape","id":"sh/yhgn29gr","slide":9,"bbox":[74,510,286,88]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":9,"text":"Business use","textPreview":"Business use","textChars":12,"textLines":1,"bbox":[90,520,120,20]}
+{"kind":"textbox","id":"sh/gn29gr2p","slide":9,"text":"Rank outreach; do not automatically approve renewal.","textPreview":"Rank outreach; do not automatically approve renewal.","textChars":52,"textLines":1,"bbox":[90,542,246,42]}
+{"kind":"shape","id":"sh/neloj2t8","slide":9,"bbox":[410,150,818,474]}
+{"kind":"textbox","id":"sh/ytsvu9kn","slide":9,"text":"Experiment design","textPreview":"Experiment design","textChars":17,"textLines":1,"bbox":[434,168,300,30]}
+{"kind":"shape","id":"sh/2x4nap4r","slide":9,"bbox":[434,210,90,24]}
+{"kind":"textbox","id":"sh/vixczed8","slide":9,"text":"1  SPLIT","textPreview":"1  SPLIT","textChars":8,"textLines":1,"bbox":[444,211,70,21]}
+{"kind":"textbox","id":"sh/k3q5o7qp","slide":9,"text":"70K train","textPreview":"70K train","textChars":9,"textLines":1,"bbox":[544,208,150,26]}
+{"kind":"textbox","id":"sh/donyd0z6","slide":9,"text":"15K validate","textPreview":"15K validate","textChars":12,"textLines":1,"bbox":[690,208,160,26]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":9,"text":"15K untouched test","textPreview":"15K untouched test","textChars":18,"textLines":1,"bbox":[850,208,210,26]}
+{"kind":"textbox","id":"sh/val87ed8","slide":9,"text":"Model learns → choices are compared → final result is checked once.","textPreview":"Model learns → choices are compared → final result is checked once.","textChars":67,"textLines":1,"bbox":[544,238,610,26]}
+{"kind":"shape","id":"sh/kre1w7mp","slide":9,"bbox":[434,290,116,24]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":9,"text":"2  COMPARE","textPreview":"2  COMPARE","textChars":10,"textLines":1,"bbox":[444,291,96,21]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":9,"text":"7 baseline algorithms","textPreview":"7 baseline algorithms","textChars":21,"textLines":1,"bbox":[570,286,250,30]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":9,"text":"Logistic Regression • Random Forest • Extra Trees • MLP • XGBoost • CatBoost • LightGBM","textPreview":"Logistic Regression • Random Forest • Extra Trees • MLP • XGBoost • CatBoost • LightGBM","textChars":87,"textLines":1,"bbox":[570,318,610,44]}
+{"kind":"shape","id":"sh/h4byhgn2","slide":9,"bbox":[434,382,96,24]}
+{"kind":"textbox","id":"sh/sji5snel","slide":9,"text":"3  TUNE","textPreview":"3  TUNE","textChars":7,"textLines":1,"bbox":[444,383,76,21]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":9,"text":"3 strongest tree-boosting models","textPreview":"3 strongest tree-boosting models","textChars":32,"textLines":1,"bbox":[550,378,350,30]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":9,"text":"LightGBM • XGBoost • CatBoost","textPreview":"LightGBM • XGBoost • CatBoost","textChars":29,"textLines":1,"bbox":[550,410,400,28]}
+{"kind":"shape","id":"sh/lszqtcj6","slide":9,"bbox":[434,466,106,24]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":9,"text":"4  SELECT","textPreview":"4  SELECT","textChars":9,"textLines":1,"bbox":[444,467,86,21]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":9,"text":"LightGBM tuned","textPreview":"LightGBM tuned","textChars":14,"textLines":1,"bbox":[560,458,260,36]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":9,"text":"Best validation ROC AUC: 0.7028","textPreview":"Best validation ROC AUC: 0.7028","textChars":31,"textLines":1,"bbox":[560,494,300,28]}
+{"kind":"shape","id":"sh/hoza1gvy","slide":9,"bbox":[780,540,170,28]}
+{"kind":"textbox","id":"sh/s36hcrmh","slide":9,"text":"TUNED FINALIST","textPreview":"TUNED FINALIST","textChars":14,"textLines":1,"bbox":[790,543,150,22]}
+{"kind":"shape","id":"sh/wval87ed","slide":9,"bbox":[950,540,118,28]}
+{"kind":"textbox","id":"sh/pg3ex0nu","slide":9,"text":"ROC AUC","textPreview":"ROC AUC","textChars":7,"textLines":1,"bbox":[960,543,98,22]}
+{"kind":"shape","id":"sh/epkzupwb","slide":9,"bbox":[1068,540,118,28]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":9,"text":"RANK","textPreview":"RANK","textChars":4,"textLines":1,"bbox":[1078,543,98,22]}
+{"kind":"shape","id":"sh/w7mp0bi9","slide":9,"bbox":[780,568,170,26]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":9,"text":"LightGBM","textPreview":"LightGBM","textChars":8,"textLines":1,"bbox":[790,571,150,20]}
+{"kind":"shape","id":"sh/e1w7mp0b","slide":9,"bbox":[950,568,118,26]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":9,"text":"0.7028","textPreview":"0.7028","textChars":6,"textLines":1,"bbox":[960,571,98,20]}
+{"kind":"shape","id":"sh/wfyxobm5","slide":9,"bbox":[1068,568,118,26]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":9,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[1078,571,98,20]}
+{"kind":"shape","id":"sh/b2hwfyxo","slide":9,"bbox":[780,594,170,26]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":9,"text":"XGBoost","textPreview":"XGBoost","textChars":7,"textLines":1,"bbox":[790,597,150,20]}
+{"kind":"shape","id":"sh/t83itgfm","slide":9,"bbox":[950,594,118,26]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":9,"text":"0.7021","textPreview":"0.7021","textChars":6,"textLines":1,"bbox":[960,597,98,20]}
+{"kind":"shape","id":"sh/bq1oryts","slide":9,"bbox":[1068,594,118,26]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":9,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[1078,597,98,20]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":9,"text":"Source: Equipment Retention Proposal notebook, Sections 6–8; train_valid_test_split_summary.csv, validation_roc_comparison_table.csv and final_model_choice_table.csv.","textPreview":"Source: Equipment Retention Proposal notebook, Sections 6–8; train_valid_test_split_summary.csv, validation_roc_comparison_table.csv and ...","textChars":166,"textLines":1,"bbox":[54,685,1080,18]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":9,"text":"9","textPreview":"9","textChars":1,"textLines":1,"bbox":[1178,685,45,18]}
+{"kind":"notes","id":"nt/qh0fepkz","slide":9,"text":""}
+{"kind":"slide","id":"sl/29gr2p8n","slide":10,"title":"MODEL RESULT","textShapes":20}
+{"kind":"shape","id":"sh/2p8nqxs7","slide":10,"bbox":[52,24,132,24]}
+{"kind":"textbox","id":"sh/9gr2p8nq","slide":10,"text":"MODEL RESULT","textPreview":"MODEL RESULT","textChars":12,"textLines":1,"bbox":[64,25,110,21]}
+{"kind":"textbox","id":"sh/gvy90je9","slide":10,"text":"LightGBM finds most churners—but the score is a ranking tool, not certainty","textPreview":"LightGBM finds most churners—but the score is a ranking tool, not certainty","textChars":75,"textLines":1,"bbox":[52,58,1176,48]}
+{"kind":"textbox","id":"sh/r2p8nqxs","slide":10,"text":"Results below come from the untouched 15,000-customer test set; threshold-based metrics use the validation-selected cutoff of 0.34.","textPreview":"Results below come from the untouched 15,000-customer test set; threshold-based metrics use the validation-selected cutoff of 0.34.","textChars":131,"textLines":1,"bbox":[52,108,1176,30]}
+{"kind":"shape","id":"sh/2hwfyxob","slide":10,"bbox":[52,154,564,176]}
+{"kind":"textbox","id":"sh/94fu18jq","slide":10,"text":"0.6937","textPreview":"0.6937","textChars":6,"textLines":1,"bbox":[74,170,220,42]}
+{"kind":"textbox","id":"sh/kjm1cfa9","slide":10,"text":"ROC AUC","textPreview":"ROC AUC","textChars":7,"textLines":1,"bbox":[302,175,280,30]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":10,"text":"About 69 of 100 random churner-vs-retained pairs are ordered correctly.","textPreview":"About 69 of 100 random churner-vs-retained pairs are ordered correctly.","textChars":71,"textLines":1,"bbox":[74,228,520,70]}
+{"kind":"shape","id":"sh/25kb6xkf","slide":10,"bbox":[640,154,564,176]}
+{"kind":"textbox","id":"sh/4fu18jqh","slide":10,"text":"55.55%","textPreview":"55.55%","textChars":6,"textLines":1,"bbox":[662,170,220,42]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":10,"text":"Precision","textPreview":"Precision","textChars":9,"textLines":1,"bbox":[890,175,280,30]}
+{"kind":"textbox","id":"sh/m94fu18j","slide":10,"text":"Of 10 customers flagged as churners, about 6 actually churn.","textPreview":"Of 10 customers flagged as churners, about 6 actually churn.","textChars":60,"textLines":1,"bbox":[662,228,520,70]}
+{"kind":"shape","id":"sh/fu18jqh0","slide":10,"bbox":[52,352,564,176]}
+{"kind":"textbox","id":"sh/83itgfml","slide":10,"text":"90.62%","textPreview":"90.62%","textChars":6,"textLines":1,"bbox":[74,368,220,42]}
+{"kind":"textbox","id":"sh/xobm58z2","slide":10,"text":"Recall","textPreview":"Recall","textChars":6,"textLines":1,"bbox":[302,373,280,30]}
+{"kind":"textbox","id":"sh/qxs72x4n","slide":10,"text":"Of 10 customers who truly churn, about 9 are identified.","textPreview":"Of 10 customers who truly churn, about 9 are identified.","textChars":56,"textLines":1,"bbox":[74,426,520,70]}
+{"kind":"shape","id":"sh/fil0rqd4","slide":10,"bbox":[640,352,564,176]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":10,"text":"1.567×","textPreview":"1.567×","textChars":6,"textLines":1,"bbox":[662,368,220,42]}
+{"kind":"textbox","id":"sh/xkf6dcbu","slide":10,"text":"Top-decile lift","textPreview":"Top-decile lift","textChars":15,"textLines":1,"bbox":[890,373,280,30]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":10,"text":"The top 10% contains 1.57× the churn concentration of the average customer.","textPreview":"The top 10% contains 1.57× the churn concentration of the average customer.","textChars":75,"textLines":1,"bbox":[662,426,520,70]}
+{"kind":"shape","id":"sh/8v6psfil","slide":10,"bbox":[52,566,1176,88]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":10,"text":"Additional threshold checks","textPreview":"Additional threshold checks","textChars":27,"textLines":1,"bbox":[72,578,240,22]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":10,"text":"Accuracy 59.42%  •  F1 score 68.88%  •  Average precision 0.6771","textPreview":"Accuracy 59.42%  •  F1 score 68.88%  •  Average precision 0.6771","textChars":64,"textLines":1,"bbox":[72,604,660,30]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":10,"text":"Interpretation: suitable for prioritizing a queue; insufficient for promising individual outcomes or guaranteed savings.","textPreview":"Interpretation: suitable for prioritizing a queue; insufficient for promising individual outcomes or guaranteed savings.","textChars":120,"textLines":1,"bbox":[746,584,450,52]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":10,"text":"Source: Equipment Retention Proposal notebook, Section 9; final_selected_model_test_metrics.csv. Test set n=15,000.","textPreview":"Source: Equipment Retention Proposal notebook, Section 9; final_selected_model_test_metrics.csv. Test set n=15,000.","textChars":115,"textLines":1,"bbox":[54,685,1080,18]}
+{"kind":"textbox","id":"sh/fyxobm58","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1178,685,45,18]}
+{"kind":"notes","id":"nt/29gr2p8n","slide":10,"text":""}
+{"kind":"slide","id":"sl/re1w7mp0","slide":11,"title":"RISK RANKING","textShapes":37}
+{"kind":"shape","id":"sh/d8v6psfi","slide":11,"bbox":[52,24,132,24]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":11,"text":"RISK RANKING","textPreview":"RISK RANKING","textChars":12,"textLines":1,"bbox":[64,25,110,21]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":11,"text":"The highest-risk customers contain far more churners than average","textPreview":"The highest-risk customers contain far more churners than average","textChars":65,"textLines":1,"bbox":[52,58,1176,48]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":11,"text":"The ranking creates a practical starting queue and materially outperforms random outreach.","textPreview":"The ranking creates a practical starting queue and materially outperforms random outreach.","textChars":90,"textLines":1,"bbox":[52,108,1176,30]}
+{"kind":"shape","id":"sh/d4vmtwra","slide":11,"bbox":[52,150,742,474]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":11,"text":"Observed churn by model-risk decile","textPreview":"Observed churn by model-risk decile","textChars":35,"textLines":1,"bbox":[76,168,430,26]}
+{"kind":"textbox","id":"sh/sji5snel","slide":11,"text":"Full-population descriptive profile; Decile 1 = highest predicted risk","textPreview":"Full-population descriptive profile; Decile 1 = highest predicted risk","textChars":70,"textLines":1,"bbox":[76,195,560,22]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":11,"text":"D1","textPreview":"D1","textChars":2,"textLines":1,"bbox":[76,228,34,24]}
+{"kind":"shape","id":"sh/adsji5sn","slide":11,"bbox":[118,233,520,14]}
+{"kind":"shape","id":"sh/lszqtcj6","slide":11,"bbox":[118,233,491.8,14]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":11,"text":"85.12%","textPreview":"85.12%","textChars":6,"textLines":1,"bbox":[650,228,104,24]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":11,"text":"D2","textPreview":"D2","textChars":2,"textLines":1,"bbox":[76,264,34,24]}
+{"kind":"shape","id":"sh/a5gbq1or","slide":11,"bbox":[118,269,520,14]}
+{"kind":"shape","id":"sh/hoza1gvy","slide":11,"bbox":[118,269,428.25,14]}
+{"kind":"textbox","id":"sh/s36hcrmh","slide":11,"text":"74.12%","textPreview":"74.12%","textChars":6,"textLines":1,"bbox":[650,264,104,24]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":11,"text":"D3","textPreview":"D3","textChars":2,"textLines":1,"bbox":[76,300,34,24]}
+{"kind":"shape","id":"sh/xkf6dcbu","slide":11,"bbox":[118,305,520,14]}
+{"kind":"shape","id":"sh/mtwra5gb","slide":11,"bbox":[118,305,385.03,14]}
+{"kind":"textbox","id":"sh/fepkzupw","slide":11,"text":"66.64%","textPreview":"66.64%","textChars":6,"textLines":1,"bbox":[650,300,104,24]}
+{"kind":"textbox","id":"sh/4r65wjud","slide":11,"text":"D4","textPreview":"D4","textChars":2,"textLines":1,"bbox":[76,336,34,24]}
+{"kind":"shape","id":"sh/xc3ylc7u","slide":11,"bbox":[118,341,520,14]}
+{"kind":"shape","id":"sh/mlkjm1cf","slide":11,"bbox":[118,341,342.45,14]}
+{"kind":"textbox","id":"sh/f6dcbulw","slide":11,"text":"59.27%","textPreview":"59.27%","textChars":6,"textLines":1,"bbox":[650,336,104,24]}
+{"kind":"textbox","id":"sh/4fu18jqh","slide":11,"text":"D5","textPreview":"D5","textChars":2,"textLines":1,"bbox":[76,372,34,24]}
+{"kind":"shape","id":"sh/x0nuxc3y","slide":11,"bbox":[118,377,520,14]}
+{"kind":"shape","id":"sh/nuxc3ylc","slide":11,"bbox":[118,377,308.07,14]}
+{"kind":"textbox","id":"sh/y90je9cv","slide":11,"text":"53.32%","textPreview":"53.32%","textChars":6,"textLines":1,"bbox":[650,372,104,24]}
+{"kind":"textbox","id":"sh/5wjudg7a","slide":11,"text":"D6","textPreview":"D6","textChars":2,"textLines":1,"bbox":[76,408,34,24]}
+{"kind":"shape","id":"sh/gbq1oryt","slide":11,"bbox":[118,413,520,14]}
+{"kind":"shape","id":"sh/n29gr2p8","slide":11,"bbox":[118,413,269.88,14]}
+{"kind":"textbox","id":"sh/yhgn29gr","slide":11,"text":"46.71%","textPreview":"46.71%","textChars":6,"textLines":1,"bbox":[650,408,104,24]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":11,"text":"D7","textPreview":"D7","textChars":2,"textLines":1,"bbox":[76,444,34,24]}
+{"kind":"shape","id":"sh/gn29gr2p","slide":11,"bbox":[118,449,520,14]}
+{"kind":"shape","id":"sh/neloj2t8","slide":11,"bbox":[118,449,225.74,14]}
+{"kind":"textbox","id":"sh/ytsvu9kn","slide":11,"text":"39.07%","textPreview":"39.07%","textChars":6,"textLines":1,"bbox":[650,444,104,24]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":11,"text":"D8","textPreview":"D8","textChars":2,"textLines":1,"bbox":[76,480,34,24]}
+{"kind":"shape","id":"sh/jqh0fepk","slide":11,"bbox":[118,485,520,14]}
+{"kind":"shape","id":"sh/8bat47y1","slide":11,"bbox":[118,485,192.75,14]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":11,"text":"33.36%","textPreview":"33.36%","textChars":6,"textLines":1,"bbox":[650,480,104,24]}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":11,"text":"D9","textPreview":"D9","textChars":2,"textLines":1,"bbox":[76,516,34,24]}
+{"kind":"shape","id":"sh/j2t83itg","slide":11,"bbox":[118,521,520,14]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":11,"bbox":[118,521,144.1,14]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":11,"text":"24.94%","textPreview":"24.94%","textChars":6,"textLines":1,"bbox":[650,516,104,24]}
+{"kind":"textbox","id":"sh/ulwval87","slide":11,"text":"D10","textPreview":"D10","textChars":3,"textLines":1,"bbox":[76,552,34,24]}
+{"kind":"shape","id":"sh/j6tovaho","slide":11,"bbox":[118,557,520,14]}
+{"kind":"shape","id":"sh/pwb2hwfy","slide":11,"bbox":[118,557,75.52,14]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":11,"text":"13.07%","textPreview":"13.07%","textChars":6,"textLines":1,"bbox":[650,552,104,24]}
+{"kind":"shape","id":"sh/7qpg3ex0","slide":11,"bbox":[824,150,404,474]}
+{"kind":"shape","id":"sh/i5sneloj","slide":11,"bbox":[848,170,182,24]}
+{"kind":"textbox","id":"sh/p4r65wju","slide":11,"text":"UNTOUCHED TEST SET","textPreview":"UNTOUCHED TEST SET","textChars":18,"textLines":1,"bbox":[858,171,162,21]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":11,"text":"77.67%","textPreview":"77.67%","textChars":6,"textLines":1,"bbox":[848,212,330,44]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":11,"text":"top-decile churn rate","textPreview":"top-decile churn rate","textChars":21,"textLines":1,"bbox":[848,256,330,24]}
+{"kind":"textbox","id":"sh/ed8v6psf","slide":11,"text":"1,500 customers","textPreview":"1,500 customers","textChars":15,"textLines":1,"bbox":[848,308,330,28]}
+{"kind":"textbox","id":"sh/p8nqxs72","slide":11,"text":"≈1,165 observed churners","textPreview":"≈1,165 observed churners","textChars":24,"textLines":1,"bbox":[848,342,330,26]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":11,"text":"Random-equivalent expectation","textPreview":"Random-equivalent expectation","textChars":29,"textLines":1,"bbox":[848,390,330,20]}
+{"kind":"textbox","id":"sh/wval87ed","slide":11,"text":"≈743 churners at the 49.56% base rate","textPreview":"≈743 churners at the 49.56% base rate","textChars":37,"textLines":1,"bbox":[848,412,330,42]}
+{"kind":"shape","id":"sh/pg3ex0nu","slide":11,"bbox":[848,470,330,70]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":11,"text":"+422 churners concentrated","textPreview":"+422 churners concentrated","textChars":26,"textLines":1,"bbox":[862,480,302,24]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":11,"text":"Top-decile lift: 1.567×","textPreview":"Top-decile lift: 1.567×","textChars":23,"textLines":1,"bbox":[862,508,302,20]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":11,"text":"Full-population lift: 1.717× (descriptive only)","textPreview":"Full-population lift: 1.717× (descriptive only)","textChars":47,"textLines":1,"bbox":[848,562,330,28]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":11,"text":"Source: Equipment Retention Proposal notebook, Sections 9 and 11; final_selected_model_test_metrics.csv and model_risk_decile_summary.csv.","textPreview":"Source: Equipment Retention Proposal notebook, Sections 9 and 11; final_selected_model_test_metrics.csv and model_risk_decile_summary.csv.","textChars":138,"textLines":1,"bbox":[54,685,1080,18]}
+{"kind":"textbox","id":"sh/e1w7mp0b","slide":11,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1178,685,45,18]}
+{"kind":"notes","id":"nt/re1w7mp0","slide":11,"text":""}
+{"kind":"slide","id":"sl/4fu18jqh","slide":12,"title":"TARGETING RULE","textShapes":32}
+{"kind":"shape","id":"sh/3m94fu18","slide":12,"bbox":[52,24,132,24]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":12,"text":"TARGETING RULE","textPreview":"TARGETING RULE","textChars":14,"textLines":1,"bbox":[64,25,110,21]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":12,"text":"Three filters turn a model score into two practical action groups","textPreview":"Three filters turn a model score into two practical action groups","textChars":65,"textLines":1,"bbox":[52,58,1176,48]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":12,"text":"Risk sets urgency, equipment sets action fit and revenue sets the financial priority.","textPreview":"Risk sets urgency, equipment sets action fit and revenue sets the financial priority.","textChars":85,"textLines":1,"bbox":[52,108,1176,30]}
+{"kind":"shape","id":"sh/3ylc7u54","slide":12,"bbox":[52,154,360,154]}
+{"kind":"shape","id":"sh/sji5snel","slide":12,"bbox":[70,170,34,24]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":12,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[80,171,14,21]}
+{"kind":"textbox","id":"sh/ap4r65wj","slide":12,"text":"CHURN RISK","textPreview":"CHURN RISK","textChars":10,"textLines":1,"bbox":[118,170,270,24]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":12,"text":"LightGBM deciles","textPreview":"LightGBM deciles","textChars":16,"textLines":1,"bbox":[70,210,324,32]}
+{"kind":"textbox","id":"sh/z61032ls","slide":12,"text":"Who is most likely to leave?","textPreview":"Who is most likely to leave?","textChars":28,"textLines":1,"bbox":[70,248,324,40]}
+{"kind":"shape","id":"sh/al87ed8b","slide":12,"bbox":[418,223,24,14]}
+{"kind":"shape","id":"sh/hcrmhk3q","slide":12,"bbox":[448,154,360,154]}
+{"kind":"shape","id":"sh/orytsvu9","slide":12,"bbox":[466,170,34,24]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":12,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[476,171,14,21]}
+{"kind":"textbox","id":"sh/a9w3m94f","slide":12,"text":"EQUIPMENT RELEVANCE","textPreview":"EQUIPMENT RELEVANCE","textChars":19,"textLines":1,"bbox":[514,170,270,24]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":12,"text":"Age, risk, condition, price","textPreview":"Age, risk, condition, price","textChars":27,"textLines":1,"bbox":[466,210,324,32]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":12,"text":"Where can device support help?","textPreview":"Where can device support help?","textChars":30,"textLines":1,"bbox":[466,248,324,40]}
+{"kind":"shape","id":"sh/zqtcj6to","slide":12,"bbox":[814,223,24,14]}
+{"kind":"shape","id":"sh/65wjudg7","slide":12,"bbox":[844,154,360,154]}
+{"kind":"shape","id":"sh/ed8bat47","slide":12,"bbox":[862,170,34,24]}
+{"kind":"textbox","id":"sh/7u54zido","slide":12,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[872,171,14,21]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":12,"text":"REVENUE VALUE","textPreview":"REVENUE VALUE","textChars":13,"textLines":1,"bbox":[910,170,270,24]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":12,"text":"Monthly revenue tier","textPreview":"Monthly revenue tier","textChars":20,"textLines":1,"bbox":[862,210,324,32]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":12,"text":"Where does retention matter financially?","textPreview":"Where does retention matter financially?","textChars":40,"textLines":1,"bbox":[862,248,324,40]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":12,"text":"The exact notebook rules","textPreview":"The exact notebook rules","textChars":24,"textLines":1,"bbox":[52,340,500,30]}
+{"kind":"shape","id":"sh/wra5gbq1","slide":12,"bbox":[52,380,570,204]}
+{"kind":"shape","id":"sh/lc7u54zi","slide":12,"bbox":[72,398,196,24]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":12,"text":"TIER 1 • SUPPORT FIRST","textPreview":"TIER 1 • SUPPORT FIRST","textChars":22,"textLines":1,"bbox":[82,399,176,21]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":12,"text":"Model deciles 1–2","textPreview":"Model deciles 1–2","textChars":17,"textLines":1,"bbox":[72,438,510,28]}
+{"kind":"textbox","id":"sh/tgfmlkjm","slide":12,"text":"+ medium/high equipment risk","textPreview":"+ medium/high equipment risk","textChars":28,"textLines":1,"bbox":[72,470,510,28]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":12,"text":"+ medium/high revenue","textPreview":"+ medium/high revenue","textChars":21,"textLines":1,"bbox":[72,502,510,28]}
+{"kind":"textbox","id":"sh/bat47y1k","slide":12,"text":"= 2,252 customers","textPreview":"= 2,252 customers","textChars":17,"textLines":1,"bbox":[72,544,510,28]}
+{"kind":"shape","id":"sh/mp0bi9s3","slide":12,"bbox":[658,380,570,204]}
+{"kind":"shape","id":"sh/tsvu9kni","slide":12,"bbox":[678,398,210,24]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":12,"text":"TIER 1A • RENEWAL TEST","textPreview":"TIER 1A • RENEWAL TEST","textChars":22,"textLines":1,"bbox":[688,399,190,21]}
+{"kind":"textbox","id":"sh/bm58z25k","slide":12,"text":"Model decile 1","textPreview":"Model decile 1","textChars":14,"textLines":1,"bbox":[678,438,510,28]}
+{"kind":"textbox","id":"sh/m1cfa9w3","slide":12,"text":"+ medium/high equipment risk","textPreview":"+ medium/high equipment risk","textChars":28,"textLines":1,"bbox":[678,470,510,28]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":12,"text":"+ high revenue","textPreview":"+ high revenue","textChars":14,"textLines":1,"bbox":[678,502,510,28]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":12,"text":"= 388 customers","textPreview":"= 388 customers","textChars":15,"textLines":1,"bbox":[678,544,510,28]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":12,"bbox":[52,606,1176,50]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":12,"text":"Customers outside the rules remain in monitoring or standard retention handling; they are not automatically ignored.","textPreview":"Customers outside the rules remain in monitoring or standard retention handling; they are not automatically ignored.","textChars":116,"textLines":1,"bbox":[72,614,1136,32]}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":12,"text":"Source: Equipment Retention Proposal notebook, Section 11; retention_target_tier_rules.csv and selective_equipment_subgroup_summary.csv.","textPreview":"Source: Equipment Retention Proposal notebook, Section 11; retention_target_tier_rules.csv and selective_equipment_subgroup_summary.csv.","textChars":136,"textLines":1,"bbox":[54,685,1080,18]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":12,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1178,685,45,18]}
+{"kind":"textbox","id":"sh/8bat47y1","slide":12,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[70,170,34,24]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":12,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[466,170,34,24]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":12,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[862,170,34,24]}
+{"kind":"notes","id":"nt/4fu18jqh","slide":12,"text":""}
+{"kind":"slide","id":"sl/lwval87e","slide":13,"title":"PILOT AUDIENCES","textShapes":38}
+{"kind":"shape","id":"sh/ed8bat47","slide":13,"bbox":[52,24,132,24]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":13,"text":"PILOT AUDIENCES","textPreview":"PILOT AUDIENCES","textChars":15,"textLines":1,"bbox":[64,25,110,21]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":13,"text":"The first pilot concentrates risk and revenue in 2,252 customers","textPreview":"The first pilot concentrates risk and revenue in 2,252 customers","textChars":64,"textLines":1,"bbox":[52,58,1176,48]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":13,"text":"Tier 1 receives low-cost support; Tier 1A is the stricter subgroup for a selective renewal test.","textPreview":"Tier 1 receives low-cost support; Tier 1A is the stricter subgroup for a selective renewal test.","textChars":96,"textLines":1,"bbox":[52,108,1176,30]}
+{"kind":"shape","id":"sh/eloj2t83","slide":13,"bbox":[52,154,570,456]}
+{"kind":"shape","id":"sh/lc7u54zi","slide":13,"bbox":[76,172,268,24]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":13,"text":"TIER 1 • LOW-COST DEVICE SUPPORT","textPreview":"TIER 1 • LOW-COST DEVICE SUPPORT","textChars":32,"textLines":1,"bbox":[86,173,248,21]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":13,"text":"2,252","textPreview":"2,252","textChars":5,"textLines":1,"bbox":[76,214,220,46]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":13,"text":"customers","textPreview":"customers","textChars":9,"textLines":1,"bbox":[250,224,180,28]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":13,"text":"Observed churn","textPreview":"Observed churn","textChars":14,"textLines":1,"bbox":[76,282,300,26]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":13,"text":"77.58%","textPreview":"77.58%","textChars":6,"textLines":1,"bbox":[390,282,190,26]}
+{"kind":"textbox","id":"sh/qd4vmtwr","slide":13,"text":"Expected / observed churners","textPreview":"Expected / observed churners","textChars":28,"textLines":1,"bbox":[76,325,300,26]}
+{"kind":"textbox","id":"sh/fyxobm58","slide":13,"text":"1,747","textPreview":"1,747","textChars":5,"textLines":1,"bbox":[390,325,190,26]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":13,"text":"Average model risk","textPreview":"Average model risk","textChars":18,"textLines":1,"bbox":[76,368,300,26]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":13,"text":"71.23%","textPreview":"71.23%","textChars":6,"textLines":1,"bbox":[390,368,190,26]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":13,"text":"Average monthly revenue","textPreview":"Average monthly revenue","textChars":23,"textLines":1,"bbox":[76,411,300,26]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":13,"text":"$62.10","textPreview":"$62.10","textChars":6,"textLines":1,"bbox":[390,411,190,26]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":13,"text":"6-month revenue-at-risk","textPreview":"6-month revenue-at-risk","textChars":23,"textLines":1,"bbox":[76,454,300,26]}
+{"kind":"textbox","id":"sh/1gvy90je","slide":13,"text":"$650.95K","textPreview":"$650.95K","textChars":8,"textLines":1,"bbox":[390,454,190,26]}
+{"kind":"textbox","id":"sh/loj2t83i","slide":13,"text":"12-month revenue-at-risk","textPreview":"12-month revenue-at-risk","textChars":24,"textLines":1,"bbox":[76,497,300,26]}
+{"kind":"textbox","id":"sh/w3m94fu1","slide":13,"text":"$1.30M","textPreview":"$1.30M","textChars":6,"textLines":1,"bbox":[390,497,190,26]}
+{"kind":"shape","id":"sh/3itgfmlk","slide":13,"bbox":[76,546,522,46]}
+{"kind":"textbox","id":"sh/ex0nuxc3","slide":13,"text":"Action: diagnostics, device health check and proactive support","textPreview":"Action: diagnostics, device health check and proactive support","textChars":62,"textLines":1,"bbox":[90,553,494,30]}
+{"kind":"shape","id":"sh/lwval87e","slide":13,"bbox":[658,154,570,456]}
+{"kind":"shape","id":"sh/wb2hwfyx","slide":13,"bbox":[682,172,274,24]}
+{"kind":"textbox","id":"sh/3q5o7qpg","slide":13,"text":"TIER 1A • SELECTIVE RENEWAL TEST","textPreview":"TIER 1A • SELECTIVE RENEWAL TEST","textChars":32,"textLines":1,"bbox":[692,173,254,21]}
+{"kind":"textbox","id":"sh/e9cvixcz","slide":13,"text":"388","textPreview":"388","textChars":3,"textLines":1,"bbox":[682,214,160,46]}
+{"kind":"textbox","id":"sh/l87ed8ba","slide":13,"text":"customers","textPreview":"customers","textChars":9,"textLines":1,"bbox":[796,224,180,28]}
+{"kind":"textbox","id":"sh/sneloj2t","slide":13,"text":"Observed churn","textPreview":"Observed churn","textChars":14,"textLines":1,"bbox":[682,282,300,26]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":13,"text":"82.73%","textPreview":"82.73%","textChars":6,"textLines":1,"bbox":[996,282,190,26]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":13,"text":"Expected / observed churners","textPreview":"Expected / observed churners","textChars":28,"textLines":1,"bbox":[682,325,300,26]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":13,"text":"321","textPreview":"321","textChars":3,"textLines":1,"bbox":[996,325,190,26]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":13,"text":"Average model risk","textPreview":"Average model risk","textChars":18,"textLines":1,"bbox":[682,368,300,26]}
+{"kind":"textbox","id":"sh/6tovahoz","slide":13,"text":"75.32%","textPreview":"75.32%","textChars":6,"textLines":1,"bbox":[996,368,190,26]}
+{"kind":"textbox","id":"sh/vahoza1g","slide":13,"text":"Average monthly revenue","textPreview":"Average monthly revenue","textChars":23,"textLines":1,"bbox":[682,411,300,26]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":13,"text":"$86.63","textPreview":"$86.63","textChars":6,"textLines":1,"bbox":[996,411,190,26]}
+{"kind":"textbox","id":"sh/dg7adsji","slide":13,"text":"6-month revenue-at-risk","textPreview":"6-month revenue-at-risk","textChars":23,"textLines":1,"bbox":[682,454,300,26]}
+{"kind":"textbox","id":"sh/61032lsz","slide":13,"text":"$166.84K","textPreview":"$166.84K","textChars":8,"textLines":1,"bbox":[996,454,190,26]}
+{"kind":"textbox","id":"sh/vmtwra5g","slide":13,"text":"12-month revenue-at-risk","textPreview":"12-month revenue-at-risk","textChars":24,"textLines":1,"bbox":[682,497,300,26]}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":13,"text":"$333.68K","textPreview":"$333.68K","textChars":8,"textLines":1,"bbox":[996,497,190,26]}
+{"kind":"shape","id":"sh/6xkf6dcb","slide":13,"bbox":[682,546,522,46]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":13,"text":"Action: renewal only after qualification or response","textPreview":"Action: renewal only after qualification or response","textChars":52,"textLines":1,"bbox":[696,553,494,30]}
+{"kind":"shape","id":"sh/oza1gvy9","slide":13,"bbox":[52,626,1176,32]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":13,"text":"Tier 1A is nested inside Tier 1; it is not an additional blanket-renewal audience.","textPreview":"Tier 1A is nested inside Tier 1; it is not an additional blanket-renewal audience.","textChars":82,"textLines":1,"bbox":[70,629,1140,24]}
+{"kind":"textbox","id":"sh/65wjudg7","slide":13,"text":"Source: Equipment Retention Proposal notebook, Section 11; retention_target_tier_summary.csv and selective_equipment_subgroup_summary.csv.","textPreview":"Source: Equipment Retention Proposal notebook, Section 11; retention_target_tier_summary.csv and selective_equipment_subgroup_summary.csv.","textChars":138,"textLines":1,"bbox":[54,685,1080,18]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":13,"text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[1178,685,45,18]}
+{"kind":"notes","id":"nt/lwval87e","slide":13,"text":""}
+{"kind":"slide","id":"sl/25kb6xkf","slide":14,"title":"BUSINESS CASE","textShapes":55}
+{"kind":"shape","id":"sh/val87ed8","slide":14,"bbox":[52,24,132,24]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":14,"text":"BUSINESS CASE","textPreview":"BUSINESS CASE","textChars":13,"textLines":1,"bbox":[64,25,110,21]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":14,"text":"Support first; test renewal selectively; scale only after control results","textPreview":"Support first; test renewal selectively; scale only after control results","textChars":73,"textLines":1,"bbox":[52,58,1176,48]}
+{"kind":"textbox","id":"sh/2x4nap4r","slide":14,"text":"The financial hurdle—not model excitement—determines which action should move forward.","textPreview":"The financial hurdle—not model excitement—determines which action should move forward.","textChars":86,"textLines":1,"bbox":[52,108,1176,30]}
+{"kind":"shape","id":"sh/vixczed8","slide":14,"bbox":[52,150,560,300]}
+{"kind":"shape","id":"sh/k3q5o7qp","slide":14,"bbox":[74,168,188,24]}
+{"kind":"textbox","id":"sh/donyd0z6","slide":14,"text":"TIER 1 • $10 SUPPORT","textPreview":"TIER 1 • $10 SUPPORT","textChars":20,"textLines":1,"bbox":[84,169,168,21]}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":14,"text":"Campaign cost","textPreview":"Campaign cost","textChars":13,"textLines":1,"bbox":[74,208,260,22]}
+{"kind":"textbox","id":"sh/vu9knih4","slide":14,"text":"$22.52K","textPreview":"$22.52K","textChars":7,"textLines":1,"bbox":[74,230,240,36]}
+{"kind":"shape","id":"sh/3ylc7u54","slide":14,"bbox":[74,286,150,30]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":14,"text":"SAVE RATE","textPreview":"SAVE RATE","textChars":9,"textLines":1,"bbox":[84,289,130,24]}
+{"kind":"shape","id":"sh/h4byhgn2","slide":14,"bbox":[224,286,150,30]}
+{"kind":"textbox","id":"sh/sji5snel","slide":14,"text":"GROSS RECOVERY","textPreview":"GROSS RECOVERY","textChars":14,"textLines":1,"bbox":[234,289,130,24]}
+{"kind":"shape","id":"sh/3m94fu18","slide":14,"bbox":[374,286,190,30]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":14,"text":"NET IMPACT","textPreview":"NET IMPACT","textChars":10,"textLines":1,"bbox":[384,289,170,24]}
+{"kind":"shape","id":"sh/lszqtcj6","slide":14,"bbox":[74,316,150,34]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":14,"text":"2%","textPreview":"2%","textChars":2,"textLines":1,"bbox":[84,319,130,28]}
+{"kind":"shape","id":"sh/zidonyd0","slide":14,"bbox":[224,316,150,34]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":14,"text":"$13.02K","textPreview":"$13.02K","textChars":7,"textLines":1,"bbox":[234,319,130,28]}
+{"kind":"shape","id":"sh/ylc7u54z","slide":14,"bbox":[374,316,190,34]}
+{"kind":"textbox","id":"sh/r65wjudg","slide":14,"text":"–$9.50K","textPreview":"–$9.50K","textChars":7,"textLines":1,"bbox":[384,319,170,28]}
+{"kind":"shape","id":"sh/gr2p8nqx","slide":14,"bbox":[74,350,150,34]}
+{"kind":"textbox","id":"sh/9cvixcze","slide":14,"text":"5%","textPreview":"5%","textChars":2,"textLines":1,"bbox":[84,353,130,28]}
+{"kind":"shape","id":"sh/yxobm58z","slide":14,"bbox":[224,350,150,34]}
+{"kind":"textbox","id":"sh/nih4byhg","slide":14,"text":"$32.55K","textPreview":"$32.55K","textChars":7,"textLines":1,"bbox":[234,353,130,28]}
+{"kind":"shape","id":"sh/g3ex0nux","slide":14,"bbox":[374,350,190,34]}
+{"kind":"textbox","id":"sh/5o7qpg3e","slide":14,"text":"+$10.03K","textPreview":"+$10.03K","textChars":8,"textLines":1,"bbox":[384,353,170,28]}
+{"kind":"shape","id":"sh/y1kre1w7","slide":14,"bbox":[74,384,150,34]}
+{"kind":"textbox","id":"sh/rmhk3q5o","slide":14,"text":"10%","textPreview":"10%","textChars":3,"textLines":1,"bbox":[84,387,130,28]}
+{"kind":"shape","id":"sh/dsji5sne","slide":14,"bbox":[224,384,150,34]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":14,"text":"$65.10K","textPreview":"$65.10K","textChars":7,"textLines":1,"bbox":[234,387,130,28]}
+{"kind":"shape","id":"sh/vmtwra5g","slide":14,"bbox":[374,384,190,34]}
+{"kind":"textbox","id":"sh/61032lsz","slide":14,"text":"+$42.58K","textPreview":"+$42.58K","textChars":8,"textLines":1,"bbox":[384,387,170,28]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":14,"text":"Break-even: about 3.5% • roughly 61 retained customers","textPreview":"Break-even: about 3.5% • roughly 61 retained customers","textChars":54,"textLines":1,"bbox":[74,420,500,24]}
+{"kind":"shape","id":"sh/oj2t83it","slide":14,"bbox":[640,150,588,300]}
+{"kind":"shape","id":"sh/vy90je9c","slide":14,"bbox":[662,168,202,24]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":14,"text":"TIER 1A • $75 RENEWAL","textPreview":"TIER 1A • $75 RENEWAL","textChars":21,"textLines":1,"bbox":[672,169,182,21]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":14,"text":"Test cost","textPreview":"Test cost","textChars":9,"textLines":1,"bbox":[662,208,260,22]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":14,"text":"$29.10K","textPreview":"$29.10K","textChars":7,"textLines":1,"bbox":[662,230,240,36]}
+{"kind":"shape","id":"sh/szqtcj6t","slide":14,"bbox":[662,286,150,30]}
+{"kind":"textbox","id":"sh/lkjm1cfa","slide":14,"text":"SAVE RATE","textPreview":"SAVE RATE","textChars":9,"textLines":1,"bbox":[672,289,130,24]}
+{"kind":"shape","id":"sh/at47y1kr","slide":14,"bbox":[812,286,170,30]}
+{"kind":"textbox","id":"sh/3ex0nuxc","slide":14,"text":"GROSS RECOVERY","textPreview":"GROSS RECOVERY","textChars":14,"textLines":1,"bbox":[822,289,150,24]}
+{"kind":"shape","id":"sh/sneloj2t","slide":14,"bbox":[982,286,198,30]}
+{"kind":"textbox","id":"sh/l87ed8ba","slide":14,"text":"NET IMPACT","textPreview":"NET IMPACT","textChars":10,"textLines":1,"bbox":[992,289,178,24]}
+{"kind":"shape","id":"sh/ahoza1gv","slide":14,"bbox":[662,316,150,34]}
+{"kind":"textbox","id":"sh/32lszqtc","slide":14,"text":"5%","textPreview":"5%","textChars":2,"textLines":1,"bbox":[672,319,130,28]}
+{"kind":"shape","id":"sh/wb2hwfyx","slide":14,"bbox":[812,316,170,34]}
+{"kind":"textbox","id":"sh/lwval87e","slide":14,"text":"$8.34K","textPreview":"$8.34K","textChars":6,"textLines":1,"bbox":[822,319,150,28]}
+{"kind":"shape","id":"sh/bq1oryts","slide":14,"bbox":[982,316,198,34]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":14,"text":"–$20.76K","textPreview":"–$20.76K","textChars":8,"textLines":1,"bbox":[992,319,178,28]}
+{"kind":"shape","id":"sh/twra5gbq","slide":14,"bbox":[662,350,150,34]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":14,"text":"10%","textPreview":"10%","textChars":3,"textLines":1,"bbox":[672,353,130,28]}
+{"kind":"shape","id":"sh/b2hwfyxo","slide":14,"bbox":[812,350,170,34]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":14,"text":"$16.68K","textPreview":"$16.68K","textChars":7,"textLines":1,"bbox":[822,353,150,28]}
+{"kind":"shape","id":"sh/t83itgfm","slide":14,"bbox":[982,350,198,34]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":14,"text":"–$12.42K","textPreview":"–$12.42K","textChars":8,"textLines":1,"bbox":[992,353,178,28]}
+{"kind":"shape","id":"sh/bat47y1k","slide":14,"bbox":[662,384,150,34]}
+{"kind":"textbox","id":"sh/mp0bi9s3","slide":14,"text":"17.44%","textPreview":"17.44%","textChars":6,"textLines":1,"bbox":[672,387,130,28]}
+{"kind":"shape","id":"sh/uxc3ylc7","slide":14,"bbox":[812,384,170,34]}
+{"kind":"textbox","id":"sh/ji5snelo","slide":14,"text":"$29.10K","textPreview":"$29.10K","textChars":7,"textLines":1,"bbox":[822,387,150,28]}
+{"kind":"shape","id":"sh/c3ylc7u5","slide":14,"bbox":[982,384,198,34]}
+{"kind":"textbox","id":"sh/1kre1w7m","slide":14,"text":"Break-even","textPreview":"Break-even","textChars":10,"textLines":1,"bbox":[992,387,178,28]}
+{"kind":"textbox","id":"sh/ulwval87","slide":14,"text":"Higher cost means renewal must remain selective and qualified.","textPreview":"Higher cost means renewal must remain selective and qualified.","textChars":62,"textLines":1,"bbox":[662,420,518,24]}
+{"kind":"textbox","id":"sh/j6tovaho","slide":14,"text":"Controlled PoC design","textPreview":"Controlled PoC design","textChars":21,"textLines":1,"bbox":[52,476,400,28]}
+{"kind":"shape","id":"sh/crmhk3q5","slide":14,"bbox":[52,516,276,104]}
+{"kind":"shape","id":"sh/1cfa9w3m","slide":14,"bbox":[66,530,30,24]}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":14,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[76,531,10,21]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":14,"text":"Refresh + score","textPreview":"Refresh + score","textChars":15,"textLines":1,"bbox":[106,526,204,25]}
+{"kind":"textbox","id":"sh/pkzupwb2","slide":14,"text":"Latest usage, revenue and device fields","textPreview":"Latest usage, revenue and device fields","textChars":39,"textLines":1,"bbox":[66,560,244,43]}
+{"kind":"shape","id":"sh/0z61032l","slide":14,"bbox":[346,516,276,104]}
+{"kind":"shape","id":"sh/7ed8bat4","slide":14,"bbox":[360,530,30,24]}
+{"kind":"textbox","id":"sh/itgfmlkj","slide":14,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[370,531,10,21]}
+{"kind":"textbox","id":"sh/p8nqxs72","slide":14,"text":"Randomize","textPreview":"Randomize","textChars":9,"textLines":1,"bbox":[400,526,204,25]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":14,"text":"Treatment and holdout inside eligible groups","textPreview":"Treatment and holdout inside eligible groups","textChars":44,"textLines":1,"bbox":[360,560,244,43]}
+{"kind":"shape","id":"sh/72x4nap4","slide":14,"bbox":[640,516,276,104]}
+{"kind":"shape","id":"sh/ih4byhgn","slide":14,"bbox":[654,530,30,24]}
+{"kind":"textbox","id":"sh/p4r65wju","slide":14,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[664,531,10,21]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":14,"text":"Run 3–6 months","textPreview":"Run 3–6 months","textChars":14,"textLines":1,"bbox":[694,526,204,25]}
+{"kind":"textbox","id":"sh/4r65wjud","slide":14,"text":"Support broadly; renew selectively","textPreview":"Support broadly; renew selectively","textChars":34,"textLines":1,"bbox":[654,560,244,43]}
+{"kind":"shape","id":"sh/xc3ylc7u","slide":14,"bbox":[934,516,276,104]}
+{"kind":"shape","id":"sh/mlkjm1cf","slide":14,"bbox":[948,530,30,24]}
+{"kind":"textbox","id":"sh/f6dcbulw","slide":14,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[958,531,10,21]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":14,"text":"Measure","textPreview":"Measure","textChars":7,"textLines":1,"bbox":[988,526,204,25]}
+{"kind":"textbox","id":"sh/xkf6dcbu","slide":14,"text":"Churn vs control, revenue retained and net impact","textPreview":"Churn vs control, revenue retained and net impact","textChars":49,"textLines":1,"bbox":[948,560,244,43]}
+{"kind":"shape","id":"sh/mtwra5gb","slide":14,"bbox":[52,634,1176,28]}
+{"kind":"textbox","id":"sh/fepkzupw","slide":14,"text":"Decision ask: approve the first pilot audience and randomized holdout; scale only if churn reduction and net impact are positive.","textPreview":"Decision ask: approve the first pilot audience and randomized holdout; scale only if churn reduction and net impact are positive.","textChars":129,"textLines":1,"bbox":[70,635,1140,24]}
+{"kind":"textbox","id":"sh/83itgfml","slide":14,"text":"Source: Equipment Retention Proposal notebook, Sections 11–13; tier1_action_sensitivity_table.csv, selective_equipment_subgroup_summary.csv and pilot_design_table.csv.","textPreview":"Source: Equipment Retention Proposal notebook, Sections 11–13; tier1_action_sensitivity_table.csv, selective_equipment_subgroup_summary.c...","textChars":167,"textLines":1,"bbox":[54,685,1080,18]}
+{"kind":"textbox","id":"sh/xobm58z2","slide":14,"text":"14","textPreview":"14","textChars":2,"textLines":1,"bbox":[1178,685,45,18]}
+{"kind":"textbox","id":"sh/judg7ads","slide":14,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[66,530,30,24]}
+{"kind":"textbox","id":"sh/u9knih4b","slide":14,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[360,530,30,24]}
+{"kind":"textbox","id":"sh/1032lszq","slide":14,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[654,530,30,24]}
+{"kind":"textbox","id":"sh/cfa9w3m9","slide":14,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[948,530,30,24]}
+{"kind":"notes","id":"nt/25kb6xkf","slide":14,"text":""}
+{"kind":"slide","id":"sl/7y1kre1w","slide":15,"title":"REFERENCES","textShapes":30}
+{"kind":"shape","id":"sh/90je9cvi","slide":15,"bbox":[52,28,38,4]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":15,"text":"REFERENCES","textPreview":"REFERENCES","textChars":10,"textLines":1,"bbox":[100,19,320,26]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":15,"text":"Sources used in the proposal","textPreview":"Sources used in the proposal","textChars":28,"textLines":1,"bbox":[52,58,1176,54]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":15,"text":"[1] Company A customer dataset","textPreview":"[1] Company A customer dataset","textChars":30,"textLines":1,"bbox":[52,136,560,24]}
+{"kind":"textbox","id":"sh/9s36hcrm","slide":15,"text":"Company A customer and record datasets — internal project files","textPreview":"Company A customer and record datasets — internal project files","textChars":63,"textLines":1,"bbox":[52,164,560,34]}
+{"kind":"shape","id":"sh/y1kre1w7","slide":15,"bbox":[52,224,560,1]}
+{"kind":"textbox","id":"sh/rmhk3q5o","slide":15,"text":"[2] Equipment Retention Proposal notebook","textPreview":"[2] Equipment Retention Proposal notebook","textChars":41,"textLines":1,"bbox":[52,234,560,24]}
+{"kind":"textbox","id":"sh/g3ex0nux","slide":15,"text":"equipment_retention_proposal.ipynb and saved analysis outputs","textPreview":"equipment_retention_proposal.ipynb and saved analysis outputs","textChars":61,"textLines":1,"bbox":[52,262,560,34]}
+{"kind":"shape","id":"sh/5o7qpg3e","slide":15,"bbox":[52,322,560,1]}
+{"kind":"textbox","id":"sh/5gbq1ory","slide":15,"text":"[3] Final Assignment README","textPreview":"[3] Final Assignment README","textChars":27,"textLines":1,"bbox":[52,332,560,24]}
+{"kind":"textbox","id":"sh/cvixczed","slide":15,"text":"README.docx — presentation and citation requirements","textPreview":"README.docx — presentation and citation requirements","textChars":52,"textLines":1,"bbox":[52,360,560,34]}
+{"kind":"shape","id":"sh/nap4r65w","slide":15,"bbox":[52,420,560,1]}
+{"kind":"textbox","id":"sh/upwb2hwf","slide":15,"text":"[4] El País / GSMA (2026)","textPreview":"[4] El País / GSMA (2026)","textChars":25,"textLines":1,"bbox":[52,430,560,24]}
+{"kind":"textbox","id":"sh/54zidony","slide":15,"text":"“La industria del móvil aporta el 6,4% del PIB mundial”","textPreview":"“La industria del móvil aporta el 6,4% del PIB mundial”","textChars":55,"textLines":1,"bbox":[52,458,560,34]}
+{"kind":"textbox","id":"sh/cj6tovah","slide":15,"text":"elpais.com  ↗","textPreview":"elpais.com  ↗","textChars":13,"textLines":1,"bbox":[52,494,560,22]}
+{"kind":"shape","id":"sh/nyd0z610","slide":15,"bbox":[52,518,560,1]}
+{"kind":"textbox","id":"sh/udg7adsj","slide":15,"text":"[5] Deloitte / Wall Street Journal (2024)","textPreview":"[5] Deloitte / Wall Street Journal (2024)","textChars":41,"textLines":1,"bbox":[52,528,560,24]}
+{"kind":"textbox","id":"sh/1032lszq","slide":15,"text":"How Generative AI in the Contact Center Can Improve CX","textPreview":"How Generative AI in the Contact Center Can Improve CX","textChars":54,"textLines":1,"bbox":[52,556,560,34]}
+{"kind":"textbox","id":"sh/cfa9w3m9","slide":15,"text":"deloitte.wsj.com  ↗","textPreview":"deloitte.wsj.com  ↗","textChars":19,"textLines":1,"bbox":[52,592,560,22]}
+{"kind":"shape","id":"sh/obm58z25","slide":15,"bbox":[52,616,560,1]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":15,"text":"[6] Axios (2024)","textPreview":"[6] Axios (2024)","textChars":16,"textLines":1,"bbox":[656,136,560,24]}
+{"kind":"textbox","id":"sh/65wjudg7","slide":15,"text":"T-Mobile partners with OpenAI for customer service revamp","textPreview":"T-Mobile partners with OpenAI for customer service revamp","textChars":57,"textLines":1,"bbox":[656,164,560,34]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":15,"text":"www.axios.com  ↗","textPreview":"www.axios.com  ↗","textChars":16,"textLines":1,"bbox":[656,200,560,22]}
+{"kind":"shape","id":"sh/oza1gvy9","slide":15,"bbox":[656,224,560,1]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":15,"text":"[7] Gómez-Vargas, Maldonado & Vairetti (2023)","textPreview":"[7] Gómez-Vargas, Maldonado & Vairetti (2023)","textChars":45,"textLines":1,"bbox":[656,234,560,24]}
+{"kind":"textbox","id":"sh/6xkf6dcb","slide":15,"text":"A predict-and-optimize approach to profit-driven churn prevention","textPreview":"A predict-and-optimize approach to profit-driven churn prevention","textChars":65,"textLines":1,"bbox":[656,262,560,34]}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":15,"text":"arxiv.org  ↗","textPreview":"arxiv.org  ↗","textChars":12,"textLines":1,"bbox":[656,298,560,22]}
+{"kind":"shape","id":"sh/orytsvu9","slide":15,"bbox":[656,322,560,1]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":15,"text":"[8] Manzoor et al. (2025)","textPreview":"[8] Manzoor et al. (2025)","textChars":25,"textLines":1,"bbox":[656,332,560,24]}
+{"kind":"textbox","id":"sh/72x4nap4","slide":15,"text":"e-Profits: business-aligned evaluation for churn prediction","textPreview":"e-Profits: business-aligned evaluation for churn prediction","textChars":59,"textLines":1,"bbox":[656,360,560,34]}
+{"kind":"textbox","id":"sh/ih4byhgn","slide":15,"text":"arxiv.org  ↗","textPreview":"arxiv.org  ↗","textChars":12,"textLines":1,"bbox":[656,396,560,22]}
+{"kind":"shape","id":"sh/p8nqxs72","slide":15,"bbox":[656,420,560,1]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":15,"text":"[9] Rudd, Huo & Xu (2023)","textPreview":"[9] Rudd, Huo & Xu (2023)","textChars":25,"textLines":1,"bbox":[656,430,560,24]}
+{"kind":"textbox","id":"sh/7ed8bat4","slide":15,"text":"Causal Analysis of Customer Churn Using Deep Learning","textPreview":"Causal Analysis of Customer Churn Using Deep Learning","textChars":53,"textLines":1,"bbox":[656,458,560,34]}
+{"kind":"textbox","id":"sh/itgfmlkj","slide":15,"text":"arxiv.org  ↗","textPreview":"arxiv.org  ↗","textChars":12,"textLines":1,"bbox":[656,494,560,22]}
+{"kind":"shape","id":"sh/pkzupwb2","slide":15,"bbox":[656,518,560,1]}
+{"kind":"textbox","id":"sh/0z61032l","slide":15,"text":"External links are embedded in the source domains above.","textPreview":"External links are embedded in the source domains above.","textChars":56,"textLines":1,"bbox":[656,550,520,24]}
+{"kind":"shape","id":"sh/7qpg3ex0","slide":15,"bbox":[656,590,520,54]}
+{"kind":"textbox","id":"sh/i5sneloj","slide":15,"text":"Submission reminder: add the required generative-AI chat-history URL in the assignment reference field.","textPreview":"Submission reminder: add the required generative-AI chat-history URL in the assignment reference field.","textChars":103,"textLines":1,"bbox":[674,598,486,36]}
+{"kind":"shape","id":"sh/ahoza1gv","slide":15,"bbox":[52,678,1176,1]}
+{"kind":"textbox","id":"sh/32lszqtc","slide":15,"text":"Reference list matches the market evidence used on Slide 3; notebook and dataset sources are identified on each analysis slide.","textPreview":"Reference list matches the market evidence used on Slide 3; notebook and dataset sources are identified on each analysis slide.","textChars":127,"textLines":1,"bbox":[54,681,1090,22]}
+{"kind":"textbox","id":"sh/sneloj2t","slide":15,"text":"15","textPreview":"15","textChars":2,"textLines":1,"bbox":[1174,681,52,22]}
+{"kind":"notes","id":"nt/7y1kre1w","slide":15,"text":""}

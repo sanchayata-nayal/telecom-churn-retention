@@ -1,0 +1,30 @@
+{
+  "recommended_slide4_without_approach_number": {
+    "metric": "churn_adjusted_annual_revenue_at_risk_all_customers",
+    "raw_value": 34798791.94754292,
+    "display": "$34.80M revenue units",
+    "horizon_months": 12,
+    "interpretation": "Broad-base churn-adjusted annual revenue-at-risk estimate; not a guaranteed loss."
+  },
+  "recommended_slide4_with_poc_number": {
+    "metric": "tier1_12m_revenue_at_risk",
+    "raw_value": 1301904.871132513,
+    "display": "$1.30M revenue units",
+    "horizon_months": 12,
+    "tier1_customers": 2252,
+    "supporting_6m_revenue_at_risk": 650952.4355662565,
+    "supporting_6m_5pct_gross_recovery": 32547.621778312827,
+    "interpretation": "Focused addressable exposure for the Tier 1 PoC; recovery depends on actual pilot save rate and costs."
+  },
+  "recommended_wording_for_slide4": "The full observed base has an estimated $34.80M revenue units of churn-adjusted 12-month revenue at risk. The PoC narrows the first action to 2,252 Tier 1 customers, representing about $1.30M revenue units over 12 months ($650.95K revenue units over 6 months). A 5% save scenario equals about $32.55K revenue units of gross 6-month recovery before intervention costs.",
+  "warning_about_not_comparing_full_base_loss_to_small_pilot_recovery_directly": "Do not present the broad-base annual at-risk estimate and the Tier 1 gross recovery scenario as direct before/after values. They use different populations and represent different concepts: at-risk exposure versus scenario recovery.",
+  "calculation_notes": {
+    "revenue_column": "rev_Mean",
+    "negative_revenue_treatment": "Clipped to zero for exposure calculations.",
+    "missing_revenue_treatment": "Excluded from averages and ignored in sums.",
+    "missing_revenue_rows_full_base": 357,
+    "negative_revenue_rows_full_base": 5,
+    "currency_note": "Dollar notation is used for slide readability, but the dataset only confirms revenue units.",
+    "gross_recovery_note": "Gross recovery is a scenario estimate before intervention costs and is not guaranteed."
+  }
+}
