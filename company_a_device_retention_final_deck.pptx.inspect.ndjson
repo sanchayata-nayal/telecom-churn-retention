@@ -1,37 +1,34 @@
 {"kind":"deck","id":"pr/avhqf0","name":"Deck"}
 {"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"","type":"master"}
 {"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"DEFAULT"}
-{"kind":"slide","id":"sl/2x4nap4r","slide":1,"title":"COMPANY A  /  PROOF OF CONCEPT","textShapes":19}
-{"kind":"shape","id":"sh/nap4r65w","slide":1,"bbox":[0,0,1280,7]}
-{"kind":"textbox","id":"sh/cvixczed","slide":1,"text":"COMPANY A  /  PROOF OF CONCEPT","textPreview":"COMPANY A  /  PROOF OF CONCEPT","textChars":30,"textLines":1,"bbox":[56,42,520,24]}
-{"kind":"textbox","id":"sh/5gbq1ory","slide":1,"text":"AI-Prioritized\nDevice Retention Pilot","textPreview":"AI-Prioritized | Device Retention Pilot","textChars":37,"textLines":2,"bbox":[56,114,630,130]}
-{"kind":"textbox","id":"sh/udg7adsj","slide":1,"text":"Reduce avoidable churn by combining risk ranking, equipment signals and customer value—then prove impact through a controlled pilot.","textPreview":"Reduce avoidable churn by combining risk ranking, equipment signals and customer value—then prove impact through a controlled pilot.","textChars":132,"textLines":1,"bbox":[56,264,610,80]}
-{"kind":"textbox","id":"sh/nyd0z610","slide":1,"text":"Recommended path","textPreview":"Recommended path","textChars":16,"textLines":1,"bbox":[56,382,170,24]}
-{"kind":"shape","id":"sh/cj6tovah","slide":1,"bbox":[56,413,520,2]}
-{"kind":"textbox","id":"sh/54zidony","slide":1,"text":"Support first. Test renewal selectively. Scale only after measured uplift.","textPreview":"Support first. Test renewal selectively. Scale only after measured uplift.","textChars":74,"textLines":1,"bbox":[56,428,610,72]}
-{"kind":"shape","id":"sh/u9knih4b","slide":1,"bbox":[770,96,300,300]}
-{"kind":"shape","id":"sh/judg7ads","slide":1,"bbox":[912,164,250,250]}
-{"kind":"shape","id":"sh/nyd0z610","slide":1,"bbox":[804,270,230,230]}
-{"kind":"shape","id":"sh/udg7adsj","slide":1,"bbox":[864,222,190,190]}
-{"kind":"textbox","id":"sh/54zidony","slide":1,"text":"RISK","textPreview":"RISK","textChars":4,"textLines":1,"bbox":[808,134,100,24]}
-{"kind":"textbox","id":"sh/cj6tovah","slide":1,"text":"DEVICE","textPreview":"DEVICE","textChars":6,"textLines":1,"bbox":[1030,205,110,24]}
-{"kind":"textbox","id":"sh/nap4r65w","slide":1,"text":"VALUE","textPreview":"VALUE","textChars":5,"textLines":1,"bbox":[800,414,110,24]}
-{"kind":"textbox","id":"sh/upwb2hwf","slide":1,"text":"STAGED\nPILOT","textPreview":"STAGED | PILOT","textChars":12,"textLines":2,"bbox":[884,270,150,86]}
-{"kind":"shape","id":"sh/5gbq1ory","slide":1,"bbox":[56,554,1168,1]}
-{"kind":"textbox","id":"sh/cvixczed","slide":1,"text":"100,000","textPreview":"100,000","textChars":7,"textLines":1,"bbox":[56,566,240,42]}
-{"kind":"textbox","id":"sh/jm1cfa9w","slide":1,"text":"customers","textPreview":"customers","textChars":9,"textLines":1,"bbox":[56,608,240,40]}
-{"kind":"shape","id":"sh/u18jqh0f","slide":1,"bbox":[324,574,1,68]}
-{"kind":"textbox","id":"sh/25kb6xkf","slide":1,"text":"49.56%","textPreview":"49.56%","textChars":6,"textLines":1,"bbox":[348,566,240,42]}
-{"kind":"textbox","id":"sh/rqd4vmtw","slide":1,"text":"observed churn","textPreview":"observed churn","textChars":14,"textLines":1,"bbox":[348,608,240,40]}
-{"kind":"shape","id":"sh/kb6xkf6d","slide":1,"bbox":[616,574,1,68]}
-{"kind":"textbox","id":"sh/9w3m94fu","slide":1,"text":"0.6937","textPreview":"0.6937","textChars":6,"textLines":1,"bbox":[640,566,240,42]}
-{"kind":"textbox","id":"sh/2t83itgf","slide":1,"text":"test ROC AUC","textPreview":"test ROC AUC","textChars":12,"textLines":1,"bbox":[640,608,240,40]}
-{"kind":"shape","id":"sh/re1w7mp0","slide":1,"bbox":[908,574,1,68]}
-{"kind":"textbox","id":"sh/kzupwb2h","slide":1,"text":"2,252","textPreview":"2,252","textChars":5,"textLines":1,"bbox":[932,566,240,42]}
-{"kind":"textbox","id":"sh/9knih4by","slide":1,"text":"first support group","textPreview":"first support group","textChars":19,"textLines":1,"bbox":[932,608,240,40]}
-{"kind":"shape","id":"sh/2p8nqxs7","slide":1,"bbox":[52,678,1176,1]}
-{"kind":"textbox","id":"sh/ra5gbq1o","slide":1,"text":"Source: Company A customer and record datasets; Equipment Retention Proposal notebook (June 2026).","textPreview":"Source: Company A customer and record datasets; Equipment Retention Proposal notebook (June 2026).","textChars":98,"textLines":1,"bbox":[54,681,1090,22]}
-{"kind":"textbox","id":"sh/xs72x4na","slide":1,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[1174,681,52,22]}
+{"kind":"slide","id":"sl/2x4nap4r","slide":1,"title":"AI APRIL 2026 COMPETITION","textShapes":18}
+{"kind":"shape","id":"sh/nap4r65w","slide":1,"bbox":[52,32,226,28]}
+{"kind":"textbox","id":"sh/cvixczed","slide":1,"text":"AI APRIL 2026 COMPETITION","textPreview":"AI APRIL 2026 COMPETITION","textChars":25,"textLines":1,"bbox":[66,35,198,21]}
+{"kind":"shape","id":"sh/5gbq1ory","slide":1,"bbox":[52,76,156,24]}
+{"kind":"textbox","id":"sh/udg7adsj","slide":1,"text":"FINAL ASSIGNMENT","textPreview":"FINAL ASSIGNMENT","textChars":16,"textLines":1,"bbox":[62,77,136,21]}
+{"kind":"textbox","id":"sh/nyd0z610","slide":1,"text":"Reducing Telecom Churn\nThrough Device Retention","textPreview":"Reducing Telecom Churn | Through Device Retention","textChars":47,"textLines":2,"bbox":[52,142,670,118]}
+{"kind":"textbox","id":"sh/cj6tovah","slide":1,"text":"A Proof-of-Concept Report for Company A","textPreview":"A Proof-of-Concept Report for Company A","textChars":39,"textLines":1,"bbox":[52,278,660,34]}
+{"kind":"shape","id":"sh/54zidony","slide":1,"bbox":[52,348,654,164]}
+{"kind":"shape","id":"sh/u9knih4b","slide":1,"bbox":[72,366,118,24]}
+{"kind":"textbox","id":"sh/judg7ads","slide":1,"text":"THE PROBLEM","textPreview":"THE PROBLEM","textChars":11,"textLines":1,"bbox":[82,367,98,21]}
+{"kind":"textbox","id":"sh/nyd0z610","slide":1,"text":"High customer churn threatens recurring telecom revenue.","textPreview":"High customer churn threatens recurring telecom revenue.","textChars":56,"textLines":1,"bbox":[72,402,596,34]}
+{"kind":"shape","id":"sh/udg7adsj","slide":1,"bbox":[72,448,150,24]}
+{"kind":"textbox","id":"sh/54zidony","slide":1,"text":"THE PoC SOLUTION","textPreview":"THE PoC SOLUTION","textChars":16,"textLines":1,"bbox":[82,449,130,21]}
+{"kind":"textbox","id":"sh/cj6tovah","slide":1,"text":"Test device-retention action before committing to broad renewal.","textPreview":"Test device-retention action before committing to broad renewal.","textChars":64,"textLines":1,"bbox":[72,480,596,30]}
+{"kind":"textbox","id":"sh/nap4r65w","slide":1,"text":"By Sanchayata","textPreview":"By Sanchayata","textChars":13,"textLines":1,"bbox":[52,552,250,24]}
+{"kind":"textbox","id":"sh/upwb2hwf","slide":1,"text":"San Nay","textPreview":"San Nay","textChars":7,"textLines":1,"bbox":[52,578,250,30]}
+{"kind":"textbox","id":"sh/5gbq1ory","slide":1,"text":"sannay@gmail.com","textPreview":"sannay@gmail.com","textChars":16,"textLines":1,"bbox":[52,610,300,24]}
+{"kind":"shape","id":"sh/cvixczed","slide":1,"bbox":[764,116,464,492]}
+{"kind":"textbox","id":"sh/jm1cfa9w","slide":1,"text":"Problem + response","textPreview":"Problem + response","textChars":18,"textLines":1,"bbox":[790,138,390,24]}
+{"kind":"shape","id":"sh/u18jqh0f","slide":1,"bbox":[800,196,246,246]}
+{"kind":"shape","id":"sh/25kb6xkf","slide":1,"bbox":[946,292,246,246]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":1,"text":"TELECOM\nCHURN","textPreview":"TELECOM | CHURN","textChars":13,"textLines":2,"bbox":[828,252,150,60]}
+{"kind":"textbox","id":"sh/kb6xkf6d","slide":1,"text":"DEVICE\nRETENTION","textPreview":"DEVICE | RETENTION","textChars":16,"textLines":2,"bbox":[1072,454,104,58]}
+{"kind":"shape","id":"sh/9w3m94fu","slide":1,"bbox":[902,292,168,168]}
+{"kind":"textbox","id":"sh/2t83itgf","slide":1,"text":"CONTROLLED\nPoC","textPreview":"CONTROLLED | PoC","textChars":14,"textLines":2,"bbox":[926,335,120,76]}
+{"kind":"textbox","id":"sh/re1w7mp0","slide":1,"text":"Test feasibility and requirements before scale.","textPreview":"Test feasibility and requirements before scale.","textChars":47,"textLines":1,"bbox":[802,554,388,28]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":1,"text":"Source: Final Assignment README; Company A device-retention proposal scope.","textPreview":"Source: Final Assignment README; Company A device-retention proposal scope.","textChars":75,"textLines":1,"bbox":[54,684,1090,18]}
+{"kind":"textbox","id":"sh/9knih4by","slide":1,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[1178,684,45,18]}
 {"kind":"notes","id":"nt/2x4nap4r","slide":1,"text":""}
 {"kind":"slide","id":"sl/pg3ex0nu","slide":2,"title":"WHY NOW","textShapes":23}
 {"kind":"shape","id":"sh/yxobm58z","slide":2,"bbox":[52,24,132,24]}
