@@ -5,20 +5,20 @@
 All 15 slides from `draft.pptx` were revised and saved as `company_a_device_retention_final_deck.pptx`.
 
 1. Executive title and staged-pilot thesis
-2. Near-term churn problem and quantified revenue exposure
+2. Near-term churn problem, quantified revenue exposure and a mint support-first prioritization panel
 3. Market validation in six evidence cards
 4. Four-step proposal flow with a worked break-even example
-5. Data foundation: source tables, validated join, model structure and feature families
-6. Equipment-age EDA with editable bars and customer counts
-7. Equipment-risk and revenue intersection matrix
-8. Consolidated equipment evidence and model-importance check
-9. ML experiment: business task, data split, seven baselines, three tuned finalists and selection
-10. Final test metrics with plain-language examples
-11. Risk-decile concentration with a worked test-set comparison
+5. Data foundation: validated join, enlarged model-ready table, feature families and leakage safeguards
+6. Equipment-age EDA with editable bars, enlarged labels and customer counts
+7. Equipment-risk and revenue intersection matrix with explicit four-cell candidate-pool logic
+8. Consolidated equipment evidence and model-importance check, with a restrained alternating table palette matching Slide 5
+9. ML experiment: four consistently aligned stages covering data split, seven baseline algorithms, three tuned finalists and validation-based model selection; removed the detached mini-table
+10. Final test metrics with plain-language examples and an explicit validation-to-test ROC AUC distinction
+11. Risk-decile concentration with a worked three-step test-set explanation: rank 15,000 customers, select the highest-risk 1,500 and compare the observed 1,165 churners with approximately 743 under random outreach
 12. Exact targeting filters and audience rules
 13. Tier 1 and Tier 1A audience profiles
-14. Support and renewal economics plus controlled PoC design
-15. Linked reference list
+14. Support and renewal economics plus a formal controlled-pilot sequence and approval statement
+15. User-created reference slide populated as one editable text box with a spaced [1]–[10] list; citations [4]–[9] exactly match Slide 3, internal sources [1]–[3] have no icon, and only the 🔗 icons for external sources [4]–[10] are clickable. The duplicate legacy reference slide was removed.
 
 ## Visuals and notebook outputs used
 
@@ -62,3 +62,5 @@ No required notebook chart or table assets were missing.
 - Confirm the operational owner and pilot start date before presenting.
 
 The deck contains no speaker notes. Text, tables, diagrams, bars and callouts remain editable. External reference domains on Slide 15 contain embedded hyperlinks.
+
+All slide-type labels from Slide 2 onward use 9 pt text, and all source/reference footers use 7 pt text.
